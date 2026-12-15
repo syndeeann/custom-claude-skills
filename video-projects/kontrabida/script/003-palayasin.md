@@ -32,7 +32,7 @@
 - **The gate:** the front of a Filipino mansion at night in pouring rain, a tall black wrought-iron gate, a wet stone driveway reflecting a sodium-yellow lamp, the lit front door at the top of three steps.
 - **The foyer:** the inside of the mansion's heavy carved wooden front door, a dim foyer with a terrazzo floor and a single warm wall lamp.
 - **The hotel room:** a dark high-floor hotel room in Manila, floor-to-ceiling window streaked with rain, city lights blurred beyond, one low lamp.
-- **The red-ribbon glass:** a crystal wine glass with a thin red satin ribbon tied in a bow around its stem, filled with red wine.
+- **The gold-rim glass:** a crystal wine glass with a thin gold band around its rim, filled with red wine; the bride's glass, the only gold-rimmed one among plain crystal glasses.
 - **Voices:** Celia, a low, crisp, controlled alto with a Manila accent. Liza, a soft warm mezzo (and, from the REWIND on, the same voice but cool and steady). Miguel, a calm, smooth baritone. Manang Pining, a quick, chatty, slightly high voice. Ana, a low, smoky, unhurried voice.
 
 ## Script
@@ -106,8 +106,8 @@
 ### Clip 09 — FLASHBACK (6s)
 - **Voiceover:** Hindi ko iinumin. Gusto ko lang makita niya akong uminom.
 - **Speaker:** Liza, inner voice (lips closed)
-- **Refs:** Liza (wedding), the red-ribbon glass
-- **Visual:** Flashback close-up at the wedding: Liza, long black hair pinned up under a short tulle veil, ivory satin wedding gown with long lace sleeves and a small gold flower brooch at the collar, holds the crystal wine glass with a thin red satin ribbon tied around its stem against her closed lips without drinking, her eyes sharp and fixed off-frame; warm capiz-shell lanterns blurred behind; soft dreamy grade; static. No subtitles, no on-screen text, no watermark, no logos.
+- **Refs:** Liza (wedding), the gold-rim glass
+- **Visual:** Flashback close-up at the wedding: Liza, long black hair pinned up under a short tulle veil, ivory satin wedding gown with long lace sleeves and a small gold flower brooch at the collar, holds the crystal wine glass with a thin gold band around its rim against her closed lips without drinking, her eyes sharp and fixed off-frame; warm capiz-shell lanterns blurred behind; soft dreamy grade; static. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Muffled wedding music; a tape-rewind flutter.
 - **Beat:** The Ep 1 toast from her side: she never meant to drink. She was recording him.
 
@@ -154,10 +154,10 @@
 ### Clip 15 — THE WOMAN (7s)
 - **Voiceover:** Edi gaya ng dati. Malalim pa naman ang dagat sa Batangas.
 - **Speaker:** the woman, on camera from behind (face not visible)
-- **Refs:** Ana, the red-ribbon glass, the hotel room
-- **Visual:** Over-the-shoulder shot from behind a woman standing at the rain-streaked floor-to-ceiling window, a sharp chin-length wavy bob and a black turtleneck, her face not visible, holding a crystal wine glass with a thin red satin ribbon tied in a bow around its stem, Manila's city lights blurred beyond; Miguel soft-focus on the bed behind; very slow push toward her. No subtitles, no on-screen text, no watermark, no logos.
+- **Refs:** Ana, the gold-rim glass, the hotel room
+- **Visual:** Over-the-shoulder shot from behind a woman standing at the rain-streaked floor-to-ceiling window, a sharp chin-length wavy bob and a black turtleneck, her face not visible, holding a crystal wine glass with a thin gold band around its rim, Manila's city lights blurred beyond; Miguel soft-focus on the bed behind; very slow push toward her. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** A low cello; the glass touching her ring.
-- **Beat:** The red-ribbon glass is hers. Ana "drowned" in Batangas.
+- **Beat:** The gold-rim bridal glass is hers. Ana "drowned" in Batangas.
 
 ### Clip 16 — ANA (5s)
 - **Voiceover:** none
@@ -177,7 +177,7 @@ Lumayas ka! Wala kang lugar sa bahay na 'to! Ma, please! Saan po ako pupunta? Bu
 - Hook 5: the rain eviction is instantly recognisable, and after Ep 2 the viewer can't tell whose side Celia is on.
 - Uncommonness 5: two reversals (api as hunter, dead sister as killer) built on clues planted in Ep 1 and Ep 2.
 - Clarity 4: each reveal is one image (brooch, wallpaper, glass, face).
-- Payoff 5: the red-ribbon glass in Ana's hand ties all three episodes together.
+- Payoff 5: the gold-rim glass in Ana's hand ties all three episodes together.
 - Voice 4: Liza's voice turning cool mid-episode signals the reversal without explaining it.
 - Clip 09 changes the earlier doc version ("swapped the glass") to "pretended to sip while recording", so it matches the Ep 1 REWIND exactly.
 - Ana's face appears only in clip 16; in Ep 1 and Ep 2 she is seen only in photos, using the same reference.

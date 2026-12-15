@@ -29,7 +29,7 @@
 - **Manang Pining:** Manang Pining, a short plump Filipina housekeeper of 65, grey hair in a tight bun, round wire glasses, a faded floral duster dress under a white apron.
 - **The reception:** an evening wedding reception in a garden of a Filipino mansion, white tents, warm capiz-shell lanterns and string lights, round tables with white linen and white flowers, golden late-dusk light.
 - **The service kitchen:** a narrow back service kitchen of the mansion, white tiles, stainless counters, catering trays, warm overhead bulb.
-- **The red-ribbon glass:** a crystal wine glass with a thin red satin ribbon tied in a bow around its stem, filled with red wine.
+- **The gold-rim glass:** a crystal wine glass with a thin gold band around its rim, filled with red wine; the bride's glass, the only gold-rimmed one among plain crystal glasses.
 - **Voices:** Celia, a low, crisp, controlled alto with a Manila accent. Liza, a soft warm mezzo. Miguel, a calm, smooth baritone. Manang Pining, a quick, chatty, slightly high voice.
 
 ## Script
@@ -105,18 +105,18 @@
 - **Voiceover:** none
 - **Hero:** yes
 - **Speaker:** none
-- **Refs:** Miguel (wedding), the red-ribbon glass, the reception
-- **Visual:** Point-of-view shot through a gap between two guests' shoulders, soft focus foreground: at a side table, Miguel, a tall Filipino man of 32 with clean-cut short black hair and light stubble, in a white piña barong tagalog, stands with his back half turned, tears open a tiny white paper packet and tips fine white powder into a crystal wine glass with a thin red satin ribbon tied in a bow around its stem, filled with red wine, then swirls the glass once; warm capiz-shell lanterns; cool desaturated grade; slow rack focus onto his hands. No subtitles, no on-screen text, no watermark, no logos.
+- **Refs:** Miguel (wedding), the gold-rim glass, the reception
+- **Visual:** Point-of-view shot through a gap between two guests' shoulders, soft focus foreground: at a side table, Miguel, a tall Filipino man of 32 with clean-cut short black hair and light stubble, in a white piña barong tagalog, stands with his back half turned, tears open a tiny white paper packet and tips fine white powder into a crystal wine glass with a thin gold band around its rim, filled with red wine, standing apart from a row of plain crystal glasses, then swirls the glass once; warm capiz-shell lanterns; cool desaturated grade; slow rack focus onto his hands. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Muffled music; the faint rustle of paper amplified.
 - **Beat:** The first reveal: the groom is poisoning his bride. The viewer now knows more than everyone at the wedding.
 
 ### Clip 10 — THE TOAST (6s)
 - **Voiceover:** Kung sisigaw ako, anak ko ang makukulong.
 - **Speaker:** Celia, inner voice (no one on screen speaks)
-- **Refs:** Miguel (wedding), Liza (wedding), the red-ribbon glass, the reception
-- **Visual:** Medium two-shot at the head table: Miguel, in a white piña barong tagalog, smiling warmly, hands Liza the crystal wine glass with a thin red satin ribbon tied in a bow around its stem and kisses her forehead; Liza, long black hair pinned up under a short tulle veil, ivory satin wedding gown with long lace sleeves and a small gold flower brooch at the collar, glances down at the red ribbon for half a second, then smiles and raises the glass toward her lips; both keep their lips closed; warm capiz-shell lanterns; cool desaturated grade; slow push-in. No subtitles, no on-screen text, no watermark, no logos.
+- **Refs:** Miguel (wedding), Liza (wedding), the gold-rim glass, the reception
+- **Visual:** Medium two-shot at the head table: Miguel, in a white piña barong tagalog, smiling warmly, hands Liza the crystal wine glass with a thin gold band around its rim and kisses her forehead; Liza, long black hair pinned up under a short tulle veil, ivory satin wedding gown with long lace sleeves and a small gold flower brooch at the collar, glances down at the gold rim for half a second, then smiles and raises the glass toward her lips; both keep their lips closed; warm capiz-shell lanterns; cool desaturated grade; slow push-in. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Glasses clinking; a ticking clock under the music.
-- **Beat:** Suspense: will she drink? Plant: Liza's half-second glance at the ribbon (she already knows, paid off in Ep 3).
+- **Beat:** Suspense: will she drink? Plant: Liza's half-second glance at the gold rim (she already knows, paid off in Ep 3).
 
 ### Clip 11 — CHOICE (7s)
 - **Voiceover:** Kung tatahimik ako, siya ang mamamatay. Kung teleserye 'to, ako ang kontrabida. Sige.
@@ -130,8 +130,8 @@
 - **Voiceover:** none
 - **Hero:** yes
 - **Speaker:** none; guests gasp
-- **Refs:** Celia (wedding), Liza (wedding), the red-ribbon glass, the reception
-- **Visual:** Slow-motion side angle, low to the ground: Doña Celia, emerald-green silk terno with stiff butterfly sleeves, sweeps her arm across, flinging her wine onto Liza's ivory satin gown and knocking the crystal wine glass with the thin red satin ribbon out of Liza's hand; the red-ribbon glass falls and shatters on the stone floor in the foreground, red wine spreading; warm capiz-shell lanterns; cool desaturated grade. No subtitles, no on-screen text, no watermark, no logos.
+- **Refs:** Celia (wedding), Liza (wedding), the gold-rim glass, the reception
+- **Visual:** Slow-motion side angle, low to the ground: Doña Celia, emerald-green silk terno with stiff butterfly sleeves, sweeps her arm across, flinging her wine onto Liza's ivory satin gown and knocking the gold-rimmed crystal wine glass out of Liza's hand; the gold-rim glass falls and shatters on the stone floor in the foreground, red wine spreading; warm capiz-shell lanterns; cool desaturated grade. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Glass shattering, slowed and deep; the gasp from clip 01, reversed into place.
 - **Beat:** Callback to clip 01 (deliberate): same moment, new meaning. The thing that mattered was the glass on the floor.
 
@@ -171,10 +171,10 @@
 - **Voiceover:** none
 - **Hero:** yes
 - **Speaker:** none
-- **Refs:** the red-ribbon glass, the reception
-- **Visual:** Overhead shot of the shattered crystal wine glass on the stone floor of the empty reception, the thin red satin ribbon still tied around the broken stem, red wine pooled and glinting under warm capiz-shell lanterns; very slow pull-up. No subtitles, no on-screen text, no watermark, no logos.
+- **Refs:** the gold-rim glass, the reception
+- **Visual:** Overhead shot of the shattered crystal wine glass on the stone floor of the empty reception, a curved shard of the gold rim glinting in the red wine pooled and glinting under warm capiz-shell lanterns; very slow pull-up. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** A sting; silence. Edit: "Itutuloy..."
-- **Beat:** End on an image, not a line: the ribbon survives the glass. Viewers will hunt for it in Ep 2.
+- **Beat:** End on an image, not a line: the gold rim catches the light. Viewers will hunt for it in every scene after this.
 
 ## Full narration
 
@@ -185,7 +185,7 @@ Hindi ka bagay sa pamilyang 'to. Ma! Tama na! Ano pong ginawa ko? I-post mo na, 
 - Hook 5: the wine and slap at a wedding is instantly recognisable and lands in frame 1 with no setup.
 - Uncommonness 5: the kontrabida's side of the most clichéd scene in Pinoy drama, told with a REWIND device.
 - Clarity 4: one rewind, one reveal (the packet), one decision; the two dead wives are planted, not explained.
-- Payoff 4: the shattered red-ribbon glass recontextualises clip 01; the cliffhanger opens Ep 2.
+- Payoff 4: the shattered gold-rim glass recontextualises clip 01; the cliffhanger opens Ep 2.
 - Voice 4: short, sayable Taglish; Pining's line is the comic release.
 - Clip 12 deliberately repeats clip 01's action from a new angle (the REWIND device). Text, the REWIND stamp and captions are added in the edit.
 - Inner-voice lines (clips 08, 10, 11) are recorded separately in Celia's voice; on screen her lips stay closed.

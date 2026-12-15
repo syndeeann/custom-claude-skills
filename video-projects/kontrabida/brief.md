@@ -38,3 +38,4 @@
 ## Decisions log
 - 2026-12-15: style photoreal; Omni 1.2 Flash; 1 output per generation; character approval before clips.
 - 2026-12-15: Ep 3 flashback changed from "Liza swapped the glass" to "Liza only pretended to sip, recording Miguel with a brooch mic", so it matches the Ep 1 REWIND exactly.
+- 2026-12-15: the marked glass is a gold-rim bridal glass (owner: a red ribbon was too obvious); the only gold-rimmed glass among plain crystal ones.
