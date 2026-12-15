@@ -1,0 +1,77 @@
+# KONTRABIDA look bible
+
+Status: **character references pending owner approval** (no clips until approved).
+
+## Style card (ends every prompt)
+
+Photoreal live-action Filipino teleserye drama, shot on a cinema camera with a 50 mm lens look and shallow depth of field; real skin texture with pores, fine lines and flyaway hair; every light has a visible source (capiz lanterns, window daylight, a bedside lamp, a sodium street lamp) and shadows agree with it; warm amber and deep green palette for the wedding and house, cool teal and sodium yellow for night and rain; natural human weight and motion, steady handheld or slow dolly camera, 24 fps feel; vertical 9:16. Off-style: plastic or airbrushed skin, cartoon or 3D-render look, oversaturated colour, sliding feet, frantic cuts, any text in frame.
+
+**Palette:** emerald #1F5E4A · warm amber #E3A857 · ivory #F2EADB · deep maroon #5C1A22 · night teal #1E3A40.
+
+**Grades:** present scenes warm and natural; REWIND scenes cooler and slightly desaturated; flashbacks soft and dreamy. Film grain is added in finishing.
+
+## Generation rules (owner)
+- Google Flow. Images: Flow's image model (Nano Banana). Clips: Omni 1.2 Flash.
+- **1 output per generation**, always (overrides this skill's "4 options").
+- Each image and clip lists its reference images; character outfit references are made FROM the approved identity sheet as an ingredient.
+- Owner approves every character before any clip.
+
+## Characters
+
+Each identity sheet: one image, plain light-grey studio background, soft even light, neutral closed-mouth expression, nothing in the hands. Front, three-quarter, profile, full body and a face close-up in one sheet.
+
+| Ref | Anchor (verbatim in prompts) | Sheet file | Status |
+|---|---|---|---|
+| Celia | Doña Celia, a Filipina woman of 58 with a sharp jawline and high arched brows, short coiffed black hair with one silver streak at the left temple, small pearl earrings and a single-strand pearl necklace | KB-celia-sheet | made in Flow, awaiting owner approval |
+| Liza | Liza, a Filipina woman of 27 with an oval face, warm brown skin, soft brown eyes and a small mole above the right corner of her lip, long straight black hair | KB-liza-sheet | made in Flow, awaiting owner approval |
+| Miguel | Miguel, a tall Filipino man of 32 with clean-cut short black hair, light stubble and a warm easy smile | KB-miguel-sheet | made in Flow, awaiting owner approval |
+| Manang Pining | Manang Pining, a short plump Filipina housekeeper of 65, grey hair in a tight bun, round wire glasses, a faded floral duster dress under a white apron | KB-pining-sheet | made in Flow, awaiting owner approval |
+| Ana | Ana, a Filipina woman of 30 with high cheekbones, a sharp chin-length wavy bob, dark red lipstick and cool eyes | KB-ana-sheet | made in Flow, awaiting owner approval |
+| Rica (photo only) | a smiling young Filipina bride with curly shoulder-length hair | KB-rica-photo | made in Flow, awaiting owner approval |
+
+### Outfits (made after identity approval, with the identity sheet as ingredient)
+| Ref | Outfit | Used in |
+|---|---|---|
+| Celia (wedding) | emerald-green silk terno dress with stiff butterfly sleeves | Ep 1 |
+| Celia (home) | cream silk blouse and dark tailored slacks | Ep 2 |
+| Celia (night) | deep-maroon silk house robe | Ep 2, Ep 3 |
+| Liza (wedding) | ivory satin wedding gown, long lace sleeves, short tulle veil, hair pinned up, small gold flower brooch at the collar | Ep 1, Ep 3 flashback |
+| Liza (home) | plain pale-blue cotton blouse, hair loose, gold flower brooch | Ep 2 |
+| Liza (rain) | the same blouse rain-soaked, hair soaked | Ep 3 |
+| Miguel (wedding) | white piña barong tagalog | Ep 1 |
+| Miguel (home) | navy polo shirt | Ep 2 |
+| Miguel (hotel) | charcoal shirt, top button open | Ep 3 |
+| Ana | black turtleneck | Ep 3 (photos in Ep 1-2: wedding-photo version) |
+
+## Props
+| Ref | Anchor | Used in |
+|---|---|---|
+| Gold-rim glass | a crystal wine glass with a thin gold band around its rim, filled with red wine; the only gold-rimmed glass among plain crystal ones | Ep 1, Ep 3 |
+| Gold flower brooch | a small gold flower brooch, five petals, at the collar | Ep 1-3 |
+| Wedding photos | Miguel with Ana (bob) and Miguel with Rica (curly hair), framed | Ep 1 |
+
+## Places (one wide + one medium each, fixed time and light)
+| Ref | Anchor | Light |
+|---|---|---|
+| The reception | evening garden reception of a Filipino mansion, white tents, capiz-shell lanterns, string lights, round white-linen tables | golden late dusk + lantern glow |
+| The service kitchen | narrow white-tiled back kitchen, stainless counters, catering trays | one warm overhead bulb |
+| The dining room | long narra-wood table, carved high-backed chairs, capiz windows, brass chandelier, white column | daylight through capiz windows, from the left |
+| The kitchen | green-and-white azulejo tiles, gas range, dented aluminium pot, steel sink | warm morning light from a window |
+| The garage | black sedan, oil-stained concrete | single bare work light overhead |
+| Celia's bedroom | carved four-poster bed, white sheets, heavy curtains | capiz bedside lamp |
+| The gate | black wrought-iron gate, wet stone driveway, three steps to the lit door | sodium-yellow lamp, pouring rain, night |
+| The foyer | terrazzo floor, carved wooden door | one warm wall lamp |
+| The hotel room | high-floor Manila hotel room, rain-streaked floor-to-ceiling window | one low lamp + city glow |
+
+## Voices (fixed, pasted into every speaking clip)
+- Celia: low, crisp, controlled alto, Manila accent.
+- Liza: soft warm mezzo; from the Ep 3 REWIND on, the same voice cool and steady.
+- Miguel: calm, smooth baritone.
+- Manang Pining: quick, chatty, slightly high.
+- Ana: low, smoky, unhurried.
+
+## Files
+Images stay in Flow's project "KONTRABIDA" and the owner's computer, never in git. File names are recorded above as they are approved.
+
+## Generation log
+- 2026-12-15: six identity sheets made in Flow project KONTRABIDA (Nano Banana 3, 2k, 16:9, x1, 0 credits each). Notes: Celia's silver streak is faint; Liza's mole sits just below the left corner of her lip, not above the right.
