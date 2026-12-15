@@ -63,6 +63,19 @@ Each identity sheet: one image, plain light-grey studio background, soft even li
 | The foyer | terrazzo floor, carved wooden door | one warm wall lamp |
 | The hotel room | high-floor Manila hotel room, rain-streaked floor-to-ceiling window | one low lamp + city glow |
 
+## Flow Characters (identity + voice lock)
+Saved in the Flow project KONTRABIDA as Characters, each from its approved sheet, with character info and a custom voice. Clip prompts call them as `@Celia`, `@Liza`, `@Miguel`, `@Pining`, `@Ana` (Flow docs: type @ plus the character's name in the prompt box). Rica stays an image reference only (photo prop).
+
+| Character | Base voice | Custom voice name | Performance note (abridged) |
+|---|---|---|---|
+| @Celia | Gacrux (female, mature) | Celia voice | Manila matriarch, low crisp controlled alto, cold with a hidden tremor |
+| @Liza | Vindemiatrix (female, gentle) | Liza voice | Bulacan teacher, soft warm mezzo, polite, quiet strength |
+| @Miguel | Algieba (male, easy-going, mid-low) | Miguel voice | Manila man, calm smooth baritone, gentle with quiet menace |
+| @Pining | Laomedeia (female, upbeat) | Pining voice | elderly housekeeper, fast chatty Taglish, thick accent, funny |
+| @Ana | Despina (female, smooth) | Ana voice | low, smoky, unhurried, cold, quietly amused |
+
+Voices picked from Flow's descriptions; owner previews and approves them in Flow (Claude cannot hear audio).
+
 ## Voices (fixed, pasted into every speaking clip)
 - Celia: low, crisp, controlled alto, Manila accent.
 - Liza: soft warm mezzo; from the Ep 3 REWIND on, the same voice cool and steady.
@@ -76,3 +89,4 @@ Images stay in Flow's project "KONTRABIDA" and the owner's computer, never in gi
 ## Generation log
 - 2026-12-15: six identity sheets made in Flow project KONTRABIDA (Nano Banana 3, 2k, 16:9, x1, 0 credits each). Notes: Celia's silver streak is faint; Liza's mole sits just below the left corner of her lip, not above the right.
 - 2026-12-15: owner rejected Miguel v1 (generic AI look); v2 (moreno, square jaw, thick brows, wavy swept-back hair) approved. All six sheets approved as made; anchors updated to match (Celia's streak faint, Liza's mole below the left lip corner).
+- 2026-12-15: five Flow Characters created (face + info + custom Taglish voice). Voices awaiting owner preview.
