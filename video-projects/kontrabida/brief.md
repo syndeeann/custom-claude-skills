@@ -40,3 +40,4 @@
 - 2026-12-15: Ep 3 flashback changed from "Liza swapped the glass" to "Liza only pretended to sip, recording Miguel with a brooch mic", so it matches the Ep 1 REWIND exactly.
 - 2026-12-15: the marked glass is a gold-rim bridal glass (owner: a red ribbon was too obvious); the only gold-rimmed glass among plain crystal ones.
 - 2026-12-15: prompts ready: 47 picture clips (255 s) + 6 voice passes (34 s) = 289 s, about 867 credits for one take each at Omni 1.2 Flash (15 credits per 5 s). Inner-voice/off-screen lines generated as separate voice passes so on-screen lips stay closed. Waiting for the owner's OK before generating.
+- 2026-12-15 (owner): fix policy = edit first. Any clip issue is fixed in the edit (Jaiman/Etel: trim, reorder, SFX, grade, crop); regenerate only when it truly can't be fixed in the edit.
