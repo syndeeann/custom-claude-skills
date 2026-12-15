@@ -1,6 +1,6 @@
 # KONTRABIDA look bible
 
-Status: **character references pending owner approval** (no clips until approved).
+Status: **identity sheets approved by owner 2026-12-15** (Miguel = v2). Outfits, props and places next.
 
 ## Style card (ends every prompt)
 
@@ -22,12 +22,12 @@ Each identity sheet: one image, plain light-grey studio background, soft even li
 
 | Ref | Anchor (verbatim in prompts) | Sheet file | Status |
 |---|---|---|---|
-| Celia | Doña Celia, a Filipina woman of 58 with a sharp jawline and high arched brows, short coiffed black hair with one silver streak at the left temple, small pearl earrings and a single-strand pearl necklace | KB-celia-sheet | made in Flow, awaiting owner approval |
-| Liza | Liza, a Filipina woman of 27 with an oval face, warm brown skin, soft brown eyes and a small mole above the right corner of her lip, long straight black hair | KB-liza-sheet | made in Flow, awaiting owner approval |
-| Miguel | Miguel, a tall Filipino man of 32 with clean-cut short black hair, light stubble and a warm easy smile | KB-miguel-sheet | made in Flow, awaiting owner approval |
-| Manang Pining | Manang Pining, a short plump Filipina housekeeper of 65, grey hair in a tight bun, round wire glasses, a faded floral duster dress under a white apron | KB-pining-sheet | made in Flow, awaiting owner approval |
-| Ana | Ana, a Filipina woman of 30 with high cheekbones, a sharp chin-length wavy bob, dark red lipstick and cool eyes | KB-ana-sheet | made in Flow, awaiting owner approval |
-| Rica (photo only) | a smiling young Filipina bride with curly shoulder-length hair | KB-rica-photo | made in Flow, awaiting owner approval |
+| Celia | Doña Celia, a Filipina woman of 58 with a sharp jawline and high arched brows, short coiffed black hair with a faint silver streak at the left temple, small pearl earrings and a single-strand pearl necklace | KB-celia-sheet | APPROVED 2026-12-15 |
+| Liza | Liza, a Filipina woman of 27 with an oval face, warm brown skin, soft brown eyes and a small mole just below the left corner of her lip, long straight black hair | KB-liza-sheet | APPROVED 2026-12-15 |
+| Miguel (v2) | Miguel, a tall broad-shouldered moreno Filipino man of 32 with deep tan-brown skin, a strong square jaw, thick straight brows, thick black hair with a slight wave swept back on top, light stubble and a charming half-smile | KB-miguel-sheet | APPROVED 2026-12-15 |
+| Manang Pining | Manang Pining, a short plump Filipina housekeeper of 65, grey hair in a tight bun, round wire glasses, a faded floral duster dress under a white apron | KB-pining-sheet | APPROVED 2026-12-15 |
+| Ana | Ana, a Filipina woman of 30 with high cheekbones, a sharp chin-length wavy bob, dark red lipstick and cool eyes | KB-ana-sheet | APPROVED 2026-12-15 |
+| Rica (photo only) | a smiling young Filipina bride with curly shoulder-length hair | KB-rica-photo | APPROVED 2026-12-15 |
 
 ### Outfits (made after identity approval, with the identity sheet as ingredient)
 | Ref | Outfit | Used in |
@@ -75,3 +75,4 @@ Images stay in Flow's project "KONTRABIDA" and the owner's computer, never in gi
 
 ## Generation log
 - 2026-12-15: six identity sheets made in Flow project KONTRABIDA (Nano Banana 3, 2k, 16:9, x1, 0 credits each). Notes: Celia's silver streak is faint; Liza's mole sits just below the left corner of her lip, not above the right.
+- 2026-12-15: owner rejected Miguel v1 (generic AI look); v2 (moreno, square jaw, thick brows, wavy swept-back hair) approved. All six sheets approved as made; anchors updated to match (Celia's streak faint, Liza's mole below the left lip corner).

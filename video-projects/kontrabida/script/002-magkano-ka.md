@@ -23,10 +23,10 @@
 
 ## Look anchors
 
-- **Celia (home):** Doña Celia, a Filipina woman of 58 with a sharp jawline and high arched brows, short coiffed black hair with one silver streak at the left temple, small pearl earrings and a single-strand pearl necklace, in a cream silk blouse and dark tailored slacks.
-- **Celia (night):** Doña Celia, a Filipina woman of 58 with a sharp jawline and high arched brows, short coiffed black hair with one silver streak at the left temple, small pearl earrings, in a deep-maroon silk house robe.
-- **Liza (home):** Liza, a Filipina woman of 27 with an oval face, warm brown skin, soft brown eyes and a small mole above the right corner of her lip, long straight black hair worn loose, in a plain pale-blue cotton blouse and a small gold flower brooch pinned at the collar.
-- **Miguel (home):** Miguel, a tall Filipino man of 32 with clean-cut short black hair, light stubble and a warm easy smile, in a navy polo shirt.
+- **Celia (home):** Doña Celia, a Filipina woman of 58 with a sharp jawline and high arched brows, short coiffed black hair with a faint silver streak at the left temple, small pearl earrings and a single-strand pearl necklace, in a cream silk blouse and dark tailored slacks.
+- **Celia (night):** Doña Celia, a Filipina woman of 58 with a sharp jawline and high arched brows, short coiffed black hair with a faint silver streak at the left temple, small pearl earrings, in a deep-maroon silk house robe.
+- **Liza (home):** Liza, a Filipina woman of 27 with an oval face, warm brown skin, soft brown eyes and a small mole just below the left corner of her lip, long straight black hair worn loose, in a plain pale-blue cotton blouse and a small gold flower brooch pinned at the collar.
+- **Miguel (home):** Miguel, a tall broad-shouldered moreno Filipino man of 32 with deep tan-brown skin, a strong square jaw, thick straight brows, thick black hair with a slight wave swept back on top, light stubble and a charming half-smile, in a navy polo shirt.
 - **Manang Pining:** Manang Pining, a short plump Filipina housekeeper of 65, grey hair in a tight bun, round wire glasses, a faded floral duster dress under a white apron.
 - **The dining room:** a grand old Filipino dining room with a long narra-wood table, carved high-backed chairs, capiz-shell windows glowing with daylight, a brass chandelier and a tall white column.
 - **The kitchen:** a large mansion kitchen with green-and-white azulejo tiles, a gas range with a dented aluminium pot, a wide steel sink, warm morning light.
@@ -40,7 +40,7 @@
 - **Voiceover:** Dalawang milyon. Magkano ka ba talaga?
 - **Speaker:** Celia, on camera; Liza listens, lips closed
 - **Refs:** Celia (home), Liza (home), the dining room
-- **Visual:** Over-the-shoulder shot from behind Liza's shoulder, her long straight black hair loose and pale-blue blouse soft in the foreground: across a long narra-wood table, Doña Celia, a Filipina woman of 58 with a sharp jawline and high arched brows, short coiffed black hair with one silver streak at the left temple, small pearl earrings and a single-strand pearl necklace, in a cream silk blouse, slides a thick plain brown envelope across the polished wood toward camera with two fingers and speaks coldly; a grand old Filipino dining room, carved high-backed chairs, capiz-shell windows glowing with daylight; slow push-in on Celia. No subtitles, no on-screen text, no watermark, no logos.
+- **Visual:** Over-the-shoulder shot from behind Liza's shoulder, her long straight black hair loose and pale-blue blouse soft in the foreground: across a long narra-wood table, Doña Celia, a Filipina woman of 58 with a sharp jawline and high arched brows, short coiffed black hair with a faint silver streak at the left temple, small pearl earrings and a single-strand pearl necklace, in a cream silk blouse, slides a thick plain brown envelope across the polished wood toward camera with two fingers and speaks coldly; a grand old Filipino dining room, carved high-backed chairs, capiz-shell windows glowing with daylight; slow push-in on Celia. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** The envelope hissing across wood; a clock.
 - **Beat:** The oldest biyenan move, in frame 1. Seven days into the marriage.
 
@@ -48,7 +48,7 @@
 - **Voiceover:** Hindi po ako binebenta, Ma. Mahal ko po si Miguel.
 - **Speaker:** Liza, on camera; Celia listens, lips closed
 - **Refs:** Liza (home), the dining room
-- **Visual:** Medium close-up of Liza, a Filipina woman of 27 with an oval face, warm brown skin, soft brown eyes and a small mole above the right corner of her lip, long straight black hair worn loose, plain pale-blue cotton blouse with a small gold flower brooch at the collar, calmly tearing a paper cheque in half over the narra table and setting the halves down while speaking gently but firmly; capiz-shell windows glowing behind; static. No subtitles, no on-screen text, no watermark, no logos.
+- **Visual:** Medium close-up of Liza, a Filipina woman of 27 with an oval face, warm brown skin, soft brown eyes and a small mole just below the left corner of her lip, long straight black hair worn loose, plain pale-blue cotton blouse with a small gold flower brooch at the collar, calmly tearing a paper cheque in half over the narra table and setting the halves down while speaking gently but firmly; capiz-shell windows glowing behind; static. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** The tear, slow and crisp.
 - **Beat:** The bride is braver than she looks. Plant: the brooch again.
 
@@ -57,7 +57,7 @@
 - **Hero:** yes
 - **Speaker:** none
 - **Refs:** Celia (home), Manang Pining, the dining room
-- **Visual:** Close-up of Doña Celia, short coiffed black hair with one silver streak, pearl earrings, cream silk blouse, delivering a slow, magnificent eye-roll with lips pressed shut; in soft focus behind her, Manang Pining, a short plump Filipina housekeeper of 65, grey hair in a tight bun, round wire glasses, floral duster dress under a white apron, peeks from behind a tall white column and gives a silent thumbs-up; static. No subtitles, no on-screen text, no watermark, no logos.
+- **Visual:** Close-up of Doña Celia, short coiffed black hair with a faint silver streak, pearl earrings, cream silk blouse, delivering a slow, magnificent eye-roll with lips pressed shut; in soft focus behind her, Manang Pining, a short plump Filipina housekeeper of 65, grey hair in a tight bun, round wire glasses, floral duster dress under a white apron, peeks from behind a tall white column and gives a silent thumbs-up; static. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** A comic "whoosh" on the eye-roll.
 - **Beat:** Comedy: the villain has a coach.
 
@@ -98,7 +98,7 @@
 - **Voiceover:** Tatlong beses na ngayong linggo. Hindi niya alam.
 - **Speaker:** Celia, inner voice (no one on screen speaks)
 - **Refs:** Miguel (home), the kitchen
-- **Visual:** View through a half-open kitchen door: in a large mansion kitchen with green-and-white azulejo tiles, Miguel, a tall Filipino man of 32 with clean-cut short black hair and light stubble, in a navy polo shirt, stirs a dented aluminium pot on the gas range, glances toward the hallway, then tips a tiny white paper packet into the pot; warm morning light; cool desaturated grade; static, door frame in soft focus. No subtitles, no on-screen text, no watermark, no logos.
+- **Visual:** View through a half-open kitchen door: in a large mansion kitchen with green-and-white azulejo tiles, Miguel, a tall broad-shouldered moreno Filipino man of 32 with a strong square jaw, thick black hair swept back and light stubble, in a navy polo shirt, stirs a dented aluminium pot on the gas range, glances toward the hallway, then tips a tiny white paper packet into the pot; warm morning light; cool desaturated grade; static, door frame in soft focus. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Simmering; muffled; the same paper rustle as Ep 1.
 - **Beat:** REWIND reveal two: the adobo was poisoned. Callback to the Ep 1 packet (deliberate).
 
@@ -115,7 +115,7 @@
 - **Voiceover:** Anak ko siya. Ako ang nagpalaki sa kanya.
 - **Speaker:** Celia, on camera
 - **Refs:** Celia (night), Celia's bedroom
-- **Visual:** Night, medium close-up of Doña Celia, a Filipina woman of 58 with a sharp jawline and high arched brows, short coiffed black hair with one silver streak at the left temple, pearl earrings, deep-maroon silk house robe, sitting on the edge of a carved four-poster bed holding a phone face-down against her lap, her thumb hovering, then lowering it as she speaks to herself; a capiz bedside lamp glowing warm; static. No subtitles, no on-screen text, no watermark, no logos.
+- **Visual:** Night, medium close-up of Doña Celia, a Filipina woman of 58 with a sharp jawline and high arched brows, short coiffed black hair with a faint silver streak at the left temple, pearl earrings, deep-maroon silk house robe, sitting on the edge of a carved four-poster bed holding a phone face-down against her lap, her thumb hovering, then lowering it as she speaks to herself; a capiz bedside lamp glowing warm; static. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Rain beginning outside; a low hum.
 - **Beat:** Why she can't just call the police: he is her son.
 
@@ -123,7 +123,7 @@
 - **Voiceover:** Ma. Alam kong alam mo.
 - **Speaker:** Miguel, on camera; Celia lips closed
 - **Refs:** Miguel (home), Celia (night), Celia's bedroom
-- **Visual:** Wide shot from inside the dark bedroom toward the doorway: Miguel, a tall Filipino man of 32 with clean-cut short black hair and light stubble, in a navy polo shirt, stands backlit in the doorway holding a glass of milk, smiling gently as he speaks; Doña Celia in a deep-maroon silk house robe freezes on the bed in the foreground, lips closed; capiz bedside lamp; slow push toward Miguel. No subtitles, no on-screen text, no watermark, no logos.
+- **Visual:** Wide shot from inside the dark bedroom toward the doorway: Miguel, a tall broad-shouldered moreno Filipino man of 32 with a strong square jaw, thick black hair swept back and light stubble, in a navy polo shirt, stands backlit in the doorway holding a glass of milk, smiling gently as he speaks; Doña Celia in a deep-maroon silk house robe freezes on the bed in the foreground, lips closed; capiz bedside lamp; slow push toward Miguel. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** The rain; a floorboard creak; music stops.
 - **Beat:** The turn: the son knows his mother knows.
 
@@ -139,7 +139,7 @@
 - **Voiceover:** Kung magsusumbong ka, sabay tayong makukulong. Goodnight.
 - **Speaker:** Miguel, on camera; Celia lips closed
 - **Refs:** Miguel (home), Celia (night), Celia's bedroom
-- **Visual:** Close two-shot: Miguel, a tall Filipino man of 32 with clean-cut short black hair and light stubble, navy polo shirt, leans in, speaks gently, then kisses his mother's forehead exactly as a husband would kiss a bride; Doña Celia, short coiffed black hair with one silver streak, pearl earrings, deep-maroon silk house robe, stays rigid, eyes open, lips closed; warm capiz lamp light; slow push-in. No subtitles, no on-screen text, no watermark, no logos.
+- **Visual:** Close two-shot: Miguel, a tall broad-shouldered moreno Filipino man of 32 with a strong square jaw, thick black hair swept back and light stubble, navy polo shirt, leans in, speaks gently, then kisses his mother's forehead exactly as a husband would kiss a bride; Doña Celia, short coiffed black hair with a faint silver streak, pearl earrings, deep-maroon silk house robe, stays rigid, eyes open, lips closed; warm capiz lamp light; slow push-in. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** The kiss; thunder far off.
 - **Beat:** Callback to his forehead kiss on Liza in Ep 1 (deliberate): his tenderness is the threat.
 

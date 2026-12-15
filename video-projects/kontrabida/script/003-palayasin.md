@@ -23,10 +23,10 @@
 
 ## Look anchors
 
-- **Celia (night):** Doña Celia, a Filipina woman of 58 with a sharp jawline and high arched brows, short coiffed black hair with one silver streak at the left temple, small pearl earrings, in a deep-maroon silk house robe.
-- **Liza (rain):** Liza, a Filipina woman of 27 with an oval face, warm brown skin, soft brown eyes and a small mole above the right corner of her lip, long straight black hair soaked and stuck to her face, in a rain-soaked plain pale-blue cotton blouse with a small gold flower brooch at the collar.
-- **Liza (wedding):** Liza, a Filipina woman of 27 with an oval face, warm brown skin, soft brown eyes and a small mole above the right corner of her lip, long black hair pinned up under a short tulle veil, in an ivory satin wedding gown with long lace sleeves and a small gold flower brooch at the collar.
-- **Miguel (hotel):** Miguel, a tall Filipino man of 32 with clean-cut short black hair, light stubble and a warm easy smile, in a charcoal shirt with the top button open.
+- **Celia (night):** Doña Celia, a Filipina woman of 58 with a sharp jawline and high arched brows, short coiffed black hair with a faint silver streak at the left temple, small pearl earrings, in a deep-maroon silk house robe.
+- **Liza (rain):** Liza, a Filipina woman of 27 with an oval face, warm brown skin, soft brown eyes and a small mole just below the left corner of her lip, long straight black hair soaked and stuck to her face, in a rain-soaked plain pale-blue cotton blouse with a small gold flower brooch at the collar.
+- **Liza (wedding):** Liza, a Filipina woman of 27 with an oval face, warm brown skin, soft brown eyes and a small mole just below the left corner of her lip, long black hair pinned up under a short tulle veil, in an ivory satin wedding gown with long lace sleeves and a small gold flower brooch at the collar.
+- **Miguel (hotel):** Miguel, a tall broad-shouldered moreno Filipino man of 32 with deep tan-brown skin, a strong square jaw, thick straight brows, thick black hair with a slight wave swept back on top, light stubble and a charming half-smile, in a charcoal shirt with the top button open.
 - **Manang Pining:** Manang Pining, a short plump Filipina housekeeper of 65, grey hair in a tight bun, round wire glasses, a faded floral duster dress under a white apron.
 - **Ana:** Ana, a Filipina woman of 30 with high cheekbones, a sharp chin-length wavy bob, dark red lipstick and cool eyes, in a black turtleneck.
 - **The gate:** the front of a Filipino mansion at night in pouring rain, a tall black wrought-iron gate, a wet stone driveway reflecting a sodium-yellow lamp, the lit front door at the top of three steps.
@@ -49,7 +49,7 @@
 - **Voiceover:** Wala kang lugar sa bahay na 'to!
 - **Speaker:** Celia, on camera
 - **Refs:** Celia (night), the gate
-- **Visual:** Low-angle shot up the three steps: Doña Celia, a Filipina woman of 58 with a sharp jawline and high arched brows, short coiffed black hair with one silver streak at the left temple, small pearl earrings, in a deep-maroon silk house robe, stands framed in the lit front doorway, pointing out into the rain and shouting; rain sheets across the warm light; static. No subtitles, no on-screen text, no watermark, no logos.
+- **Visual:** Low-angle shot up the three steps: Doña Celia, a Filipina woman of 58 with a sharp jawline and high arched brows, short coiffed black hair with a faint silver streak at the left temple, small pearl earrings, in a deep-maroon silk house robe, stands framed in the lit front doorway, pointing out into the rain and shouting; rain sheets across the warm light; static. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Rain; thunder under her line.
 - **Beat:** Celia at her most villainous, after Ep 2's threat, so the viewer is unsure: did Miguel turn her?
 
@@ -57,7 +57,7 @@
 - **Voiceover:** Ma, please! Saan po ako pupunta?
 - **Speaker:** Liza, on camera
 - **Refs:** Liza (rain), the gate
-- **Visual:** Medium shot from above: Liza, a Filipina woman of 27 with an oval face, warm brown skin, soft brown eyes and a small mole above the right corner of her lip, long straight black hair soaked and stuck to her face, rain-soaked pale-blue cotton blouse with a small gold flower brooch, kneels on the wet stone driveway gathering clothes into the broken suitcase, looking up toward the door and pleading; heavy rain, sodium-yellow lamp light; slow crane down to her eye level. No subtitles, no on-screen text, no watermark, no logos.
+- **Visual:** Medium shot from above: Liza, a Filipina woman of 27 with an oval face, warm brown skin, soft brown eyes and a small mole just below the left corner of her lip, long straight black hair soaked and stuck to her face, rain-soaked pale-blue cotton blouse with a small gold flower brooch, kneels on the wet stone driveway gathering clothes into the broken suitcase, looking up toward the door and pleading; heavy rain, sodium-yellow lamp light; slow crane down to her eye level. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Rain; her voice breaking; strings.
 - **Beat:** Peak sympathy for the api, the setup for the second REWIND.
 
@@ -65,7 +65,7 @@
 - **Voiceover:** Bus ticket at pera. Tumakbo ka. 'Wag kang lilingon.
 - **Speaker:** Celia, on camera, whispering; Liza lips closed
 - **Refs:** Celia (night), Liza (rain), the gate
-- **Visual:** Close two-shot in the rain: Doña Celia, short coiffed black hair with one silver streak getting wet, deep-maroon silk house robe, bends down as if to sneer at Liza and presses a small plastic-wrapped envelope into Liza's soaked hand, whispering fast into her ear; Liza, soaked long black hair, small mole above the right corner of her lip, freezes with lips closed; sodium-yellow lamp; handheld close. No subtitles, no on-screen text, no watermark, no logos.
+- **Visual:** Close two-shot in the rain: Doña Celia, short coiffed black hair with a faint silver streak getting wet, deep-maroon silk house robe, bends down as if to sneer at Liza and presses a small plastic-wrapped envelope into Liza's soaked hand, whispering fast into her ear; Liza, soaked long black hair, small mole above the right corner of her lip, freezes with lips closed; sodium-yellow lamp; handheld close. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Rain drops to a hush under the whisper.
 - **Beat:** The viewer learns first: the eviction is an escape plan.
 
@@ -82,7 +82,7 @@
 - **Voiceover:** Ma'am, 'yan na ang pinakamagandang kontrabida scene na napanood ko.
 - **Speaker:** Pining, on camera; Celia lips closed, crying
 - **Refs:** Celia (night), Manang Pining, the foyer
-- **Visual:** Medium shot inside a dim foyer with a terrazzo floor and a single warm wall lamp: Doña Celia, deep-maroon silk house robe, damp hair with one silver streak, slides down the inside of a heavy carved wooden front door until she sits on the floor, crying silently with lips closed; Manang Pining, a short plump Filipina housekeeper of 65, grey hair in a tight bun, round wire glasses, floral duster dress under a white apron, kneels and holds her, speaking softly with teary eyes; static. No subtitles, no on-screen text, no watermark, no logos.
+- **Visual:** Medium shot inside a dim foyer with a terrazzo floor and a single warm wall lamp: Doña Celia, deep-maroon silk house robe, damp hair with a faint silver streak, slides down the inside of a heavy carved wooden front door until she sits on the floor, crying silently with lips closed; Manang Pining, a short plump Filipina housekeeper of 65, grey hair in a tight bun, round wire glasses, floral duster dress under a white apron, kneels and holds her, speaking softly with teary eyes; static. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Muffled rain through the door; soft piano.
 - **Beat:** Comic-tender beat: Pining's admiration hurts. Celia sacrificed the girl's love to save her life.
 
@@ -99,7 +99,7 @@
 - **Voiceover:** Hindi siya kasabwat. Siya pa ang nagtatanggol sa'kin.
 - **Speaker:** Liza, on camera, cool and steady
 - **Refs:** Liza (rain), the gate
-- **Visual:** Close-up from the front of Liza, a Filipina woman of 27 with an oval face, warm brown skin, soft brown eyes and a small mole above the right corner of her lip, soaked long black hair: her bowed head lifts and she is not crying but laughing softly; she touches the small gold flower brooch at her collar and speaks low and calm into it, eyes sharp; rain streaking past; cool desaturated grade; slow push-in. No subtitles, no on-screen text, no watermark, no logos.
+- **Visual:** Close-up from the front of Liza, a Filipina woman of 27 with an oval face, warm brown skin, soft brown eyes and a small mole just below the left corner of her lip, soaked long black hair: her bowed head lifts and she is not crying but laughing softly; she touches the small gold flower brooch at her collar and speaks low and calm into it, eyes sharp; rain streaking past; cool desaturated grade; slow push-in. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Rain muffles away; a low synth pulse.
 - **Beat:** Reversal one: the api is an operative. The brooch is a microphone (planted in Ep 1 and Ep 2).
 
@@ -123,7 +123,7 @@
 - **Voiceover:** Ma, hindi n'yo ako kailangang iligtas. Kailangan ko kayong kakampi.
 - **Speaker:** Liza, on camera; Celia lips closed
 - **Refs:** Liza (rain), Celia (night), the gate
-- **Visual:** Medium two-shot through the bars of the tall black wrought-iron gate in the rain: Doña Celia, deep-maroon silk house robe, damp hair with one silver streak, has opened the gate halfway and stares in shock; Liza, soaked long black hair, rain-soaked pale-blue blouse with a small gold flower brooch, stands straight and calm and speaks to her; sodium-yellow lamp; slow push between the bars. No subtitles, no on-screen text, no watermark, no logos.
+- **Visual:** Medium two-shot through the bars of the tall black wrought-iron gate in the rain: Doña Celia, deep-maroon silk house robe, damp hair with a faint silver streak, has opened the gate halfway and stares in shock; Liza, soaked long black hair, rain-soaked pale-blue blouse with a small gold flower brooch, stands straight and calm and speaks to her; sodium-yellow lamp; slow push between the bars. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Rain; the gate creaking.
 - **Beat:** The kontrabida and the api become a team.
 
@@ -131,7 +131,7 @@
 - **Voiceover:** Sino ka ba talaga? Kapatid ni Ana.
 - **Speaker:** Celia asks first, then Liza answers; each listener's lips closed while the other speaks
 - **Refs:** Celia (night), Liza (rain), the gate
-- **Visual:** Close over-the-shoulder exchange in the rain at the half-open gate: Doña Celia, a Filipina woman of 58 with short coiffed black hair with one silver streak, pearl earrings, deep-maroon silk house robe, asks her question; Liza, a Filipina woman of 27 with a small mole above the right corner of her lip, soaked long black hair, answers steadily; Celia's hand rises slowly to her mouth; sodium-yellow lamp; static. No subtitles, no on-screen text, no watermark, no logos.
+- **Visual:** Close over-the-shoulder exchange in the rain at the half-open gate: Doña Celia, a Filipina woman of 58 with short coiffed black hair with a faint silver streak, pearl earrings, deep-maroon silk house robe, asks her question; Liza, a Filipina woman of 27 with a small mole just below the left corner of her lip, soaked long black hair, answers steadily; Celia's hand rises slowly to her mouth; sodium-yellow lamp; static. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Rain stops for a beat of silence on "Ana".
 - **Beat:** The answer that connects every episode.
 
@@ -147,7 +147,7 @@
 - **Voiceover:** Alam na nilang dalawa. Si Mama, at ang kapatid mo.
 - **Speaker:** Miguel, on camera, on a phone call
 - **Refs:** Miguel (hotel), the hotel room
-- **Visual:** Medium shot in a dark high-floor hotel room in Manila: Miguel, a tall Filipino man of 32 with clean-cut short black hair and light stubble, in a charcoal shirt with the top button open, sits on the end of the bed, a phone to his ear, a second phone lying face-up on the bed glowing with a blurred, unreadable security-camera view; he speaks calmly, without his smile; floor-to-ceiling window streaked with rain, city lights blurred; slow push-in. No subtitles, no on-screen text, no watermark, no logos.
+- **Visual:** Medium shot in a dark high-floor hotel room in Manila: Miguel, a tall broad-shouldered moreno Filipino man of 32 with a strong square jaw, thick black hair swept back and light stubble, in a charcoal shirt with the top button open, sits on the end of the bed, a phone to his ear, a second phone lying face-up on the bed glowing with a blurred, unreadable security-camera view; he speaks calmly, without his smile; floor-to-ceiling window streaked with rain, city lights blurred; slow push-in. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** City hum; the rain on glass.
 - **Beat:** He was never on a business trip. He watched everything.
 
