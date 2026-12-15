@@ -1,0 +1,24 @@
+{
+  "name": "shopee-drama",
+  "description": "Short vertical drama series (Shopee Drama style): photoreal Filipino teleserye, Taglish on-camera dialogue with native multi-speaker audio (Omni), Flow Characters with locked voices, off-screen and inner-voice lines recorded as separate voice passes.",
+  "platform": "Google Flow",
+  "aspect": "9:16",
+  "allowed_seconds": [3, 4, 5, 6, 7, 8],
+  "seconds_per_word": 0.42,
+  "default_mode": "on-camera",
+  "modes": ["on-camera", "voiceover", "hero"],
+  "faces": "closed-mouth-or-away",
+  "base_look": "Photoreal Filipino teleserye drama, cinema camera with a 50 mm lens look and shallow depth of field, real skin texture with pores and flyaway hair, natural human weight and motion, 24 fps feel, vertical 9:16.",
+  "closing": "Clean frame, free of subtitles, captions, watermarks and logos.",
+  "prompt_words": {"min": 30, "warn_over": 190, "max": 260},
+  "needs_reference_images": true,
+  "dialogue": true,
+  "allow_repeats": ["alam", "ma", "ma'am", "anak", "liza", "miguel", "ana"],
+  "visual_rules": [
+    "Every recurring person is a Flow Character called with @Name (face plus locked custom voice); also attach the outfit, place and prop reference images the clip lists, most important first.",
+    "On-camera lines are quoted word for word with the speaker named and a short tone note; anyone else in frame keeps lips closed.",
+    "Inner-voice and off-screen lines are voiceover clips: the picture is generated with ambient sound only, and the lines come from a separate voice-pass clip of the same Flow Character, laid under the picture in the edit.",
+    "REWIND scenes carry a cool, slightly desaturated grade; present scenes are warm and natural.",
+    "No readable text, phone screens face away or show only a photo; titles such as REWIND and Itutuloy are added in the edit."
+  ]
+}

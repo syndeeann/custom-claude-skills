@@ -1,0 +1,56 @@
+{
+  "title": "KONTRABIDA — voice passes (inner-voice and off-screen lines)",
+  "project": "kontrabida",
+  "platform": "Google Flow, Omni 1.2 Flash with the Flow Character only, 1 output per generation",
+  "aspect": "9:16",
+  "clips": [
+    {
+      "n": 1,
+      "seconds": 7.0,
+      "mode": "on-camera",
+      "hero": false,
+      "voiceover": "Ang ganda ng kasal. Gaya ng dalawang nauna. Kung sisigaw ako, anak ko ang makukulong.",
+      "visual": "Static medium shot from behind @Celia, a Filipina woman of 58, in a deep-maroon silk house robe, face unseen, standing still in a quiet, dim room with plain walls and one warm table lamp. Close to the microphone, as private thoughts, she says, quiet and wistful: \"Ang ganda ng kasal.\" A beat, in flat dread: \"Gaya ng dalawang nauna.\" After a longer pause, tight and frightened, quick shallow breath: \"Kung sisigaw ako, anak ko ang makukulong.\" Ambient sound: near-silent room tone. Photoreal Filipino teleserye drama, cinema camera with a 50 mm lens look and shallow depth of field, real skin texture with pores and flyaway hair, natural human weight and motion, 24 fps feel, vertical 9:16. Clean frame, free of subtitles, captions, watermarks and logos."
+    },
+    {
+      "n": 2,
+      "seconds": 6.0,
+      "mode": "on-camera",
+      "hero": false,
+      "voiceover": "Kung tatahimik ako, siya ang mamamatay. Kung teleserye 'to, ako ang kontrabida. Sige.",
+      "visual": "Static medium shot from behind @Celia, a Filipina woman of 58, in a deep-maroon silk house robe, face unseen, in a quiet, dim room with plain walls and one warm table lamp. Close to the microphone, as private thoughts, she says, trembling: \"Kung tatahimik ako, siya ang mamamatay.\" Then dry and bitter, almost a joke to herself: \"Kung teleserye 'to, ako ang kontrabida.\" A pause, final and steely: \"Sige.\" Ambient sound: near-silent room tone. Photoreal Filipino teleserye drama, cinema camera with a 50 mm lens look and shallow depth of field, real skin texture with pores and flyaway hair, natural human weight and motion, 24 fps feel, vertical 9:16. Clean frame, free of subtitles, captions, watermarks and logos."
+    },
+    {
+      "n": 3,
+      "seconds": 4.0,
+      "mode": "on-camera",
+      "hero": false,
+      "voiceover": "Ma'am, mas mataray pa! Ma'am, 'yung kilay!",
+      "visual": "Static medium shot from behind @Pining, a short plump Filipina woman of 65, the family housekeeper, in a faded floral duster dress under a white apron, face unseen, peeking around a doorframe in a quiet, dim room with plain walls and one warm table lamp. She says in a hissed whisper, cheering like a coach: \"Ma'am, mas mataray pa!\" A beat, urgent and comic: \"Ma'am, 'yung kilay!\" Ambient sound: near-silent room tone. Photoreal Filipino teleserye drama, cinema camera with a 50 mm lens look and shallow depth of field, real skin texture with pores and flyaway hair, natural human weight and motion, 24 fps feel, vertical 9:16. Clean frame, free of subtitles, captions, watermarks and logos."
+    },
+    {
+      "n": 4,
+      "seconds": 6.0,
+      "mode": "on-camera",
+      "hero": false,
+      "voiceover": "Pinagawa raw niya ang preno kahapon. Tatlong beses na ngayong linggo. Hindi niya alam.",
+      "visual": "Static medium shot from behind @Celia, a Filipina woman of 58, in a deep-maroon silk house robe, face unseen, in a quiet, dim room with plain walls and one warm table lamp. Close to the microphone, as private thoughts, she says with quiet horror, the realisation landing mid-sentence: \"Pinagawa raw niya ang preno kahapon.\" After a long pause, weary and sad: \"Tatlong beses na ngayong linggo.\" Almost tender: \"Hindi niya alam.\" Ambient sound: near-silent room tone. Photoreal Filipino teleserye drama, cinema camera with a 50 mm lens look and shallow depth of field, real skin texture with pores and flyaway hair, natural human weight and motion, 24 fps feel, vertical 9:16. Clean frame, free of subtitles, captions, watermarks and logos."
+    },
+    {
+      "n": 5,
+      "seconds": 3.0,
+      "mode": "on-camera",
+      "hero": false,
+      "voiceover": "Lumayas ka!",
+      "visual": "Static medium shot from behind @Celia, a Filipina woman of 58, in a deep-maroon silk house robe, face unseen, in a quiet, dim room with plain walls and one warm table lamp; she says in a loud, harsh shout of theatrical villain fury: \"Lumayas ka!\" Ambient sound: room tone. Photoreal Filipino teleserye drama, cinema camera with a 50 mm lens look and shallow depth of field, real skin texture with pores and flyaway hair, natural human weight and motion, 24 fps feel, vertical 9:16. Clean frame, free of subtitles, captions, watermarks and logos."
+    },
+    {
+      "n": 6,
+      "seconds": 8.0,
+      "mode": "on-camera",
+      "hero": false,
+      "voiceover": "Hindi ko iinumin. Gusto ko lang makita niya akong uminom. Pinakasalan ko siya para sa ate ko.",
+      "visual": "Static medium shot from behind @Liza, a Filipina woman of 27, long black hair worn loose, in a plain pale-blue cotton blouse, face unseen, in a quiet, dim room with plain walls and one warm table lamp. Close to the microphone, as private thoughts, she says, calm, cold and precise: \"Hindi ko iinumin. Gusto ko lang makita niya akong uminom.\" After a long pause, with quiet grief held under determination: \"Pinakasalan ko siya para sa ate ko.\" Ambient sound: near-silent room tone. Photoreal Filipino teleserye drama, cinema camera with a 50 mm lens look and shallow depth of field, real skin texture with pores and flyaway hair, natural human weight and motion, 24 fps feel, vertical 9:16. Clean frame, free of subtitles, captions, watermarks and logos."
+    }
+  ]
+}

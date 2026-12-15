@@ -1,0 +1,136 @@
+{
+  "title": "KONTRABIDA Ep 3 — Palayasin — generation prompts",
+  "project": "kontrabida",
+  "platform": "Google Flow, Omni 1.2 Flash (ingredients + Flow Characters), 1 output per generation",
+  "aspect": "9:16",
+  "clips": [
+    {
+      "n": 1,
+      "seconds": 4.0,
+      "mode": "voiceover",
+      "hero": false,
+      "voiceover": "Lumayas ka!",
+      "visual": "Static low wide shot at ground level: the front of a modern luxury Manila mansion at night in pouring rain: a tall black steel slatted gate, a wet grey stone driveway reflecting a warm street lamp, three wide stone steps up to a tall lit walnut front door. A hard-shell suitcase flies out of the lit doorway at the top of the steps, hits the stones and bursts open, clothes spilling into puddles. Ambient sound: roaring rain, the shell cracking. Photoreal Filipino teleserye drama, cinema camera with a 50 mm lens look and shallow depth of field, real skin texture with pores and flyaway hair, natural human weight and motion, 24 fps feel, vertical 9:16. Clean frame, free of subtitles, captions, watermarks and logos."
+    },
+    {
+      "n": 2,
+      "seconds": 5.0,
+      "mode": "on-camera",
+      "hero": false,
+      "voiceover": "Wala kang lugar sa bahay na 'to!",
+      "visual": "Static low-angle shot up the steps of the front of a modern luxury Manila mansion at night in pouring rain: a tall black steel slatted gate, a wet grey stone driveway reflecting a warm street lamp, three wide stone steps up to a tall lit walnut front door: @Celia, a Filipina woman of 58, in a deep-maroon silk house robe, small pearl earrings stands framed in the lit doorway, pointing out into the downpour, and says in a theatrical shout, fury masking pain, her pitch slightly too high and close to breaking: \"Wala kang lugar sa bahay na 'to!\" Sheets of water slash across the glow. Ambient sound: thunder under her line. Photoreal Filipino teleserye drama, cinema camera with a 50 mm lens look and shallow depth of field, real skin texture with pores and flyaway hair, natural human weight and motion, 24 fps feel, vertical 9:16. Clean frame, free of subtitles, captions, watermarks and logos."
+    },
+    {
+      "n": 3,
+      "seconds": 6.0,
+      "mode": "on-camera",
+      "hero": false,
+      "voiceover": "Ma, please! Saan po ako pupunta?",
+      "visual": "Medium shot from above, slow crane down to eye level: @Liza, a Filipina woman of 27, soaked by rain, black hair plastered to her face, in a drenched pale-blue cotton blouse with a small gold flower brooch at the collar kneels on the wet driveway gathering clothes into the broken suitcase, looking up toward the door, and says, desperate and crying, breath ragged: \"Ma, please! Saan po ako pupunta?\" The front of a modern luxury Manila mansion at night in pouring rain: a tall black steel slatted gate, a wet grey stone driveway reflecting a warm street lamp, three wide stone steps up to a tall lit walnut front door. Ambient sound: a heavy downpour hammering, distant thunder. Photoreal Filipino teleserye drama, cinema camera with a 50 mm lens look and shallow depth of field, real skin texture with pores and flyaway hair, natural human weight and motion, 24 fps feel, vertical 9:16. Clean frame, free of subtitles, captions, watermarks and logos."
+    },
+    {
+      "n": 4,
+      "seconds": 7.0,
+      "mode": "on-camera",
+      "hero": false,
+      "voiceover": "Bus ticket at pera. Tumakbo ka. 'Wag kang lilingon.",
+      "visual": "Handheld close two-shot in the rain at the front of a modern luxury Manila mansion at night in pouring rain: a tall black steel slatted gate, a wet grey stone driveway reflecting a warm street lamp, three wide stone steps up to a tall lit walnut front door: @Celia, a Filipina woman of 58, in a deep-maroon silk house robe, small pearl earrings, her hair getting drenched, bends down as if to sneer and presses a small plastic-wrapped envelope into the hand of @Liza, a Filipina woman of 27, soaked by rain, black hair plastered to her face, in a drenched pale-blue cotton blouse with a small gold flower brooch at the collar, and says in a fast, urgent whisper into her ear, fierce and loving, the mask slipping: \"Bus ticket at pera. Tumakbo ka. 'Wag kang lilingon.\" The younger woman freezes, lips closed. Ambient sound: the downpour dropping to a hush. Photoreal Filipino teleserye drama, cinema camera with a 50 mm lens look and shallow depth of field, real skin texture with pores and flyaway hair, natural human weight and motion, 24 fps feel, vertical 9:16. Clean frame, free of subtitles, captions, watermarks and logos."
+    },
+    {
+      "n": 5,
+      "seconds": 3.0,
+      "mode": "hero",
+      "hero": true,
+      "voiceover": "",
+      "visual": "Static close shot: a tall black steel slatted gate swings shut in pouring rain and clangs closed, water spraying off the bars, a warm street lamp flaring behind. Ambient sound: a heavy iron boom, a hissing downpour. Photoreal Filipino teleserye drama, cinema camera with a 50 mm lens look and shallow depth of field, real skin texture with pores and flyaway hair, natural human weight and motion, 24 fps feel, vertical 9:16. Clean frame, free of subtitles, captions, watermarks and logos."
+    },
+    {
+      "n": 6,
+      "seconds": 6.0,
+      "mode": "on-camera",
+      "hero": false,
+      "voiceover": "Ma'am, 'yan na ang pinakamagandang kontrabida scene na napanood ko.",
+      "visual": "Static medium shot in the modern foyer inside the tall walnut front door: white marble floor, a single brass wall light, a rain-streaked glass panel beside the door: @Celia, a Filipina woman of 58, in a deep-maroon silk house robe, small pearl earrings, her damp hair showing a faint silver streak, slides down the inside of the entrance until she sits on the floor, crying silently with lips closed; @Pining, a short plump Filipina woman of 65, the family housekeeper, in a faded floral duster dress under a white apron, round wire glasses kneels, holds her and says softly, admiring, half-joking, eyes wet: \"Ma'am, 'yan na ang pinakamagandang kontrabida scene na napanood ko.\" Ambient sound: muffled rain outside. Photoreal Filipino teleserye drama, cinema camera with a 50 mm lens look and shallow depth of field, real skin texture with pores and flyaway hair, natural human weight and motion, 24 fps feel, vertical 9:16. Clean frame, free of subtitles, captions, watermarks and logos."
+    },
+    {
+      "n": 7,
+      "seconds": 3.0,
+      "mode": "hero",
+      "hero": true,
+      "voiceover": "",
+      "visual": "Static medium shot from behind the closed steel slatted gate looking out: @Liza, a Filipina woman of 27, soaked by rain, black hair plastered to her face, in a drenched pale-blue cotton blouse with a small gold flower brooch at the collar stands on the driveway, head bowed, face hidden, shoulders shaking, the broken suitcase at her feet, in the downpour under a warm street lamp. Ambient sound: steady drumming on stone. Photoreal Filipino teleserye drama, cinema camera with a 50 mm lens look and shallow depth of field, real skin texture with pores and flyaway hair, natural human weight and motion, 24 fps feel, vertical 9:16. Clean frame, free of subtitles, captions, watermarks and logos."
+    },
+    {
+      "n": 8,
+      "seconds": 7.0,
+      "mode": "on-camera",
+      "hero": false,
+      "voiceover": "Hindi siya kasabwat. Siya pa ang nagtatanggol sa'kin.",
+      "visual": "Close-up from the front, slow push-in: @Liza, a Filipina woman of 27, soaked by rain, black hair plastered to her face, in a drenched pale-blue cotton blouse with a small gold flower brooch at the collar lifts her bowed head and is not crying but chuckling softly; she touches the brooch at her collar and says low into it, calm and steady after a small amused laugh, eyes sharp, a completely different woman: \"Hindi siya kasabwat. Siya pa ang nagtatanggol sa'kin.\" Rain streaks past under a warm street lamp. Cool, slightly desaturated grade. Ambient sound: the downpour muffling away. Photoreal Filipino teleserye drama, cinema camera with a 50 mm lens look and shallow depth of field, real skin texture with pores and flyaway hair, natural human weight and motion, 24 fps feel, vertical 9:16. Clean frame, free of subtitles, captions, watermarks and logos."
+    },
+    {
+      "n": 9,
+      "seconds": 6.0,
+      "mode": "voiceover",
+      "hero": false,
+      "voiceover": "Hindi ko iinumin. Gusto ko lang makita niya akong uminom.",
+      "visual": "Static flashback close-up at the wedding: @Liza, a Filipina woman of 27, in soft-glam bridal makeup and a modern ivory bridal gown with sheer long lace sleeves, a short tulle veil over pinned-up black hair, a small gold flower brooch at the collar holds a crystal wine glass with a thin gold band around its rim, filled with red wine against her closed lips without drinking, eyes sharp and fixed off-frame; warm fairy lights and glass lanterns blurred behind on the Tagaytay ridge. Soft, dreamy, hazy grade. Ambient sound: a muffled party, a tape-rewind flutter. Photoreal Filipino teleserye drama, cinema camera with a 50 mm lens look and shallow depth of field, real skin texture with pores and flyaway hair, natural human weight and motion, 24 fps feel, vertical 9:16. Clean frame, free of subtitles, captions, watermarks and logos."
+    },
+    {
+      "n": 10,
+      "seconds": 5.0,
+      "mode": "voiceover",
+      "hero": false,
+      "voiceover": "Pinakasalan ko siya para sa ate ko.",
+      "visual": "Static extreme close-up of a phone in a wet hand under the rain, its lock image only a faded childhood photograph of two Filipina sisters in school uniforms, lips pressed into shy smiles, the elder one with a chin-length bob; a thumb wipes raindrops off that girl's face. Ambient sound: pattering on glass, a distant car passing. Photoreal Filipino teleserye drama, cinema camera with a 50 mm lens look and shallow depth of field, real skin texture with pores and flyaway hair, natural human weight and motion, 24 fps feel, vertical 9:16. Clean frame, free of subtitles, captions, watermarks and logos."
+    },
+    {
+      "n": 11,
+      "seconds": 7.0,
+      "mode": "on-camera",
+      "hero": false,
+      "voiceover": "Ma, hindi n'yo ako kailangang iligtas. Kailangan ko kayong kakampi.",
+      "visual": "Medium two-shot through the bars of the tall black steel slatted gate in the rain, slow push between them: @Celia, a Filipina woman of 58, in a deep-maroon silk house robe, small pearl earrings, damp hair, has pulled it open halfway and stares in shock, lips closed; @Liza, a Filipina woman of 27, soaked by rain, black hair plastered to her face, in a drenched pale-blue cotton blouse with a small gold flower brooch at the collar stands straight and calm and says, respectful, firm and kind, an offer and not a plea: \"Ma, hindi n'yo ako kailangang iligtas. Kailangan ko kayong kakampi.\" A warm street lamp overhead. Ambient sound: steady downpour, metal creaking. Photoreal Filipino teleserye drama, cinema camera with a 50 mm lens look and shallow depth of field, real skin texture with pores and flyaway hair, natural human weight and motion, 24 fps feel, vertical 9:16. Clean frame, free of subtitles, captions, watermarks and logos."
+    },
+    {
+      "n": 12,
+      "seconds": 6.0,
+      "mode": "on-camera",
+      "hero": false,
+      "voiceover": "Sino ka ba talaga? Kapatid ni Ana.",
+      "visual": "Static close over-the-shoulder exchange in the rain at the half-open gate: @Celia, a Filipina woman of 58, in a deep-maroon silk house robe, small pearl earrings asks, shaken and demanding, almost a whisper: \"Sino ka ba talaga?\" @Liza, a Filipina woman of 27, soaked by rain, black hair plastered to her face, in a drenched pale-blue cotton blouse with a small gold flower brooch at the collar answers softly and steadily, heavy with meaning on the final word: \"Kapatid ni Ana.\" The older woman's hand rises slowly to her mouth. Each listener keeps lips closed while the other speaks. Warm street lamp glow. Ambient sound: the downpour stopping for a beat of silence. Photoreal Filipino teleserye drama, cinema camera with a 50 mm lens look and shallow depth of field, real skin texture with pores and flyaway hair, natural human weight and motion, 24 fps feel, vertical 9:16. Clean frame, free of subtitles, captions, watermarks and logos."
+    },
+    {
+      "n": 13,
+      "seconds": 4.0,
+      "mode": "on-camera",
+      "hero": false,
+      "voiceover": "Twist 'to. Kailangan ko ng popcorn.",
+      "visual": "Static medium shot: @Pining, a short plump Filipina woman of 65, the family housekeeper, in a faded floral duster dress under a white apron, round wire glasses peeks out of the lit walnut doorway holding an umbrella, eyes wide, and says under her breath, awed and comic: \"Twist 'to. Kailangan ko ng popcorn.\" Rain falls in the foreground under warm porch light. Ambient sound: a crack of thunder. Photoreal Filipino teleserye drama, cinema camera with a 50 mm lens look and shallow depth of field, real skin texture with pores and flyaway hair, natural human weight and motion, 24 fps feel, vertical 9:16. Clean frame, free of subtitles, captions, watermarks and logos."
+    },
+    {
+      "n": 14,
+      "seconds": 7.0,
+      "mode": "on-camera",
+      "hero": false,
+      "voiceover": "Alam na nilang dalawa. Si Mama, at ang kapatid mo.",
+      "visual": "Slow push-in, medium shot in a dark high-floor hotel room in Manila, floor-to-ceiling window streaked with rain, city lights blurred beyond, one low lamp: @Miguel, a tall moreno Filipino man of 32, in a charcoal shirt with the top button open sits on the end of the bed with a phone to his ear, a second handset glowing beside him with a blurred grey security-camera feed, and says, flat, cold and businesslike, the warm smile gone: \"Alam na nilang dalawa. Si Mama, at ang kapatid mo.\" Ambient sound: city hum, drops on the pane. Photoreal Filipino teleserye drama, cinema camera with a 50 mm lens look and shallow depth of field, real skin texture with pores and flyaway hair, natural human weight and motion, 24 fps feel, vertical 9:16. Clean frame, free of subtitles, captions, watermarks and logos."
+    },
+    {
+      "n": 15,
+      "seconds": 7.0,
+      "mode": "on-camera",
+      "hero": false,
+      "voiceover": "Edi gaya ng dati. Malalim pa naman ang dagat sa Batangas.",
+      "visual": "Over-the-shoulder shot from behind @Ana, a Filipina woman of 30 with a sharp chin-length wavy bob and dark red lipstick, in a black turtleneck standing at the window of a dark high-floor hotel room in Manila, floor-to-ceiling window streaked with rain, city lights blurred beyond, one low lamp, her face unseen, holding a crystal wine glass with a thin gold band around its rim, filled with red wine; very slow push toward her. She says, low, unhurried and amused, talking about murder like a dinner plan: \"Edi gaya ng dati. Malalim pa naman ang dagat sa Batangas.\" @Miguel, a tall moreno Filipino man of 32, in a charcoal shirt with the top button open sits soft-focus on the bed behind her, lips closed. Ambient sound: city hum, crystal touching a ring. Photoreal Filipino teleserye drama, cinema camera with a 50 mm lens look and shallow depth of field, real skin texture with pores and flyaway hair, natural human weight and motion, 24 fps feel, vertical 9:16. Clean frame, free of subtitles, captions, watermarks and logos."
+    },
+    {
+      "n": 16,
+      "seconds": 5.0,
+      "mode": "hero",
+      "hero": true,
+      "voiceover": "",
+      "visual": "Very gradual push-in, close-up: @Ana, a Filipina woman of 30 with a sharp chin-length wavy bob and dark red lipstick, in a black turtleneck turns slowly from the rain-streaked window to face the camera and gives a small cold smile, lips closed; city lights reflected behind her. Ambient sound: silence, one deep drum. Photoreal Filipino teleserye drama, cinema camera with a 50 mm lens look and shallow depth of field, real skin texture with pores and flyaway hair, natural human weight and motion, 24 fps feel, vertical 9:16. Clean frame, free of subtitles, captions, watermarks and logos."
+    }
+  ]
+}

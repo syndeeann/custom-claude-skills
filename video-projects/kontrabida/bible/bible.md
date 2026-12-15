@@ -4,7 +4,7 @@ Status: **identity sheets approved by owner 2026-12-15** (Miguel = v2). Outfits,
 
 ## Style card (ends every prompt)
 
-Photoreal live-action Filipino teleserye drama, shot on a cinema camera with a 50 mm lens look and shallow depth of field; real skin texture with pores, fine lines and flyaway hair; every light has a visible source (capiz lanterns, window daylight, a bedside lamp, a sodium street lamp) and shadows agree with it; warm amber and deep green palette for the wedding and house, cool teal and sodium yellow for night and rain; natural human weight and motion, steady handheld or slow dolly camera, 24 fps feel; vertical 9:16. Off-style: plastic or airbrushed skin, cartoon or 3D-render look, oversaturated colour, sliding feet, frantic cuts, any text in frame.
+Photoreal live-action Filipino teleserye drama, shot on a cinema camera with a 50 mm lens look and shallow depth of field; real skin texture with pores, fine lines and flyaway hair; every light has a visible source (glass lanterns and fairy lights, window daylight, a brass bedside lamp, a warm street lamp) and shadows agree with it; warm amber and deep green palette for the wedding and house, cool teal and sodium yellow for night and rain; natural human weight and motion, steady handheld or slow dolly camera, 24 fps feel; vertical 9:16. Off-style: plastic or airbrushed skin, cartoon or 3D-render look, oversaturated colour, sliding feet, frantic cuts, any text in frame.
 
 **Palette:** emerald #1F5E4A · warm amber #E3A857 · ivory #F2EADB · deep maroon #5C1A22 · night teal #1E3A40.
 
@@ -48,7 +48,8 @@ Each identity sheet: one image, plain light-grey studio background, soft even li
 |---|---|---|
 | Gold-rim glass | a crystal wine glass with a thin gold band around its rim, filled with red wine; the only gold-rimmed glass among plain crystal ones | Ep 1, Ep 3 |
 | Gold flower brooch | a small gold flower brooch, five petals, at the collar | Ep 1-3 |
-| Wedding photos | Miguel with Ana (bob) and Miguel with Rica (curly hair), framed | Ep 1 |
+| Wedding photos | Miguel with Ana (bob clearly visible, veil behind) and Miguel with Rica (curly hair), framed | Ep 1 |
+| Sisters phone photo | faded childhood photo of two sisters in school uniforms, the older one with a chin-length bob, on a phone in a wet hand | Ep 3 |
 
 ## Places (one wide + one medium each, fixed time and light)
 **House design language (pasted in every mansion room):** a modern luxury Manila mansion (Valderama house), contemporary tropical-modern: polished white marble floors, warm walnut wood panels, floor-to-ceiling glass onto a lush garden, brass accents, sculptural designer lighting.
@@ -86,3 +87,5 @@ Images stay in Flow's project "KONTRABIDA" and the owner's computer, never in gi
 - 2026-12-15: owner found the first gown old-fashioned; edited to a modern designer gown (illusion neckline, sheer lace sleeves, crepe A-line, cathedral veil), same face, makeup and brooch. This is the final Liza (wedding) reference.
 - 2026-12-15: 10 locations (9:16) and 4 props made in Flow (x1, 0 credits): reception, service kitchen, hallway, dining room, kitchen, garage, bedroom, rain gate, foyer, hotel room; gold-rim glass; Miguel+Ana and Miguel+Rica framed wedding photos; childhood sisters phone wallpaper. Awaiting owner approval.
 - 2026-12-15: owner: house should not look old, kitchen looked like an ordinary house, wedding garden had a house. All mansion rooms regenerated as one modern luxury house (shared design language); reception moved to a Tagaytay ridge with Taal view; service kitchen moved to the venue. Scripts updated to match. Old heritage-style locations retired.
+- 2026-12-15: owner approved locations; two prop fixes by image edit (x1, 0 credits): Miguel+Ana wedding photo now shows Ana's chin-length wavy bob and dark red lips with the veil pinned behind; sisters phone photo now gives the older girl a chin-length bob (Ep 3 reveal clue). Style card light sources updated to the modern sets (no capiz, no sodium).
+- 2026-12-15: final clip prompts written (prompts/001-003 + voice-passes, ai-prompt-expert profile shopee-drama, lint OK). Inner-voice and off-screen lines come from 6 voice-pass clips. Awaiting owner OK on the credit plan before any clip.

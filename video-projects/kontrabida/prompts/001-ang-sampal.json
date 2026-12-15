@@ -1,0 +1,144 @@
+{
+  "title": "KONTRABIDA Ep 1 — Ang Sampal — generation prompts",
+  "project": "kontrabida",
+  "platform": "Google Flow, Omni 1.2 Flash (ingredients + Flow Characters), 1 output per generation",
+  "aspect": "9:16",
+  "clips": [
+    {
+      "n": 1,
+      "seconds": 5.0,
+      "mode": "hero",
+      "hero": true,
+      "voiceover": "",
+      "visual": "Slow-motion medium shot at the head table, camera locked at shoulder height. @Celia, a Filipina woman of 58, in an emerald-green silk terno dress with stiff butterfly sleeves, small pearl earrings and a single-strand pearl necklace flings a glassful of red wine across the chest of @Liza, a Filipina woman of 27, in soft-glam bridal makeup and a modern ivory bridal gown with sheer long lace sleeves, a short tulle veil over pinned-up black hair, a small gold flower brooch at the collar; it arcs and spreads over the bodice while the bride flinches, eyes shut, lips pressed together. An evening garden wedding reception on a Tagaytay ridge overlooking Taal Lake, round tables with white linen and white-and-blush flowers, clear acrylic chairs, warm fairy lights and hanging glass lanterns, golden late-dusk light; frozen onlookers in soft blur. Ambient sound: a sharp collective gasp, liquid splashing, a chair scraping. Photoreal Filipino teleserye drama, cinema camera with a 50 mm lens look and shallow depth of field, real skin texture with pores and flyaway hair, natural human weight and motion, 24 fps feel, vertical 9:16. Clean frame, free of subtitles, captions, watermarks and logos."
+    },
+    {
+      "n": 2,
+      "seconds": 3.0,
+      "mode": "hero",
+      "hero": true,
+      "voiceover": "",
+      "visual": "Over-the-shoulder shot from behind @Celia, a Filipina woman of 58, in an emerald-green silk terno dress with stiff butterfly sleeves, small pearl earrings and a single-strand pearl necklace, her silver-streaked hair sharp in the foreground, as her open palm swings in one fast arc and @Liza, a Filipina woman of 27, in soft-glam bridal makeup and a modern ivory bridal gown with sheer long lace sleeves, a short tulle veil over pinned-up black hair, a small gold flower brooch at the collar snaps her head aside from the blow, veil whipping, red stains across the bodice, lips sealed. An evening garden wedding reception on a Tagaytay ridge overlooking Taal Lake, round tables with white linen and white-and-blush flowers, clear acrylic chairs, warm fairy lights and hanging glass lanterns, golden late-dusk light, blurred. Steady handheld. Ambient sound: one crisp slap, a hush falling over the crowd, a lantern creaking. Photoreal Filipino teleserye drama, cinema camera with a 50 mm lens look and shallow depth of field, real skin texture with pores and flyaway hair, natural human weight and motion, 24 fps feel, vertical 9:16. Clean frame, free of subtitles, captions, watermarks and logos."
+    },
+    {
+      "n": 3,
+      "seconds": 4.0,
+      "mode": "on-camera",
+      "hero": false,
+      "voiceover": "Hindi ka bagay sa pamilyang 'to.",
+      "visual": "Low-angle close-up of @Celia, a Filipina woman of 58, in an emerald-green silk terno dress with stiff butterfly sleeves, small pearl earrings and a single-strand pearl necklace, chin raised, staring imperiously down at the bride just off-frame, lantern glow rimming her cheekbone; very gradual push-in. She says, unhurried, icy and contemptuous, each syllable measured and carrying across the hushed crowd: \"Hindi ka bagay sa pamilyang 'to.\" An evening garden wedding reception on a Tagaytay ridge overlooking Taal Lake, round tables with white linen and white-and-blush flowers, clear acrylic chairs, warm fairy lights and hanging glass lanterns, golden late-dusk light, softly blurred behind her. Ambient sound: total silence beneath her, a wind chime tinkling faintly. Photoreal Filipino teleserye drama, cinema camera with a 50 mm lens look and shallow depth of field, real skin texture with pores and flyaway hair, natural human weight and motion, 24 fps feel, vertical 9:16. Clean frame, free of subtitles, captions, watermarks and logos."
+    },
+    {
+      "n": 4,
+      "seconds": 4.0,
+      "mode": "on-camera",
+      "hero": false,
+      "voiceover": "Ma! Tama na!",
+      "visual": "Handheld medium shot pushing in: @Miguel, a tall moreno Filipino man of 32, in a white piña barong tagalog rushes into frame, wraps an arm around @Liza, a Filipina woman of 27, in soft-glam bridal makeup and a modern ivory bridal gown with sheer long lace sleeves, a short tulle veil over pinned-up black hair, a small gold flower brooch at the collar, pulling her face against his chest, and says in an alarmed, protective shout toward his mother off-frame, a touch performed for everyone watching: \"Ma! Tama na!\" The bride keeps her lips closed, wine stains across her bodice. An evening garden wedding reception on a Tagaytay ridge overlooking Taal Lake, round tables with white linen and white-and-blush flowers, clear acrylic chairs, warm fairy lights and hanging glass lanterns, golden late-dusk light. Ambient sound: onlookers murmuring, rising. Photoreal Filipino teleserye drama, cinema camera with a 50 mm lens look and shallow depth of field, real skin texture with pores and flyaway hair, natural human weight and motion, 24 fps feel, vertical 9:16. Clean frame, free of subtitles, captions, watermarks and logos."
+    },
+    {
+      "n": 5,
+      "seconds": 4.0,
+      "mode": "on-camera",
+      "hero": false,
+      "voiceover": "Ano pong ginawa ko?",
+      "visual": "Tight static close-up of @Liza, a Filipina woman of 27, in soft-glam bridal makeup and a modern ivory bridal gown with sheer long lace sleeves, a short tulle veil over pinned-up black hair, a small gold flower brooch at the collar, a red slap mark on her cheek and tears running through her mascara, the brooch catching warm glints. She says in a broken whisper, trembling and genuinely confused, her voice cracking on the third word: \"Ano pong ginawa ko?\" An evening garden wedding reception on a Tagaytay ridge overlooking Taal Lake, round tables with white linen and white-and-blush flowers, clear acrylic chairs, warm fairy lights and hanging glass lanterns, golden late-dusk light, golden bokeh behind. Ambient sound: her shaky breath, distant crickets. Photoreal Filipino teleserye drama, cinema camera with a 50 mm lens look and shallow depth of field, real skin texture with pores and flyaway hair, natural human weight and motion, 24 fps feel, vertical 9:16. Clean frame, free of subtitles, captions, watermarks and logos."
+    },
+    {
+      "n": 6,
+      "seconds": 5.0,
+      "mode": "on-camera",
+      "hero": false,
+      "voiceover": "I-post mo na, mare. Trending 'to.",
+      "visual": "Slightly handheld medium two-shot at a guest table: two Filipina women in their sixties wearing bright sequined Filipiniana gowns lean together; one holds up a phone sideways to film the scene, its rear toward camera, her mouth closed in a grin, while her friend, wide-eyed with delight, says in her ear in a giddy, fast whisper, barely holding in a giggle: \"I-post mo na, mare. Trending 'to.\" An evening garden wedding reception on a Tagaytay ridge overlooking Taal Lake, round tables with white linen and white-and-blush flowers, clear acrylic chairs, warm fairy lights and hanging glass lanterns, golden late-dusk light. Ambient sound: a shutter click, a stifled snort of laughter. Photoreal Filipino teleserye drama, cinema camera with a 50 mm lens look and shallow depth of field, real skin texture with pores and flyaway hair, natural human weight and motion, 24 fps feel, vertical 9:16. Clean frame, free of subtitles, captions, watermarks and logos."
+    },
+    {
+      "n": 7,
+      "seconds": 3.0,
+      "mode": "hero",
+      "hero": true,
+      "voiceover": "",
+      "visual": "Wide shot from behind @Celia, a Filipina woman of 58, in an emerald-green silk terno dress with stiff butterfly sleeves, small pearl earrings and a single-strand pearl necklace walking away from the head table down the aisle between seated guests, posture straight, faces turning to stare; slow pull-back. An evening garden wedding reception on a Tagaytay ridge overlooking Taal Lake, round tables with white linen and white-and-blush flowers, clear acrylic chairs, warm fairy lights and hanging glass lanterns, golden late-dusk light. Ambient sound: heels clicking on stone, a hush across the crowd. Photoreal Filipino teleserye drama, cinema camera with a 50 mm lens look and shallow depth of field, real skin texture with pores and flyaway hair, natural human weight and motion, 24 fps feel, vertical 9:16. Clean frame, free of subtitles, captions, watermarks and logos."
+    },
+    {
+      "n": 8,
+      "seconds": 7.0,
+      "mode": "voiceover",
+      "hero": false,
+      "voiceover": "Ang ganda ng kasal. Gaya ng dalawang nauna.",
+      "visual": "Medium close-up, gentle push-in: @Celia, a Filipina woman of 58, in an emerald-green silk terno dress with stiff butterfly sleeves, small pearl earrings and a single-strand pearl necklace holds a glass of red wine, smiling politely at passing guests with lips closed; her expression slowly drains as her eyes settle on something off-frame. An evening garden wedding reception on a Tagaytay ridge overlooking Taal Lake, round tables with white linen and white-and-blush flowers, clear acrylic chairs, warm fairy lights and hanging glass lanterns, golden late-dusk light, softly blurred. Cool, slightly desaturated grade. Ambient sound: the party muffled as if underwater, a single low piano note. Photoreal Filipino teleserye drama, cinema camera with a 50 mm lens look and shallow depth of field, real skin texture with pores and flyaway hair, natural human weight and motion, 24 fps feel, vertical 9:16. Clean frame, free of subtitles, captions, watermarks and logos."
+    },
+    {
+      "n": 9,
+      "seconds": 6.0,
+      "mode": "hero",
+      "hero": true,
+      "voiceover": "",
+      "visual": "Point-of-view shot through a gap between two guests' shoulders, blurred foreground: at a side table @Miguel, a tall moreno Filipino man of 32, in a white piña barong tagalog stands half turned away, tears open a tiny white paper packet and tips fine powder into a crystal wine glass with a thin gold band around its rim, filled with red wine, set apart from a row of plain ones, and swirls it once. An evening garden wedding reception on a Tagaytay ridge overlooking Taal Lake, round tables with white linen and white-and-blush flowers, clear acrylic chairs, warm fairy lights and hanging glass lanterns, golden late-dusk light. Cool, slightly desaturated grade; slow rack focus onto his hands. Ambient sound: muffled party chatter, a crinkle, close and loud. Photoreal Filipino teleserye drama, cinema camera with a 50 mm lens look and shallow depth of field, real skin texture with pores and flyaway hair, natural human weight and motion, 24 fps feel, vertical 9:16. Clean frame, free of subtitles, captions, watermarks and logos."
+    },
+    {
+      "n": 10,
+      "seconds": 6.0,
+      "mode": "voiceover",
+      "hero": false,
+      "voiceover": "Kung sisigaw ako, anak ko ang makukulong.",
+      "visual": "Medium two-shot at the head table, gentle push-in: @Miguel, a tall moreno Filipino man of 32, in a white piña barong tagalog, smiling warmly, mouth shut, hands a crystal wine glass with a thin gold band around its rim, filled with red wine to @Liza, a Filipina woman of 27, in soft-glam bridal makeup and a modern ivory bridal gown with sheer long lace sleeves, a short tulle veil over pinned-up black hair, a small gold flower brooch at the collar and kisses her forehead; she glances down at the gilded edge for half a second, beams with sealed lips and raises it as if to drink. An evening garden wedding reception on a Tagaytay ridge overlooking Taal Lake, round tables with white linen and white-and-blush flowers, clear acrylic chairs, warm fairy lights and hanging glass lanterns, golden late-dusk light. Cool, slightly desaturated grade. Ambient sound: glasses clinking, a clock ticking under the chatter. Photoreal Filipino teleserye drama, cinema camera with a 50 mm lens look and shallow depth of field, real skin texture with pores and flyaway hair, natural human weight and motion, 24 fps feel, vertical 9:16. Clean frame, free of subtitles, captions, watermarks and logos."
+    },
+    {
+      "n": 11,
+      "seconds": 7.0,
+      "mode": "voiceover",
+      "hero": false,
+      "voiceover": "Kung tatahimik ako, siya ang mamamatay. Kung teleserye 'to, ako ang kontrabida. Sige.",
+      "visual": "Locked extreme close-up of @Celia, a Filipina woman of 58, in an emerald-green silk terno dress with stiff butterfly sleeves, small pearl earrings and a single-strand pearl necklace, eyes wet and unblinking, jaw tightening, lips pressed shut; she sets her own wine glass down and lifts it straight back up with resolve. Lantern glow on one side of her face, deep shadow on the other, an evening garden wedding reception on a Tagaytay ridge overlooking Taal Lake, round tables with white linen and white-and-blush flowers, clear acrylic chairs, warm fairy lights and hanging glass lanterns, golden late-dusk light, far out of focus. Cool, slightly desaturated grade. Ambient sound: a clock ticking faster, her controlled breathing. Photoreal Filipino teleserye drama, cinema camera with a 50 mm lens look and shallow depth of field, real skin texture with pores and flyaway hair, natural human weight and motion, 24 fps feel, vertical 9:16. Clean frame, free of subtitles, captions, watermarks and logos."
+    },
+    {
+      "n": 12,
+      "seconds": 5.0,
+      "mode": "hero",
+      "hero": true,
+      "voiceover": "",
+      "visual": "Slow-motion side angle, low to the ground: @Celia, a Filipina woman of 58, in an emerald-green silk terno dress with stiff butterfly sleeves, small pearl earrings and a single-strand pearl necklace sweeps her arm across, flinging her wine onto @Liza, a Filipina woman of 27, in soft-glam bridal makeup and a modern ivory bridal gown with sheer long lace sleeves, a short tulle veil over pinned-up black hair, a small gold flower brooch at the collar and knocking a crystal wine glass with a thin gold band around its rim, filled with red wine out of the bride's hand; it falls and shatters on the stone floor in the foreground, scarlet liquid spreading, both women with lips pressed together. An evening garden wedding reception on a Tagaytay ridge overlooking Taal Lake, round tables with white linen and white-and-blush flowers, clear acrylic chairs, warm fairy lights and hanging glass lanterns, golden late-dusk light. Cool, slightly desaturated grade. Ambient sound: shattering, slowed and deep, a collective gasp. Photoreal Filipino teleserye drama, cinema camera with a 50 mm lens look and shallow depth of field, real skin texture with pores and flyaway hair, natural human weight and motion, 24 fps feel, vertical 9:16. Clean frame, free of subtitles, captions, watermarks and logos."
+    },
+    {
+      "n": 13,
+      "seconds": 6.0,
+      "mode": "on-camera",
+      "hero": false,
+      "voiceover": "Umalis ka habang buhay ka pa.",
+      "visual": "Static tight profile two-shot, faces inches apart: @Celia, a Filipina woman of 58, in an emerald-green silk terno dress with stiff butterfly sleeves, small pearl earrings and a single-strand pearl necklace leans to the ear of @Liza, a Filipina woman of 27, in soft-glam bridal makeup and a modern ivory bridal gown with sheer long lace sleeves, a short tulle veil over pinned-up black hair, a small gold flower brooch at the collar and says in a whisper through clenched teeth, fierce and urgent, anger on the surface and pleading underneath: \"Umalis ka habang buhay ka pa.\" Her slapping hand trembles at the bottom of frame; the bride, a red mark on her cheek, stares wide-eyed with lips closed. Warm lantern light between them, an evening garden wedding reception on a Tagaytay ridge overlooking Taal Lake, round tables with white linen and white-and-blush flowers, clear acrylic chairs, warm fairy lights and hanging glass lanterns, golden late-dusk light far behind. Ambient sound: everything else falls away, only breath. Photoreal Filipino teleserye drama, cinema camera with a 50 mm lens look and shallow depth of field, real skin texture with pores and flyaway hair, natural human weight and motion, 24 fps feel, vertical 9:16. Clean frame, free of subtitles, captions, watermarks and logos."
+    },
+    {
+      "n": 14,
+      "seconds": 7.0,
+      "mode": "on-camera",
+      "hero": false,
+      "voiceover": "Ma'am, ang galing! Pero kulang sa irap. Hindi ako umaarte, Pining.",
+      "visual": "Handheld medium two-shot in the back-of-house catering kitchen of the Tagaytay venue, white tiles, stainless prep counters, silver catering trays, bright overhead light: @Pining, a short plump Filipina woman of 65, the family housekeeper, in a faded floral duster dress under a white apron, round wire glasses hands a glass of water to @Celia, a Filipina woman of 58, in an emerald-green silk terno dress with stiff butterfly sleeves, small pearl earrings and a single-strand pearl necklace, who leans against the counter, the liquid trembling in her shaking grip. The housekeeper grins and says first, excited, teasing and a little too loud: \"Ma'am, ang galing! Pero kulang sa irap.\" Doña Celia answers without looking at her, flat, hollow and exhausted, barely audible: \"Hindi ako umaarte, Pining.\" Each listener keeps lips closed while the other speaks. Ambient sound: a muffled party through the wall, a fridge humming. Photoreal Filipino teleserye drama, cinema camera with a 50 mm lens look and shallow depth of field, real skin texture with pores and flyaway hair, natural human weight and motion, 24 fps feel, vertical 9:16. Clean frame, free of subtitles, captions, watermarks and logos."
+    },
+    {
+      "n": 15,
+      "seconds": 7.0,
+      "mode": "on-camera",
+      "hero": false,
+      "voiceover": "Una si Ana. Tapos si Rica. Isang taon lang silang tumagal.",
+      "visual": "Over-the-shoulder shot from behind @Celia, a Filipina woman of 58, in an emerald-green silk terno dress with stiff butterfly sleeves, small pearl earrings and a single-strand pearl necklace standing in a dim modern mansion hallway with a white marble floor and a warm walnut-panelled wall, lit by one brass wall sconce, facing two wedding photographs in slim gold frames: in one, the groom beside a woman with a sharp chin-length wavy bob; in the other, the same man beside a bride with curly medium-length hair. Slow push-in past her ear toward the pictures. With her face unseen, she says, quiet and numb, counting the dead like a list recited a hundred times: \"Una si Ana. Tapos si Rica. Isang taon lang silang tumagal.\" Ambient sound: a clock ticking, a faint distant party. Photoreal Filipino teleserye drama, cinema camera with a 50 mm lens look and shallow depth of field, real skin texture with pores and flyaway hair, natural human weight and motion, 24 fps feel, vertical 9:16. Clean frame, free of subtitles, captions, watermarks and logos."
+    },
+    {
+      "n": 16,
+      "seconds": 5.0,
+      "mode": "on-camera",
+      "hero": false,
+      "voiceover": "Hindi na ako papayag na may ikatlong libing.",
+      "visual": "Close-up of @Celia, a Filipina woman of 58, in an emerald-green silk terno dress with stiff butterfly sleeves, small pearl earrings and a single-strand pearl necklace turning from the dark hallway toward camera, half her face in warm sconce light, eyes hard and wet; very gradual push-in to her gaze. She says, low, slow and steely, a vow rather than a threat, no tears in her tone: \"Hindi na ako papayag na may ikatlong libing.\" Ambient sound: one deep drum hit on the final syllable, silence after. Photoreal Filipino teleserye drama, cinema camera with a 50 mm lens look and shallow depth of field, real skin texture with pores and flyaway hair, natural human weight and motion, 24 fps feel, vertical 9:16. Clean frame, free of subtitles, captions, watermarks and logos."
+    },
+    {
+      "n": 17,
+      "seconds": 3.0,
+      "mode": "hero",
+      "hero": true,
+      "voiceover": "",
+      "visual": "Overhead shot of a crystal wine glass with a thin gold band around its rim, filled with red wine, now lying shattered on the stone floor of the empty reception, a curved shard of gilt glinting in the spilled pool under warm fairy lights and hanging lanterns; very slow pull-up. Ambient sound: night insects, a breeze through the trees. Photoreal Filipino teleserye drama, cinema camera with a 50 mm lens look and shallow depth of field, real skin texture with pores and flyaway hair, natural human weight and motion, 24 fps feel, vertical 9:16. Clean frame, free of subtitles, captions, watermarks and logos."
+    }
+  ]
+}
