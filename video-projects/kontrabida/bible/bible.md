@@ -35,7 +35,7 @@ Each identity sheet: one image, plain light-grey studio background, soft even li
 | Celia (wedding) | emerald-green silk terno dress with stiff butterfly sleeves | Ep 1 |
 | Celia (home) | cream silk blouse and dark tailored slacks | Ep 2 |
 | Celia (night) | deep-maroon silk house robe | Ep 2, Ep 3 |
-| Liza (wedding) | ivory satin wedding gown, long lace sleeves, short tulle veil, hair pinned up, small gold flower brooch at the collar | Ep 1, Ep 3 flashback |
+| Liza (wedding) | modern ivory bridal gown: sheer lace illusion neckline to a soft high collar, lace bodice, sheer long lace sleeves, crepe A-line skirt with sweep train, long cathedral veil, hair in a low bun, soft-glam bridal makeup, gold flower brooch at the collar | Ep 1, Ep 3 flashback |
 | Liza (home) | plain pale-blue cotton blouse, hair loose, gold flower brooch | Ep 2 |
 | Liza (rain) | the same blouse rain-soaked, hair soaked | Ep 3 |
 | Miguel (wedding) | white piña barong tagalog | Ep 1 |
@@ -93,3 +93,4 @@ Images stay in Flow's project "KONTRABIDA" and the owner's computer, never in gi
 - 2026-12-15: owner rejected first Celia/Liza/Ana voices (Ana's Tagalog unnatural, Liza sounded like a man, Celia's tone unnatural); replacements chosen: Celia B (Sulafat), Liza A (Leda), Ana B (Callirrhoe). Owner: be mindful of the tone of every line → Tone field added to all 34 speaking clips.
 - 2026-12-15: 10 outfit sheets made in Flow from the @Character tags (Nano Banana 3, x1, 0 credits): Celia wedding/home/night, Liza wedding/home/rain (brooch on all), Miguel wedding/home/hotel; Ana's base sheet is her outfit. Liza rain sheet shows wet patches, not full soak (rain comes from the clip prompt). Awaiting owner approval.
 - 2026-12-15: owner asked for bridal makeup on Liza; wedding sheet edited twice in Flow (same gown/face): visible soft-glam bridal makeup (winged liner, lashes, blush, rose-pink lips). Use the edited version as Liza (wedding). Wedding clips add 'in her bridal makeup'.
+- 2026-12-15: owner found the first gown old-fashioned; edited to a modern designer gown (illusion neckline, sheer lace sleeves, crepe A-line, cathedral veil), same face, makeup and brooch. This is the final Liza (wedding) reference.

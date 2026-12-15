@@ -25,7 +25,7 @@
 
 - **Celia (night):** Doña Celia, a Filipina woman of 58 with a sharp jawline and high arched brows, short coiffed black hair with a faint silver streak at the left temple, small pearl earrings, in a deep-maroon silk house robe.
 - **Liza (rain):** Liza, a Filipina woman of 27 with an oval face, warm brown skin, soft brown eyes and a small mole just below the left corner of her lip, long straight black hair soaked and stuck to her face, in a rain-soaked plain pale-blue cotton blouse with a small gold flower brooch at the collar.
-- **Liza (wedding):** Liza, a Filipina woman of 27 with an oval face, warm brown skin, soft brown eyes and a small mole just below the left corner of her lip, long black hair pinned up under a short tulle veil, in soft-glam bridal makeup with winged eyeliner and rose-pink lips, in an ivory satin wedding gown with long lace sleeves and a small gold flower brooch at the collar.
+- **Liza (wedding):** Liza, a Filipina woman of 27 with an oval face, warm brown skin, soft brown eyes and a small mole just below the left corner of her lip, long black hair pinned up under a short tulle veil, in soft-glam bridal makeup with winged eyeliner and rose-pink lips, in a modern ivory bridal gown with a sheer lace illusion neckline and sheer long lace sleeves, a long cathedral veil, and a small gold flower brooch at the collar.
 - **Miguel (hotel):** Miguel, a tall broad-shouldered moreno Filipino man of 32 with deep tan-brown skin, a strong square jaw, thick straight brows, thick black hair with a slight wave swept back on top, light stubble and a charming half-smile, in a charcoal shirt with the top button open.
 - **Manang Pining:** Manang Pining, a short plump Filipina housekeeper of 65, grey hair in a tight bun, round wire glasses, a faded floral duster dress under a white apron.
 - **Ana:** Ana, a Filipina woman of 30 with high cheekbones, a sharp chin-length wavy bob, dark red lipstick and cool eyes, in a black turtleneck.
@@ -114,7 +114,7 @@
 - **Speaker:** Liza, inner voice (lips closed)
 - **Tone:** Inner voice, calm, cold, precise.
 - **Refs:** Liza (wedding), the gold-rim glass
-- **Visual:** Flashback close-up at the wedding: Liza, long black hair pinned up under a short tulle veil, ivory satin wedding gown with long lace sleeves and a small gold flower brooch at the collar, holds the crystal wine glass with a thin gold band around its rim against her closed lips without drinking, her eyes sharp and fixed off-frame; warm capiz-shell lanterns blurred behind; soft dreamy grade; static. No subtitles, no on-screen text, no watermark, no logos.
+- **Visual:** Flashback close-up at the wedding: Liza, long black hair pinned up under a short tulle veil, modern ivory bridal gown with sheer lace sleeves and a small gold flower brooch at the collar, holds the crystal wine glass with a thin gold band around its rim against her closed lips without drinking, her eyes sharp and fixed off-frame; warm capiz-shell lanterns blurred behind; soft dreamy grade; static. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Muffled wedding music; a tape-rewind flutter.
 - **Beat:** The Ep 1 toast from her side: she never meant to drink. She was recording him.
 
