@@ -1,0 +1,68 @@
+import subprocess as sp, json, numpy as np, scipy.io.wavfile as wf, os
+R='/mnt/user-data/uploads/Downloads/KONTRABIDA/ep1-raw'; SEP='/home/claude/sep/htdemucs'
+FONT='/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
+W,H,FPS=1080,1920,24
+WARM="eq=brightness=-0.035:contrast=1.06:saturation=1.04,colorbalance=rs=0.05:bs=-0.05:rm=0.03:bm=-0.04"
+COOL="eq=brightness=-0.03:contrast=1.05:saturation=0.70,colorbalance=rs=-0.03:bs=0.06:rm=-0.02:bm=0.05"
+NIGHT="eq=contrast=1.05:saturation=0.98"
+FIN=f"scale={W}:{H}:flags=lanczos,unsharp=5:5:0.35,noise=alls=3:allf=t,format=yuv420p,fps={FPS}"
+def run(c): sp.run(c,check=True,stdout=sp.DEVNULL,stderr=sp.DEVNULL)
+def enc(out): return ['-an','-c:v','libx264','-preset','veryfast','-crf','14','-pix_fmt','yuv420p','-r',str(FPS),out]
+def dur(f): return float(sp.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f]))
+segs=[]
+def clip(name,src,a,b,grade,extra=''):
+    out=f'v/{len(segs):02d}_{name}.mp4'
+    vf=f"trim={a}:{b},setpts=PTS-STARTPTS,{grade}{','+extra if extra else ''},{FIN}"
+    run(['ffmpeg','-y','-i',f'{R}/{src}.mp4','-vf',vf]+enc(out)); segs.append((name,out))
+def still(name,src,t,d,grade,text=None,sub=None,dark=0.0):
+    out=f'v/{len(segs):02d}_{name}.mp4'
+    vf=f"trim=start={t},setpts=PTS-STARTPTS,select=eq(n\\,0),{grade},eq=brightness={-dark},{FIN.replace(',fps=24','')},loop=loop={int(d*FPS)}:size=1:start=0,setpts=N/{FPS}/TB"
+    if text: vf+=f",drawtext=fontfile={FONT}:text='{text}':fontsize=96:fontcolor=white:borderw=4:bordercolor=black@0.6:x=(w-tw)/2:y=h*0.42"
+    if sub: vf+=f",drawtext=fontfile={FONT}:text='{sub}':fontsize=46:fontcolor=white@0.9:x=(w-tw)/2:y=h*0.42+130"
+    run(['ffmpeg','-y','-i',f'{R}/{src}.mp4','-vf',vf,'-frames:v',str(int(d*FPS))]+enc(out)); segs.append((name,out))
+def white(d):
+    out=f'v/{len(segs):02d}_flash.mp4'
+    run(['ffmpeg','-y','-f','lavfi','-i',f'color=white:s={W}x{H}:r={FPS}:d={d}']+enc(out)); segs.append(('flash',out))
+# --- picture ---
+clip('s01a','ep1-01-take1',0.0,1.0,WARM)
+white(0.083)
+shake="crop=w=iw/1.10:h=ih/1.10:x='(iw-ow)/2+if(gt(t,1.25),55*sin((t-1.25)*70)*exp(-(t-1.25)*9),0)':y=(ih-oh)/2"
+clip('s01b','ep1-01-take1',3.4,5.0,WARM,shake)
+clip('s03','ep1-03-take1',0.0,4.0,WARM)
+clip('s04','ep1-04-take1',1.4,4.0,WARM)
+clip('s05','ep1-05-take1',0.0,4.0,WARM)
+clip('s06','ep1-06-take1',0.0,5.0,WARM)
+clip('s07','ep1-07-take1',0.0,3.0,WARM)
+still('s07freeze','ep1-07-take1',2.95,0.6,WARM+",hue=s=0.3")
+# rewind: 07 reversed fast with glitch
+out=f'v/{len(segs):02d}_rewind.mp4'
+run(['ffmpeg','-y','-i',f'{R}/ep1-07-take1.mp4','-i',f'{R}/ep1-06-take1.mp4','-filter_complex',
+ f"[1:v]trim=0:5,setpts=PTS-STARTPTS[b];[0:v]trim=0:3,setpts=PTS-STARTPTS[a];[b][a]concat=n=2:v=1,reverse,setpts=PTS/6,{WARM},hue=s=0.4,rgbashift=rh=-8:bh=8,noise=alls=25:allf=t,{FIN}"]+enc(out)); segs.append(('rewind',out))
+still('title','ep1-08-take1',0.0,1.4,COOL,text='◀◀ REWIND',sub='2 MINUTO BAGO ANG SAMPAL',dark=0.35)
+clip('s08','ep1-08-take1',0.0,7.0,COOL)
+clip('s09','ep1-09-take1',1.9,4.3,COOL)
+clip('s10','ep1-10-take1',0.0,6.0,COOL)
+# s11 from closed-mouth moments, slowed, joined with short dissolves
+out=f'v/{len(segs):02d}_s11.mp4'
+parts=[(0.0,0.5,0.4),(2.0,2.75,0.4),(4.25,5.25,0.4),(6.3,6.95,1.0)]
+fc=''; 
+for i,(a,b,s) in enumerate(parts):
+    sl=f",minterpolate=fps=24:mi_mode=mci:mc_mode=aobmc:vsbmc=1" if s<1 else ''
+    fc+=f"[0:v]trim={a}:{b},setpts=(PTS-STARTPTS)/{s}{sl},{COOL},{FIN},settb=1/24[p{i}];"
+L=[(b-a)/s for a,b,s in parts]; xd=0.25; off=0; prev='p0'
+for i in range(1,len(parts)):
+    off+=L[i-1]-xd; fc+=f"[{prev}][p{i}]xfade=transition=fade:duration={xd}:offset={off:.3f}[x{i}];"; prev=f'x{i}'; off=off  # cumulative
+fc=fc.rstrip(';')
+run(['ffmpeg','-y','-i',f'{R}/ep1-11-take1.mp4','-filter_complex',fc,'-map',f'[{prev}]']+enc(out)); segs.append(('s11',out))
+clip('s12','ep1-12-take1',0.0,5.0,COOL)
+clip('s13','ep1-13-take2',0.0,6.0,COOL)
+clip('s14','ep1-14-take1',0.0,7.0,NIGHT)
+clip('s15','ep1-15-take1',0.0,7.0,NIGHT)
+clip('s16','ep1-16-take1',0.0,5.0,NIGHT)
+clip('s17','ep1-17-take1',0.0,3.0,WARM)
+still('end','ep1-17-take1',2.95,1.8,WARM,text='Itutuloy...',dark=0.18)
+with open('v/list.txt','w') as f:
+    for _,o in segs: f.write(f"file '{os.path.abspath(o)}'\n")
+starts={}; t=0
+for n,o in segs: d=dur(o); starts[n]=(t,d); t+=d
+json.dump(starts,open('timeline.json','w'),indent=1); print('picture',round(t,2),'s')
