@@ -29,8 +29,8 @@
 - **Miguel (hotel):** Miguel, a tall broad-shouldered moreno Filipino man of 32 with deep tan-brown skin, a strong square jaw, thick straight brows, thick black hair with a slight wave swept back on top, light stubble and a charming half-smile, in a charcoal shirt with the top button open.
 - **Manang Pining:** Manang Pining, a short plump Filipina housekeeper of 65, grey hair in a tight bun, round wire glasses, a faded floral duster dress under a white apron.
 - **Ana:** Ana, a Filipina woman of 30 with high cheekbones, a sharp chin-length wavy bob, dark red lipstick and cool eyes, in a black turtleneck.
-- **The gate:** the front of a Filipino mansion at night in pouring rain, a tall black wrought-iron gate, a wet stone driveway reflecting a sodium-yellow lamp, the lit front door at the top of three steps.
-- **The foyer:** the inside of the mansion's heavy carved wooden front door, a dim foyer with a terrazzo floor and a single warm wall lamp.
+- **The gate:** the front of a modern luxury Manila mansion at night in pouring rain: a tall black steel slatted gate, a wet grey stone driveway reflecting a warm street lamp, three wide stone steps up to a tall lit walnut front door, glowing floor-to-ceiling glass.
+- **The foyer:** the modern foyer inside the tall walnut front door: white marble floor, a single brass wall light, a rain-streaked glass panel beside the door.
 - **The hotel room:** a dark high-floor hotel room in Manila, floor-to-ceiling window streaked with rain, city lights blurred beyond, one low lamp.
 - **The gold-rim glass:** a crystal wine glass with a thin gold band around its rim, filled with red wine; the bride's glass, the only gold-rimmed one among plain crystal glasses.
 - **Voices:** Celia, a low, crisp, controlled alto with a Manila accent. Liza, a soft warm mezzo (and, from the REWIND on, the same voice but cool and steady). Miguel, a calm, smooth baritone. Manang Pining, a quick, chatty, slightly high voice. Ana, a low, smoky, unhurried voice.
@@ -42,7 +42,7 @@
 - **Speaker:** Celia, off-screen shout
 - **Tone:** Loud, harsh shout, theatrical villain fury.
 - **Refs:** the gate
-- **Visual:** Low wide shot at ground level on a wet stone driveway at night in pouring rain: a hard-shell suitcase flies out from the lit front door at the top of three steps, hits the stones and bursts open, clothes spilling into the puddles reflecting a sodium-yellow lamp; a tall black wrought-iron gate in the background; static. No subtitles, no on-screen text, no watermark, no logos.
+- **Visual:** Low wide shot at ground level on a wet stone driveway at night in pouring rain: a hard-shell suitcase flies out from the lit front door at the top of three steps, hits the stones and bursts open, clothes spilling into the puddles reflecting a warm street lamp; a tall black steel slatted gate in the background; static. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Rain roar; the suitcase cracking open; her shout.
 - **Beat:** Frame 1: the most iconic "palayasin" image in Pinoy drama.
 
@@ -51,7 +51,7 @@
 - **Speaker:** Celia, on camera
 - **Tone:** Shouting, theatrical fury masking pain; voice slightly too high, close to breaking.
 - **Refs:** Celia (night), the gate
-- **Visual:** Low-angle shot up the three steps: Doña Celia, a Filipina woman of 58 with a sharp jawline and high arched brows, short coiffed black hair with a faint silver streak at the left temple, small pearl earrings, in a deep-maroon silk house robe, stands framed in the lit front doorway, pointing out into the rain and shouting; rain sheets across the warm light; static. No subtitles, no on-screen text, no watermark, no logos.
+- **Visual:** Low-angle shot up the three steps: Doña Celia, a Filipina woman of 58 with a sharp jawline and high arched brows, short coiffed black hair with a faint silver streak at the left temple, small pearl earrings, in a deep-maroon silk house robe, stands framed in the lit walnut doorway, pointing out into the rain and shouting; rain sheets across the warm light; static. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Rain; thunder under her line.
 - **Beat:** Celia at her most villainous, after Ep 2's threat, so the viewer is unsure: did Miguel turn her?
 
@@ -60,7 +60,7 @@
 - **Speaker:** Liza, on camera
 - **Tone:** Desperate, crying, pleading through the rain; breath ragged.
 - **Refs:** Liza (rain), the gate
-- **Visual:** Medium shot from above: Liza, a Filipina woman of 27 with an oval face, warm brown skin, soft brown eyes and a small mole just below the left corner of her lip, long straight black hair soaked and stuck to her face, rain-soaked pale-blue cotton blouse with a small gold flower brooch, kneels on the wet stone driveway gathering clothes into the broken suitcase, looking up toward the door and pleading; heavy rain, sodium-yellow lamp light; slow crane down to her eye level. No subtitles, no on-screen text, no watermark, no logos.
+- **Visual:** Medium shot from above: Liza, a Filipina woman of 27 with an oval face, warm brown skin, soft brown eyes and a small mole just below the left corner of her lip, long straight black hair soaked and stuck to her face, rain-soaked pale-blue cotton blouse with a small gold flower brooch, kneels on the wet stone driveway gathering clothes into the broken suitcase, looking up toward the door and pleading; heavy rain, warm street lamp light; slow crane down to her eye level. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Rain; her voice breaking; strings.
 - **Beat:** Peak sympathy for the api, the setup for the second REWIND.
 
@@ -69,7 +69,7 @@
 - **Speaker:** Celia, on camera, whispering; Liza lips closed
 - **Tone:** Fast, urgent whisper, fierce and loving; the mask drops for three seconds.
 - **Refs:** Celia (night), Liza (rain), the gate
-- **Visual:** Close two-shot in the rain: Doña Celia, short coiffed black hair with a faint silver streak getting wet, deep-maroon silk house robe, bends down as if to sneer at Liza and presses a small plastic-wrapped envelope into Liza's soaked hand, whispering fast into her ear; Liza, soaked long black hair, small mole just below the left corner of her lip, freezes with lips closed; sodium-yellow lamp; handheld close. No subtitles, no on-screen text, no watermark, no logos.
+- **Visual:** Close two-shot in the rain: Doña Celia, short coiffed black hair with a faint silver streak getting wet, deep-maroon silk house robe, bends down as if to sneer at Liza and presses a small plastic-wrapped envelope into Liza's soaked hand, whispering fast into her ear; Liza, soaked long black hair, small mole just below the left corner of her lip, freezes with lips closed; warm street lamp; handheld close. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Rain drops to a hush under the whisper.
 - **Beat:** The viewer learns first: the eviction is an escape plan.
 
@@ -78,7 +78,7 @@
 - **Hero:** yes
 - **Speaker:** none
 - **Refs:** the gate
-- **Visual:** Close shot of a tall black wrought-iron gate swinging shut in pouring rain and clanging closed, water spraying off the bars, a sodium-yellow lamp flaring behind; static. No subtitles, no on-screen text, no watermark, no logos.
+- **Visual:** Close shot of a tall black steel slatted gate swinging shut in pouring rain and clanging closed, water spraying off the bars, a warm street lamp flaring behind; static. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** A heavy iron clang; rain.
 - **Beat:** Punctuation: she is outside, alone.
 
@@ -87,7 +87,7 @@
 - **Speaker:** Pining, on camera; Celia lips closed, crying
 - **Tone:** Teary and admiring, half-joking through tears, soft.
 - **Refs:** Celia (night), Manang Pining, the foyer
-- **Visual:** Medium shot inside a dim foyer with a terrazzo floor and a single warm wall lamp: Doña Celia, deep-maroon silk house robe, damp hair with a faint silver streak, slides down the inside of a heavy carved wooden front door until she sits on the floor, crying silently with lips closed; Manang Pining, a short plump Filipina housekeeper of 65, grey hair in a tight bun, round wire glasses, floral duster dress under a white apron, kneels and holds her, speaking softly with teary eyes; static. No subtitles, no on-screen text, no watermark, no logos.
+- **Visual:** Medium shot inside the dim modern foyer with a white marble floor and a single brass wall light: Doña Celia, deep-maroon silk house robe, damp hair with a faint silver streak, slides down the inside of a tall walnut front door until she sits on the floor, crying silently with lips closed; Manang Pining, a short plump Filipina housekeeper of 65, grey hair in a tight bun, round wire glasses, floral duster dress under a white apron, kneels and holds her, speaking softly with teary eyes; static. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Muffled rain through the door; soft piano.
 - **Beat:** Comic-tender beat: Pining's admiration hurts. Celia sacrificed the girl's love to save her life.
 
@@ -96,7 +96,7 @@
 - **Hero:** yes
 - **Speaker:** none
 - **Refs:** Liza (rain), the gate
-- **Visual:** Medium shot from behind the closed wrought-iron gate looking out: Liza, soaked long black hair, rain-soaked pale-blue cotton blouse, stands on the driveway with her head bowed and her shoulders shaking, the broken suitcase at her feet; pouring rain; sodium-yellow lamp; static. No subtitles, no on-screen text, no watermark, no logos.
+- **Visual:** Medium shot from behind the closed steel slatted gate looking out: Liza, soaked long black hair, rain-soaked pale-blue cotton blouse, stands on the driveway with her head bowed and her shoulders shaking, the broken suitcase at her feet; pouring rain; warm street lamp; static. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Rain. Edit: freeze, glitch, "⏪ REWIND — LIZA".
 - **Beat:** The REWIND changes owner: for the first time, it is the bride's point of view.
 
@@ -114,7 +114,7 @@
 - **Speaker:** Liza, inner voice (lips closed)
 - **Tone:** Inner voice, calm, cold, precise.
 - **Refs:** Liza (wedding), the gold-rim glass
-- **Visual:** Flashback close-up at the wedding: Liza, long black hair pinned up under a short tulle veil, modern ivory bridal gown with sheer lace sleeves and a small gold flower brooch at the collar, holds the crystal wine glass with a thin gold band around its rim against her closed lips without drinking, her eyes sharp and fixed off-frame; warm capiz-shell lanterns blurred behind; soft dreamy grade; static. No subtitles, no on-screen text, no watermark, no logos.
+- **Visual:** Flashback close-up at the wedding: Liza, long black hair pinned up under a short tulle veil, modern ivory bridal gown with sheer lace sleeves and a small gold flower brooch at the collar, holds the crystal wine glass with a thin gold band around its rim against her closed lips without drinking, her eyes sharp and fixed off-frame; warm fairy lights and glass lanterns blurred behind; soft dreamy grade; static. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Muffled wedding music; a tape-rewind flutter.
 - **Beat:** The Ep 1 toast from her side: she never meant to drink. She was recording him.
 
@@ -132,7 +132,7 @@
 - **Speaker:** Liza, on camera; Celia lips closed
 - **Tone:** Calm, respectful, firm and warm; an offer, not a plea.
 - **Refs:** Liza (rain), Celia (night), the gate
-- **Visual:** Medium two-shot through the bars of the tall black wrought-iron gate in the rain: Doña Celia, deep-maroon silk house robe, damp hair with a faint silver streak, has opened the gate halfway and stares in shock; Liza, soaked long black hair, rain-soaked pale-blue blouse with a small gold flower brooch, stands straight and calm and speaks to her; sodium-yellow lamp; slow push between the bars. No subtitles, no on-screen text, no watermark, no logos.
+- **Visual:** Medium two-shot through the bars of the tall black steel slatted gate in the rain: Doña Celia, deep-maroon silk house robe, damp hair with a faint silver streak, has opened the gate halfway and stares in shock; Liza, soaked long black hair, rain-soaked pale-blue blouse with a small gold flower brooch, stands straight and calm and speaks to her; warm street lamp; slow push between the bars. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Rain; the gate creaking.
 - **Beat:** The kontrabida and the api become a team.
 
@@ -141,7 +141,7 @@
 - **Speaker:** Celia asks first, then Liza answers; each listener's lips closed while the other speaks
 - **Tone:** Celia: shaken, demanding, almost a whisper. Liza: soft, steady, heavy with meaning on 'Ana'.
 - **Refs:** Celia (night), Liza (rain), the gate
-- **Visual:** Close over-the-shoulder exchange in the rain at the half-open gate: Doña Celia, a Filipina woman of 58 with short coiffed black hair with a faint silver streak, pearl earrings, deep-maroon silk house robe, asks her question; Liza, a Filipina woman of 27 with a small mole just below the left corner of her lip, soaked long black hair, answers steadily; Celia's hand rises slowly to her mouth; sodium-yellow lamp; static. No subtitles, no on-screen text, no watermark, no logos.
+- **Visual:** Close over-the-shoulder exchange in the rain at the half-open gate: Doña Celia, a Filipina woman of 58 with short coiffed black hair with a faint silver streak, pearl earrings, deep-maroon silk house robe, asks her question; Liza, a Filipina woman of 27 with a small mole just below the left corner of her lip, soaked long black hair, answers steadily; Celia's hand rises slowly to her mouth; warm street lamp; static. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Rain stops for a beat of silence on "Ana".
 - **Beat:** The answer that connects every episode.
 
@@ -150,7 +150,7 @@
 - **Speaker:** Pining, on camera
 - **Tone:** Muttered to herself, awed, comic.
 - **Refs:** Manang Pining, the gate
-- **Visual:** Medium shot of Manang Pining, a short plump Filipina housekeeper of 65, grey hair in a tight bun, round wire glasses, floral duster dress under a white apron, peeking out of the lit front doorway holding an umbrella, eyes wide behind her glasses, muttering to herself; rain in the foreground; static. No subtitles, no on-screen text, no watermark, no logos.
+- **Visual:** Medium shot of Manang Pining, a short plump Filipina housekeeper of 65, grey hair in a tight bun, round wire glasses, floral duster dress under a white apron, peeking out of the lit walnut doorway holding an umbrella, eyes wide behind her glasses, muttering to herself; rain in the foreground; static. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Comic pluck, cut short by thunder.
 - **Beat:** The comic release just before the darkest reveal.
 

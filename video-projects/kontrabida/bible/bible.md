@@ -51,30 +51,20 @@ Each identity sheet: one image, plain light-grey studio background, soft even li
 | Wedding photos | Miguel with Ana (bob) and Miguel with Rica (curly hair), framed | Ep 1 |
 
 ## Places (one wide + one medium each, fixed time and light)
+**House design language (pasted in every mansion room):** a modern luxury Manila mansion (Valderama house), contemporary tropical-modern: polished white marble floors, warm walnut wood panels, floor-to-ceiling glass onto a lush garden, brass accents, sculptural designer lighting.
+
 | Ref | Anchor | Light |
 |---|---|---|
-| The reception | evening garden reception of a Filipino mansion, white tents, capiz-shell lanterns, string lights, round white-linen tables | golden late dusk + lantern glow |
-| The service kitchen | narrow white-tiled back kitchen, stainless counters, catering trays | one warm overhead bulb |
-| The dining room | long narra-wood table, carved high-backed chairs, capiz windows, brass chandelier, white column | daylight through capiz windows, from the left |
-| The kitchen | green-and-white azulejo tiles, gas range, dented aluminium pot, steel sink | warm morning light from a window |
-| The garage | black sedan, oil-stained concrete | single bare work light overhead |
-| Celia's bedroom | carved four-poster bed, white sheets, heavy curtains | capiz bedside lamp |
-| The gate | black wrought-iron gate, wet stone driveway, three steps to the lit door | sodium-yellow lamp, pouring rain, night |
-| The foyer | terrazzo floor, carved wooden door | one warm wall lamp |
-| The hotel room | high-floor Manila hotel room, rain-streaked floor-to-ceiling window | one low lamp + city glow |
-
-## Flow Characters (identity + voice lock)
-Saved in the Flow project KONTRABIDA as Characters, each from its approved sheet, with character info and a custom voice. Clip prompts call them as `@Celia`, `@Liza`, `@Miguel`, `@Pining`, `@Ana` (Flow docs: type @ plus the character's name in the prompt box). Rica stays an image reference only (photo prop).
-
-| Character | Base voice | Custom voice name | Performance note (abridged) |
-|---|---|---|---|
-| @Celia | Sulafat (female, warm) | Celia B (Sulafat) | native Tagalog speaker, veteran teleserye actress as a strict elegant matriarch: calm, low, firm |
-| @Liza | Leda (female, youthful) | Liza A (Leda) | native Tagalog speaker, teleserye actress: soft, sweet, sincere |
-| @Miguel | Algieba (male, easy-going, mid-low) | Miguel voice | Manila man, calm smooth baritone, gentle with quiet menace |
-| @Pining | Laomedeia (female, upbeat) | Pining voice | elderly housekeeper, fast chatty Taglish, thick accent, funny |
-| @Ana | Callirrhoe (female, easy-going) | Ana B (Callirrhoe) | native Tagalog speaker, teleserye actress as a calm villain: low, cool, unhurried |
-
-All five voices APPROVED by owner 2026-12-15 (first Celia/Liza/Ana picks rejected: unnatural Tagalog). Per-line delivery comes from each clip's Tone field in the scripts.
+| The reception | garden reception on a Tagaytay ridge overlooking Taal Lake and Taal Volcano, no house in frame; white linen, white-and-blush flowers, acrylic chairs, fairy lights, glass lanterns | golden hour / late dusk |
+| The service kitchen | back-of-house catering kitchen of the Tagaytay venue, steel counters, catering trays | bright overhead light |
+| The hallway | walnut wall, two framed wedding photos in slim gold frames, white marble floor | one brass sconce |
+| The dining room | long walnut table, cream upholstered chairs, floor-to-ceiling glass, brass chandelier, marble column | daylight from the left |
+| The kitchen | white marble island, brass pendants, walnut cabinetry, pro range, sink under a big window | warm morning sun |
+| The garage | black luxury sedan, polished grey concrete, walnut-slatted wall | one hard overhead light |
+| Celia's bedroom | king bed, cream upholstered headboard, walnut nightstand, glass wall with sheer curtains | brass bedside lamp, rain outside |
+| The gate | modern facade, black steel slatted gate, wet stone driveway, walnut door, glowing glass | warm street lamp, pouring rain, night |
+| The foyer | tall walnut pivot door, white marble floor, rain-streaked glass panel | one brass wall light |
+| The hotel room | high-floor Makati room, rain-streaked floor-to-ceiling window, city lights | one low lamp |
 
 ## Voices (fixed, pasted into every speaking clip)
 - Celia: low, crisp, controlled alto, Manila accent.
@@ -95,3 +85,4 @@ Images stay in Flow's project "KONTRABIDA" and the owner's computer, never in gi
 - 2026-12-15: owner asked for bridal makeup on Liza; wedding sheet edited twice in Flow (same gown/face): visible soft-glam bridal makeup (winged liner, lashes, blush, rose-pink lips). Use the edited version as Liza (wedding). Wedding clips add 'in her bridal makeup'.
 - 2026-12-15: owner found the first gown old-fashioned; edited to a modern designer gown (illusion neckline, sheer lace sleeves, crepe A-line, cathedral veil), same face, makeup and brooch. This is the final Liza (wedding) reference.
 - 2026-12-15: 10 locations (9:16) and 4 props made in Flow (x1, 0 credits): reception, service kitchen, hallway, dining room, kitchen, garage, bedroom, rain gate, foyer, hotel room; gold-rim glass; Miguel+Ana and Miguel+Rica framed wedding photos; childhood sisters phone wallpaper. Awaiting owner approval.
+- 2026-12-15: owner: house should not look old, kitchen looked like an ordinary house, wedding garden had a house. All mansion rooms regenerated as one modern luxury house (shared design language); reception moved to a Tagaytay ridge with Taal view; service kitchen moved to the venue. Scripts updated to match. Old heritage-style locations retired.

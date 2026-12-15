@@ -27,8 +27,8 @@
 - **Liza (wedding):** Liza, a Filipina woman of 27 with an oval face, warm brown skin, soft brown eyes and a small mole just below the left corner of her lip, long black hair pinned up under a short tulle veil, in soft-glam bridal makeup with winged eyeliner and rose-pink lips, in a modern ivory bridal gown with a sheer lace illusion neckline and sheer long lace sleeves, a long cathedral veil, and a small gold flower brooch at the collar.
 - **Miguel (wedding):** Miguel, a tall broad-shouldered moreno Filipino man of 32 with deep tan-brown skin, a strong square jaw, thick straight brows, thick black hair with a slight wave swept back on top, light stubble and a charming half-smile, in a white piña barong tagalog.
 - **Manang Pining:** Manang Pining, a short plump Filipina housekeeper of 65, grey hair in a tight bun, round wire glasses, a faded floral duster dress under a white apron.
-- **The reception:** an evening wedding reception in a garden of a Filipino mansion, white tents, warm capiz-shell lanterns and string lights, round tables with white linen and white flowers, golden late-dusk light.
-- **The service kitchen:** a narrow back service kitchen of the mansion, white tiles, stainless counters, catering trays, warm overhead bulb.
+- **The reception:** an evening garden wedding reception on a Tagaytay ridge overlooking Taal Lake and Taal Volcano, round tables with white linen and white-and-blush flowers, clear acrylic chairs, warm fairy lights and hanging glass lanterns, golden late-dusk light.
+- **The service kitchen:** the back-of-house catering kitchen of the Tagaytay venue, white tiles, stainless prep counters, silver catering trays, bright overhead light.
 - **The gold-rim glass:** a crystal wine glass with a thin gold band around its rim, filled with red wine; the bride's glass, the only gold-rimmed one among plain crystal glasses.
 - **Voices:** Celia, a low, crisp, controlled alto with a Manila accent. Liza, a soft warm mezzo. Miguel, a calm, smooth baritone. Manang Pining, a quick, chatty, slightly high voice.
 
@@ -39,7 +39,7 @@
 - **Hero:** yes
 - **Speaker:** none; guests gasp
 - **Refs:** Celia (wedding), Liza (wedding), the reception
-- **Visual:** Slow-motion medium shot at the head table: Doña Celia, a Filipina woman of 58 with a sharp jawline and high arched brows, short coiffed black hair with a faint silver streak at the left temple, small pearl earrings and a single-strand pearl necklace, in an emerald-green silk terno dress with stiff butterfly sleeves, flings a glass of red wine across the chest of Liza, a Filipina woman of 27 with an oval face, warm brown skin, soft brown eyes and a small mole just below the left corner of her lip, long black hair pinned up under a short tulle veil, in soft-glam bridal makeup with winged eyeliner and rose-pink lips, in a modern ivory bridal gown with a sheer lace illusion neckline and sheer long lace sleeves, a long cathedral veil, and a small gold flower brooch at the collar; the red wine arcs and spreads across the ivory gown; Liza flinches with eyes shut; an evening wedding reception in a garden of a Filipino mansion, white tents, warm capiz-shell lanterns and string lights, golden late-dusk light; camera locked at chest height, shallow depth of field. No subtitles, no on-screen text, no watermark, no logos.
+- **Visual:** Slow-motion medium shot at the head table: Doña Celia, a Filipina woman of 58 with a sharp jawline and high arched brows, short coiffed black hair with a faint silver streak at the left temple, small pearl earrings and a single-strand pearl necklace, in an emerald-green silk terno dress with stiff butterfly sleeves, flings a glass of red wine across the chest of Liza, a Filipina woman of 27 with an oval face, warm brown skin, soft brown eyes and a small mole just below the left corner of her lip, long black hair pinned up under a short tulle veil, in soft-glam bridal makeup with winged eyeliner and rose-pink lips, in a modern ivory bridal gown with a sheer lace illusion neckline and sheer long lace sleeves, a long cathedral veil, and a small gold flower brooch at the collar; the red wine arcs and spreads across the ivory gown; Liza flinches with eyes shut; an evening garden wedding reception on a Tagaytay ridge overlooking Taal Lake, warm fairy lights and hanging glass lanterns, golden late-dusk light; camera locked at chest height, shallow depth of field. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Music cuts dead; a sharp collective gasp; wine splash.
 - **Beat:** Frame 1 is the most iconic teleserye image there is; the viewer is hooked before a word is spoken.
 
@@ -48,7 +48,7 @@
 - **Hero:** yes
 - **Speaker:** none
 - **Refs:** Celia (wedding), Liza (wedding), the reception
-- **Visual:** Over-the-shoulder shot from behind Doña Celia's left shoulder, her short coiffed black hair with a faint silver streak and pearl earring in the foreground, as her open hand swings in one fast motion and Liza's head turns sharply to the side with the slap, the tulle veil swinging, wine stains on the ivory bridal gown; warm capiz-shell lanterns blurred behind; handheld, steady. No subtitles, no on-screen text, no watermark, no logos.
+- **Visual:** Over-the-shoulder shot from behind Doña Celia's left shoulder, her short coiffed black hair with a faint silver streak and pearl earring in the foreground, as her open hand swings in one fast motion and Liza's head turns sharply to the side with the slap, the tulle veil swinging, wine stains on the ivory bridal gown; warm fairy lights and glass lanterns blurred behind; handheld, steady. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** One crisp slap, then total silence.
 - **Beat:** Escalation: wine was not enough. The silence makes the guests (and viewer) hold their breath.
 
@@ -66,7 +66,7 @@
 - **Speaker:** Miguel, on camera
 - **Tone:** Alarmed, protective shout, a touch performed for the guests.
 - **Refs:** Miguel (wedding), Liza (wedding), the reception
-- **Visual:** Medium shot: Miguel, a tall broad-shouldered moreno Filipino man of 32 with deep tan-brown skin, a strong square jaw, thick straight brows, thick black hair with a slight wave swept back on top, light stubble and a charming half-smile, in a white piña barong tagalog, rushes into frame and wraps an arm around Liza's shoulders, pulling her against his chest while shouting toward his mother off-frame; Liza's wine-stained ivory bridal gown and tulle veil, her face hidden in his chest; warm capiz-shell lanterns and string lights behind; handheld push. No subtitles, no on-screen text, no watermark, no logos.
+- **Visual:** Medium shot: Miguel, a tall broad-shouldered moreno Filipino man of 32 with deep tan-brown skin, a strong square jaw, thick straight brows, thick black hair with a slight wave swept back on top, light stubble and a charming half-smile, in a white piña barong tagalog, rushes into frame and wraps an arm around Liza's shoulders, pulling her against his chest while shouting toward his mother off-frame; Liza's wine-stained ivory bridal gown and tulle veil, her face hidden in his chest; warm fairy lights and glass lanterns behind; handheld push. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** His shout; murmuring guests rise.
 - **Beat:** Miguel plays the perfect husband. Plant: this is the image the series will reverse.
 
@@ -84,7 +84,7 @@
 - **Speaker:** a tita, on camera; her friend films silently, lips closed
 - **Tone:** Giddy gossip whisper, fast and delighted, barely holding back a giggle.
 - **Refs:** the reception
-- **Visual:** Medium two-shot at a round guest table with white linen and white flowers: two Filipina women in their sixties in bright sequined Filipiniana gowns lean together, one holding up a phone horizontally to film, the other whispering to her with wide delighted eyes; the phone screen faces away from camera; warm capiz-shell lanterns behind; slight handheld. No subtitles, no on-screen text, no watermark, no logos.
+- **Visual:** Medium two-shot at a round guest table with white linen and white flowers: two Filipina women in their sixties in bright sequined Filipiniana gowns lean together, one holding up a phone horizontally to film, the other whispering to her with wide delighted eyes; the phone screen faces away from camera; warm fairy lights and glass lanterns behind; slight handheld. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** A camera-shutter click; giggle.
 - **Beat:** Comic relief and a wink at the audience: we are watching the viral clip too.
 
@@ -93,7 +93,7 @@
 - **Hero:** yes
 - **Speaker:** none
 - **Refs:** Celia (wedding), the reception
-- **Visual:** Wide shot from behind as Doña Celia, short coiffed black hair with a faint silver streak, emerald-green silk terno with stiff butterfly sleeves, walks away from the head table down the aisle between white-linen tables, back straight, guests turning to stare; warm capiz-shell lanterns and string lights; slow dolly back. No subtitles, no on-screen text, no watermark, no logos.
+- **Visual:** Wide shot from behind as Doña Celia, short coiffed black hair with a faint silver streak, emerald-green silk terno with stiff butterfly sleeves, walks away from the head table down the aisle between white-linen tables, back straight, guests turning to stare; warm fairy lights and glass lanterns; slow dolly back. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Her heels on stone; then (edit) freeze, tape rewind screech.
 - **Beat:** The scene ends as every teleserye would. Edit: freeze frame, glitch, "⏪ REWIND — 2 MINUTES EARLIER".
 
@@ -102,7 +102,7 @@
 - **Speaker:** Celia, inner voice (lips closed)
 - **Tone:** Inner voice, quiet and wistful on the first sentence, then flat dread on 'Gaya ng dalawang nauna.'
 - **Refs:** Celia (wedding), the reception
-- **Visual:** Medium close-up of Doña Celia, a Filipina woman of 58 with a sharp jawline and high arched brows, short coiffed black hair with a faint silver streak at the left temple, small pearl earrings and a single-strand pearl necklace, emerald-green silk terno with stiff butterfly sleeves, holding a glass of red wine, smiling politely at passing guests with her lips closed, then her smile fades as her eyes fix on something off-frame; the image is slightly cooler and desaturated; warm capiz-shell lanterns blurred behind; slow push-in. No subtitles, no on-screen text, no watermark, no logos.
+- **Visual:** Medium close-up of Doña Celia, a Filipina woman of 58 with a sharp jawline and high arched brows, short coiffed black hair with a faint silver streak at the left temple, small pearl earrings and a single-strand pearl necklace, emerald-green silk terno with stiff butterfly sleeves, holding a glass of red wine, smiling politely at passing guests with her lips closed, then her smile fades as her eyes fix on something off-frame; the image is slightly cooler and desaturated; warm fairy lights and glass lanterns blurred behind; slow push-in. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Reception music muffled as if underwater; a single low piano note.
 - **Beat:** The rewind begins inside the villain's head. "Like the two before" opens the biggest question: what happened to the other brides?
 
@@ -111,7 +111,7 @@
 - **Hero:** yes
 - **Speaker:** none
 - **Refs:** Miguel (wedding), the gold-rim glass, the reception
-- **Visual:** Point-of-view shot through a gap between two guests' shoulders, soft focus foreground: at a side table, Miguel, a tall broad-shouldered moreno Filipino man of 32 with a strong square jaw, thick black hair swept back and light stubble, in a white piña barong tagalog, stands with his back half turned, tears open a tiny white paper packet and tips fine white powder into a crystal wine glass with a thin gold band around its rim, filled with red wine, standing apart from a row of plain crystal glasses, then swirls the glass once; warm capiz-shell lanterns; cool desaturated grade; slow rack focus onto his hands. No subtitles, no on-screen text, no watermark, no logos.
+- **Visual:** Point-of-view shot through a gap between two guests' shoulders, soft focus foreground: at a side table, Miguel, a tall broad-shouldered moreno Filipino man of 32 with a strong square jaw, thick black hair swept back and light stubble, in a white piña barong tagalog, stands with his back half turned, tears open a tiny white paper packet and tips fine white powder into a crystal wine glass with a thin gold band around its rim, filled with red wine, standing apart from a row of plain crystal glasses, then swirls the glass once; warm fairy lights and glass lanterns; cool desaturated grade; slow rack focus onto his hands. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Muffled music; the faint rustle of paper amplified.
 - **Beat:** The first reveal: the groom is poisoning his bride. The viewer now knows more than everyone at the wedding.
 
@@ -120,7 +120,7 @@
 - **Speaker:** Celia, inner voice (no one on screen speaks)
 - **Tone:** Inner voice, tight and frightened, quick shallow breath.
 - **Refs:** Miguel (wedding), Liza (wedding), the gold-rim glass, the reception
-- **Visual:** Medium two-shot at the head table: Miguel, in a white piña barong tagalog, smiling warmly, hands Liza the crystal wine glass with a thin gold band around its rim and kisses her forehead; Liza, long black hair pinned up under a short tulle veil, modern ivory bridal gown with sheer lace sleeves and a small gold flower brooch at the collar, glances down at the gold rim for half a second, then smiles and raises the glass toward her lips; both keep their lips closed; warm capiz-shell lanterns; cool desaturated grade; slow push-in. No subtitles, no on-screen text, no watermark, no logos.
+- **Visual:** Medium two-shot at the head table: Miguel, in a white piña barong tagalog, smiling warmly, hands Liza the crystal wine glass with a thin gold band around its rim and kisses her forehead; Liza, long black hair pinned up under a short tulle veil, modern ivory bridal gown with sheer lace sleeves and a small gold flower brooch at the collar, glances down at the gold rim for half a second, then smiles and raises the glass toward her lips; both keep their lips closed; warm fairy lights and glass lanterns; cool desaturated grade; slow push-in. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Glasses clinking; a ticking clock under the music.
 - **Beat:** Suspense: will she drink? Plant: Liza's half-second glance at the gold rim (she already knows, paid off in Ep 3).
 
@@ -138,7 +138,7 @@
 - **Hero:** yes
 - **Speaker:** none; guests gasp
 - **Refs:** Celia (wedding), Liza (wedding), the gold-rim glass, the reception
-- **Visual:** Slow-motion side angle, low to the ground: Doña Celia, emerald-green silk terno with stiff butterfly sleeves, sweeps her arm across, flinging her wine onto Liza's ivory bridal gown and knocking the gold-rimmed crystal wine glass out of Liza's hand; the gold-rim glass falls and shatters on the stone floor in the foreground, red wine spreading; warm capiz-shell lanterns; cool desaturated grade. No subtitles, no on-screen text, no watermark, no logos.
+- **Visual:** Slow-motion side angle, low to the ground: Doña Celia, emerald-green silk terno with stiff butterfly sleeves, sweeps her arm across, flinging her wine onto Liza's ivory bridal gown and knocking the gold-rimmed crystal wine glass out of Liza's hand; the gold-rim glass falls and shatters on the stone floor in the foreground, red wine spreading; warm fairy lights and glass lanterns; cool desaturated grade. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Glass shattering, slowed and deep; the gasp from clip 01, reversed into place.
 - **Beat:** Callback to clip 01 (deliberate): same moment, new meaning. The thing that mattered was the glass on the floor.
 
@@ -156,7 +156,7 @@
 - **Speaker:** Pining speaks first, then Celia answers; each listener's lips closed while the other speaks
 - **Tone:** Pining: excited and admiring, teasing, a little too loud. Celia: flat, hollow, exhausted, barely above a murmur.
 - **Refs:** Celia (wedding), Manang Pining, the service kitchen
-- **Visual:** Medium two-shot in a narrow back service kitchen of the mansion, white tiles, stainless counters and catering trays, warm overhead bulb: Manang Pining, a short plump Filipina housekeeper of 65, grey hair in a tight bun, round wire glasses, faded floral duster dress under a white apron, hands a glass of water to Doña Celia, emerald-green silk terno with stiff butterfly sleeves, who leans against the counter, her hand shaking so hard the water trembles; Pining grins and speaks first, then Celia answers flatly without looking at her; handheld, steady. No subtitles, no on-screen text, no watermark, no logos.
+- **Visual:** Medium two-shot in the back-of-house catering kitchen of the Tagaytay venue, white tiles, stainless prep counters and silver catering trays, bright overhead light: Manang Pining, a short plump Filipina housekeeper of 65, grey hair in a tight bun, round wire glasses, faded floral duster dress under a white apron, hands a glass of water to Doña Celia, emerald-green silk terno with stiff butterfly sleeves, who leans against the counter, her hand shaking so hard the water trembles; Pining grins and speaks first, then Celia answers flatly without looking at her; handheld, steady. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Muffled party through the wall; water trembling in the glass.
 - **Beat:** The comic beat, then the floor drops: she is not acting. Pining is the only one who knows.
 
@@ -165,7 +165,7 @@
 - **Speaker:** Celia, on camera from behind (face not visible)
 - **Tone:** Quiet grief, numb, counting the dead like a list she has said to herself many times.
 - **Refs:** Celia (wedding), Miguel (wedding), Ana (photo), Rica (photo)
-- **Visual:** Over-the-shoulder shot from behind Doña Celia, short coiffed black hair with a faint silver streak, emerald-green silk terno, standing in a dim mansion hallway lit by one warm sconce, facing two framed wedding photographs on a dark wood wall: in one, Miguel in a white barong beside a bride with a sharp chin-length wavy bob; in the other, Miguel beside a bride with curly shoulder-length hair; slow push-in toward the photos past her shoulder. No subtitles, no on-screen text, no watermark, no logos.
+- **Visual:** Over-the-shoulder shot from behind Doña Celia, short coiffed black hair with a faint silver streak, emerald-green silk terno, standing in a dim modern mansion hallway with white marble floor, lit by one brass wall sconce, facing two framed wedding photographs in slim gold frames on a walnut-panelled wall: in one, Miguel in a white barong beside a bride with a sharp chin-length wavy bob; in the other, Miguel beside a bride with curly shoulder-length hair; slow push-in toward the photos past her shoulder. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** A wall clock ticking; distant party.
 - **Beat:** The open loop widens: two dead wives. Plant: Ana's bob (her face returns in Ep 3).
 
@@ -183,7 +183,7 @@
 - **Hero:** yes
 - **Speaker:** none
 - **Refs:** the gold-rim glass, the reception
-- **Visual:** Overhead shot of the shattered crystal wine glass on the stone floor of the empty reception, a curved shard of the gold rim glinting in the red wine pooled and glinting under warm capiz-shell lanterns; very slow pull-up. No subtitles, no on-screen text, no watermark, no logos.
+- **Visual:** Overhead shot of the shattered crystal wine glass on the stone floor of the empty reception, a curved shard of the gold rim glinting in the red wine pooled and glinting under warm fairy lights and glass lanterns; very slow pull-up. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** A sting; silence. Edit: "Itutuloy..."
 - **Beat:** End on an image, not a line: the gold rim catches the light. Viewers will hunt for it in every scene after this.
 
