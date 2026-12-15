@@ -68,13 +68,13 @@ Saved in the Flow project KONTRABIDA as Characters, each from its approved sheet
 
 | Character | Base voice | Custom voice name | Performance note (abridged) |
 |---|---|---|---|
-| @Celia | Gacrux (female, mature) | Celia voice | Manila matriarch, low crisp controlled alto, cold with a hidden tremor |
-| @Liza | Vindemiatrix (female, gentle) | Liza voice | Bulacan teacher, soft warm mezzo, polite, quiet strength |
+| @Celia | Sulafat (female, warm) | Celia B (Sulafat) | native Tagalog speaker, veteran teleserye actress as a strict elegant matriarch: calm, low, firm |
+| @Liza | Leda (female, youthful) | Liza A (Leda) | native Tagalog speaker, teleserye actress: soft, sweet, sincere |
 | @Miguel | Algieba (male, easy-going, mid-low) | Miguel voice | Manila man, calm smooth baritone, gentle with quiet menace |
 | @Pining | Laomedeia (female, upbeat) | Pining voice | elderly housekeeper, fast chatty Taglish, thick accent, funny |
-| @Ana | Despina (female, smooth) | Ana voice | low, smoky, unhurried, cold, quietly amused |
+| @Ana | Callirrhoe (female, easy-going) | Ana B (Callirrhoe) | native Tagalog speaker, teleserye actress as a calm villain: low, cool, unhurried |
 
-Voices picked from Flow's descriptions; owner previews and approves them in Flow (Claude cannot hear audio).
+All five voices APPROVED by owner 2026-12-15 (first Celia/Liza/Ana picks rejected: unnatural Tagalog). Per-line delivery comes from each clip's Tone field in the scripts.
 
 ## Voices (fixed, pasted into every speaking clip)
 - Celia: low, crisp, controlled alto, Manila accent.
@@ -90,3 +90,4 @@ Images stay in Flow's project "KONTRABIDA" and the owner's computer, never in gi
 - 2026-12-15: six identity sheets made in Flow project KONTRABIDA (Nano Banana 3, 2k, 16:9, x1, 0 credits each). Notes: Celia's silver streak is faint; Liza's mole sits just below the left corner of her lip, not above the right.
 - 2026-12-15: owner rejected Miguel v1 (generic AI look); v2 (moreno, square jaw, thick brows, wavy swept-back hair) approved. All six sheets approved as made; anchors updated to match (Celia's streak faint, Liza's mole below the left lip corner).
 - 2026-12-15: five Flow Characters created (face + info + custom Taglish voice). Voices awaiting owner preview.
+- 2026-12-15: owner rejected first Celia/Liza/Ana voices (Ana's Tagalog unnatural, Liza sounded like a man, Celia's tone unnatural); replacements chosen: Celia B (Sulafat), Liza A (Leda), Ana B (Callirrhoe). Owner: be mindful of the tone of every line → Tone field added to all 34 speaking clips.

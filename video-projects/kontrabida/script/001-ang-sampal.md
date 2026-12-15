@@ -55,6 +55,7 @@
 ### Clip 03 — VERDICT (4s)
 - **Voiceover:** Hindi ka bagay sa pamilyang 'to.
 - **Speaker:** Celia, on camera; Liza listens, lips closed
+- **Tone:** Cold, slow and contemptuous; every word measured; low but carrying across the silent garden. Public humiliation, not rage.
 - **Refs:** Celia (wedding), the reception
 - **Visual:** Low-angle close-up of Doña Celia, a Filipina woman of 58 with a sharp jawline and high arched brows, short coiffed black hair with a faint silver streak at the left temple, small pearl earrings and a single-strand pearl necklace, emerald-green silk terno with stiff butterfly sleeves, chin raised, speaking coldly and slowly down at the bride off-frame; warm lantern light rims her face; very slow push-in. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Silence under her voice; a lantern creaks.
@@ -63,6 +64,7 @@
 ### Clip 04 — DEFENCE (4s)
 - **Voiceover:** Ma! Tama na!
 - **Speaker:** Miguel, on camera
+- **Tone:** Alarmed, protective shout, a touch performed for the guests.
 - **Refs:** Miguel (wedding), Liza (wedding), the reception
 - **Visual:** Medium shot: Miguel, a tall broad-shouldered moreno Filipino man of 32 with deep tan-brown skin, a strong square jaw, thick straight brows, thick black hair with a slight wave swept back on top, light stubble and a charming half-smile, in a white piña barong tagalog, rushes into frame and wraps an arm around Liza's shoulders, pulling her against his chest while shouting toward his mother off-frame; Liza's wine-stained ivory satin gown and tulle veil, her face hidden in his chest; warm capiz-shell lanterns and string lights behind; handheld push. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** His shout; murmuring guests rise.
@@ -71,6 +73,7 @@
 ### Clip 05 — VICTIM (4s)
 - **Voiceover:** Ano pong ginawa ko?
 - **Speaker:** Liza, on camera, crying
+- **Tone:** Broken whisper, trembling, genuinely confused; voice cracks on 'ginawa'.
 - **Refs:** Liza (wedding), the reception
 - **Visual:** Tight close-up of Liza, a Filipina woman of 27 with an oval face, warm brown skin, soft brown eyes and a small mole just below the left corner of her lip, short tulle veil, a red slap mark on her cheek and tears running, the small gold flower brooch on her lace collar catching the light, whispering her question; golden late-dusk light; static, shallow focus. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Her voice cracking; soft strings creep in.
@@ -79,6 +82,7 @@
 ### Clip 06 — TITAS (5s)
 - **Voiceover:** I-post mo na, mare. Trending 'to.
 - **Speaker:** a tita, on camera; her friend films silently, lips closed
+- **Tone:** Giddy gossip whisper, fast and delighted, barely holding back a giggle.
 - **Refs:** the reception
 - **Visual:** Medium two-shot at a round guest table with white linen and white flowers: two Filipina women in their sixties in bright sequined Filipiniana gowns lean together, one holding up a phone horizontally to film, the other whispering to her with wide delighted eyes; the phone screen faces away from camera; warm capiz-shell lanterns behind; slight handheld. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** A camera-shutter click; giggle.
@@ -96,6 +100,7 @@
 ### Clip 08 — REWIND (7s)
 - **Voiceover:** Ang ganda ng kasal. Gaya ng dalawang nauna.
 - **Speaker:** Celia, inner voice (lips closed)
+- **Tone:** Inner voice, quiet and wistful on the first sentence, then flat dread on 'Gaya ng dalawang nauna.'
 - **Refs:** Celia (wedding), the reception
 - **Visual:** Medium close-up of Doña Celia, a Filipina woman of 58 with a sharp jawline and high arched brows, short coiffed black hair with a faint silver streak at the left temple, small pearl earrings and a single-strand pearl necklace, emerald-green silk terno with stiff butterfly sleeves, holding a glass of red wine, smiling politely at passing guests with her lips closed, then her smile fades as her eyes fix on something off-frame; the image is slightly cooler and desaturated; warm capiz-shell lanterns blurred behind; slow push-in. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Reception music muffled as if underwater; a single low piano note.
@@ -113,6 +118,7 @@
 ### Clip 10 — THE TOAST (6s)
 - **Voiceover:** Kung sisigaw ako, anak ko ang makukulong.
 - **Speaker:** Celia, inner voice (no one on screen speaks)
+- **Tone:** Inner voice, tight and frightened, quick shallow breath.
 - **Refs:** Miguel (wedding), Liza (wedding), the gold-rim glass, the reception
 - **Visual:** Medium two-shot at the head table: Miguel, in a white piña barong tagalog, smiling warmly, hands Liza the crystal wine glass with a thin gold band around its rim and kisses her forehead; Liza, long black hair pinned up under a short tulle veil, ivory satin wedding gown with long lace sleeves and a small gold flower brooch at the collar, glances down at the gold rim for half a second, then smiles and raises the glass toward her lips; both keep their lips closed; warm capiz-shell lanterns; cool desaturated grade; slow push-in. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Glasses clinking; a ticking clock under the music.
@@ -121,6 +127,7 @@
 ### Clip 11 — CHOICE (7s)
 - **Voiceover:** Kung tatahimik ako, siya ang mamamatay. Kung teleserye 'to, ako ang kontrabida. Sige.
 - **Speaker:** Celia, inner voice (lips closed)
+- **Tone:** Inner voice: first sentence trembling; 'Kung teleserye 'to, ako ang kontrabida' dry and bitter, almost a joke to herself; 'Sige.' final and steely.
 - **Refs:** Celia (wedding), the reception
 - **Visual:** Extreme close-up of Doña Celia's face, a Filipina woman of 58 with a sharp jawline and high arched brows, short coiffed black hair with a faint silver streak at the left temple, small pearl earrings, her eyes wet and unblinking, jaw tightening, lips pressed shut; she sets down her own wine glass, then picks it straight back up with resolve; warm lantern light on one side of her face, shadow on the other; locked camera. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** The ticking speeds up; her breath.
@@ -138,6 +145,7 @@
 ### Clip 13 — WHISPER (6s)
 - **Voiceover:** Umalis ka habang buhay ka pa.
 - **Speaker:** Celia, on camera, whispering; Liza silent, lips closed
+- **Tone:** Fierce, urgent whisper through clenched teeth; anger on the surface, pleading underneath.
 - **Refs:** Celia (wedding), Liza (wedding), the reception
 - **Visual:** Tight close-up profile shot of the two women's faces inches apart: Doña Celia, short coiffed black hair with a faint silver streak, pearl earring, leans to Liza's ear and whispers fiercely, her slapping hand visibly trembling at the bottom of frame; Liza, a Filipina woman of 27 with a small mole just below the left corner of her lip, a red mark on her cheek, short tulle veil, eyes wide, lips closed; warm lantern light between them; static. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** All other sound drops out; only the whisper.
@@ -146,6 +154,7 @@
 ### Clip 14 — BACKSTAGE (7s)
 - **Voiceover:** Ma'am, ang galing! Pero kulang sa irap. Hindi ako umaarte, Pining.
 - **Speaker:** Pining speaks first, then Celia answers; each listener's lips closed while the other speaks
+- **Tone:** Pining: excited and admiring, teasing, a little too loud. Celia: flat, hollow, exhausted, barely above a murmur.
 - **Refs:** Celia (wedding), Manang Pining, the service kitchen
 - **Visual:** Medium two-shot in a narrow back service kitchen of the mansion, white tiles, stainless counters and catering trays, warm overhead bulb: Manang Pining, a short plump Filipina housekeeper of 65, grey hair in a tight bun, round wire glasses, faded floral duster dress under a white apron, hands a glass of water to Doña Celia, emerald-green silk terno with stiff butterfly sleeves, who leans against the counter, her hand shaking so hard the water trembles; Pining grins and speaks first, then Celia answers flatly without looking at her; handheld, steady. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Muffled party through the wall; water trembling in the glass.
@@ -154,6 +163,7 @@
 ### Clip 15 — THE WALL (7s)
 - **Voiceover:** Una si Ana. Tapos si Rica. Isang taon lang silang tumagal.
 - **Speaker:** Celia, on camera from behind (face not visible)
+- **Tone:** Quiet grief, numb, counting the dead like a list she has said to herself many times.
 - **Refs:** Celia (wedding), Miguel (wedding), Ana (photo), Rica (photo)
 - **Visual:** Over-the-shoulder shot from behind Doña Celia, short coiffed black hair with a faint silver streak, emerald-green silk terno, standing in a dim mansion hallway lit by one warm sconce, facing two framed wedding photographs on a dark wood wall: in one, Miguel in a white barong beside a bride with a sharp chin-length wavy bob; in the other, Miguel beside a bride with curly shoulder-length hair; slow push-in toward the photos past her shoulder. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** A wall clock ticking; distant party.
@@ -162,6 +172,7 @@
 ### Clip 16 — VOW (5s)
 - **Voiceover:** Hindi na ako papayag na may ikatlong libing.
 - **Speaker:** Celia, on camera
+- **Tone:** Low, slow, steel resolve; a vow, not a threat; no tears in the voice.
 - **Refs:** Celia (wedding)
 - **Visual:** Close-up of Doña Celia, a Filipina woman of 58 with a sharp jawline and high arched brows, short coiffed black hair with a faint silver streak at the left temple, small pearl earrings and a single-strand pearl necklace, turning from the dark hallway toward camera, her face half in warm sconce light, eyes hard and wet, speaking quietly with total resolve; very slow push-in to her eyes. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** One deep drum hit on "libing"; silence.

@@ -39,6 +39,7 @@
 ### Clip 01 — HOOK (6s)
 - **Voiceover:** Dalawang milyon. Magkano ka ba talaga?
 - **Speaker:** Celia, on camera; Liza listens, lips closed
+- **Tone:** Cold, transactional, slightly bored; the question lands as an insult.
 - **Refs:** Celia (home), Liza (home), the dining room
 - **Visual:** Over-the-shoulder shot from behind Liza's shoulder, her long straight black hair loose and pale-blue blouse soft in the foreground: across a long narra-wood table, Doña Celia, a Filipina woman of 58 with a sharp jawline and high arched brows, short coiffed black hair with a faint silver streak at the left temple, small pearl earrings and a single-strand pearl necklace, in a cream silk blouse, slides a thick plain brown envelope across the polished wood toward camera with two fingers and speaks coldly; a grand old Filipino dining room, carved high-backed chairs, capiz-shell windows glowing with daylight; slow push-in on Celia. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** The envelope hissing across wood; a clock.
@@ -47,6 +48,7 @@
 ### Clip 02 — REFUSAL (6s)
 - **Voiceover:** Hindi po ako binebenta, Ma. Mahal ko po si Miguel.
 - **Speaker:** Liza, on camera; Celia listens, lips closed
+- **Tone:** Gentle, polite, firm; no tears; 'Mahal ko po si Miguel' sincere and steady.
 - **Refs:** Liza (home), the dining room
 - **Visual:** Medium close-up of Liza, a Filipina woman of 27 with an oval face, warm brown skin, soft brown eyes and a small mole just below the left corner of her lip, long straight black hair worn loose, plain pale-blue cotton blouse with a small gold flower brooch at the collar, calmly tearing a paper cheque in half over the narra table and setting the halves down while speaking gently but firmly; capiz-shell windows glowing behind; static. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** The tear, slow and crisp.
@@ -64,6 +66,7 @@
 ### Clip 04 — KEYS (5s)
 - **Voiceover:** Ma'am, mas mataray pa!
 - **Speaker:** Pining, off-screen whisper (no one on screen speaks)
+- **Tone:** Hissed off-screen whisper, cheering her on like a coach.
 - **Refs:** Celia (home), the dining room
 - **Visual:** Medium shot in a hallway of the mansion: Doña Celia, cream silk blouse and dark tailored slacks, pearl necklace, glances left and right, then lifts a car key from a small wooden bowl on a side table and drops it into her blouse pocket with exaggerated villain poise, lips closed; warm daylight from capiz-shell windows; handheld, playful. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Jangle of keys; plucked comic strings.
@@ -72,6 +75,7 @@
 ### Clip 05 — ADOBO (5s)
 - **Voiceover:** Ma'am, 'yung kilay!
 - **Speaker:** Pining, off-screen whisper (no one on screen speaks)
+- **Tone:** Hissed off-screen whisper, urgent and comic.
 - **Refs:** Celia (home), the kitchen
 - **Visual:** Medium shot in a large mansion kitchen with green-and-white azulejo tiles: Doña Celia, cream silk blouse, pearl necklace, lifts a dented aluminium pot of dark adobo from the gas range and pours it straight into a wide steel sink, one eyebrow arched high, lips closed; warm morning light; low angle from the counter. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Sauce glugging into the sink; comic strings.
@@ -89,6 +93,7 @@
 ### Clip 07 — BRAKES (6s)
 - **Voiceover:** Pinagawa raw niya ang preno kahapon.
 - **Speaker:** Celia, inner voice (lips closed)
+- **Tone:** Inner voice, quiet horror; the realisation lands mid-sentence.
 - **Refs:** Celia (home), the garage
 - **Visual:** Low angle in a dim mansion garage beside a polished black sedan under a single bare work light: Doña Celia, cream silk blouse and dark tailored slacks, crouches by the front wheel, lips pressed shut, and touches a thin black hose hanging cut beneath the car, a slow drip of dark fluid falling onto the oil-stained concrete; cool desaturated grade; slow push-in. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Drip, echoing; low drone.
@@ -97,6 +102,7 @@
 ### Clip 08 — THE POT (6s)
 - **Voiceover:** Tatlong beses na ngayong linggo. Hindi niya alam.
 - **Speaker:** Celia, inner voice (no one on screen speaks)
+- **Tone:** Inner voice, weary and sad, protective; 'Hindi niya alam' almost tender.
 - **Refs:** Miguel (home), the kitchen
 - **Visual:** View through a half-open kitchen door: in a large mansion kitchen with green-and-white azulejo tiles, Miguel, a tall broad-shouldered moreno Filipino man of 32 with a strong square jaw, thick black hair swept back and light stubble, in a navy polo shirt, stirs a dented aluminium pot on the gas range, glances toward the hallway, then tips a tiny white paper packet into the pot; warm morning light; cool desaturated grade; static, door frame in soft focus. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Simmering; muffled; the same paper rustle as Ep 1.
@@ -114,6 +120,7 @@
 ### Clip 10 — THE CALL (6s)
 - **Voiceover:** Anak ko siya. Ako ang nagpalaki sa kanya.
 - **Speaker:** Celia, on camera
+- **Tone:** Broken whisper, torn between love and fear, near tears.
 - **Refs:** Celia (night), Celia's bedroom
 - **Visual:** Night, medium close-up of Doña Celia, a Filipina woman of 58 with a sharp jawline and high arched brows, short coiffed black hair with a faint silver streak at the left temple, pearl earrings, deep-maroon silk house robe, sitting on the edge of a carved four-poster bed holding a phone face-down against her lap, her thumb hovering, then lowering it as she speaks to herself; a capiz bedside lamp glowing warm; static. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Rain beginning outside; a low hum.
@@ -122,6 +129,7 @@
 ### Clip 11 — DOORWAY (5s)
 - **Voiceover:** Ma. Alam kong alam mo.
 - **Speaker:** Miguel, on camera; Celia lips closed
+- **Tone:** Soft, warm, almost tender; terrifyingly calm, no edge at all.
 - **Refs:** Miguel (home), Celia (night), Celia's bedroom
 - **Visual:** Wide shot from inside the dark bedroom toward the doorway: Miguel, a tall broad-shouldered moreno Filipino man of 32 with a strong square jaw, thick black hair swept back and light stubble, in a navy polo shirt, stands backlit in the doorway holding a glass of milk, smiling gently as he speaks; Doña Celia in a deep-maroon silk house robe freezes on the bed in the foreground, lips closed; capiz bedside lamp; slow push toward Miguel. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** The rain; a floorboard creak; music stops.
@@ -130,6 +138,7 @@
 ### Clip 12 — THE STATEMENT (7s)
 - **Voiceover:** Kanino napunta ang insurance ni Ana? Ni Rica? Sa'yo, Ma.
 - **Speaker:** Miguel, on camera; Celia lips closed
+- **Tone:** Gentle and patient, as if explaining to a child; slow, each name a small weight.
 - **Refs:** Miguel (home), Celia (night), Celia's bedroom
 - **Visual:** Over-the-shoulder shot from behind Doña Celia's deep-maroon silk robe: Miguel, in a navy polo shirt, sits on the bed facing her and lays a single printed bank document on the white sheets between them, its print blurred and unreadable, tapping it with one finger as he speaks softly; capiz bedside lamp lighting his face from below; static. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Paper on cotton; rain.
@@ -138,6 +147,7 @@
 ### Clip 13 — THE KISS (7s)
 - **Voiceover:** Kung magsusumbong ka, sabay tayong makukulong. Goodnight.
 - **Speaker:** Miguel, on camera; Celia lips closed
+- **Tone:** Tender menace; 'Goodnight' sweet and light, the scariest word in the episode.
 - **Refs:** Miguel (home), Celia (night), Celia's bedroom
 - **Visual:** Close two-shot: Miguel, a tall broad-shouldered moreno Filipino man of 32 with a strong square jaw, thick black hair swept back and light stubble, navy polo shirt, leans in, speaks gently, then kisses his mother's forehead exactly as a husband would kiss a bride; Doña Celia, short coiffed black hair with a faint silver streak, pearl earrings, deep-maroon silk house robe, stays rigid, eyes open, lips closed; warm capiz lamp light; slow push-in. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** The kiss; thunder far off.

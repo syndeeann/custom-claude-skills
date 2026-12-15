@@ -4,8 +4,14 @@
   "language": "Taglish — natural Filipino/English code-switching between characters, the way a Manila family actually talks",
   "clip_seconds": 6,
   "seconds_per_word": 0.42,
-  "fill": [0.3, 0.9],
-  "total_seconds": {"min": 60, "max": 90},
+  "fill": [
+    0.3,
+    0.9
+  ],
+  "total_seconds": {
+    "min": 60,
+    "max": 90
+  },
   "hook_first_sentence_max_words": 10,
   "voice": "No narrator. Characters speak short on-camera lines (one speaker per clip where possible) or an off-screen inner voice. Every line is something a real Filipino would say out loud, never an explanation for the audience.",
   "style_rules": [
@@ -14,7 +20,8 @@
     "Something new every 5-8 seconds: a line, a look, an object, a reveal. No clip only restates the previous one.",
     "One comic beat per episode (usually Manang Pining) placed before the darkest turn, so the drop lands harder.",
     "Plant clues in plain sight that pay off in a later episode, and note them in the Beat.",
-    "The Voiceover field holds only the spoken words; who speaks, and whether on camera or off, goes in the Speaker field."
+    "The Voiceover field holds only the spoken words; who speaks, and whether on camera or off, goes in the Speaker field.",
+    "Every speaking clip has a Tone field (emotion, volume, pace, subtext), pasted into the generation prompt as the line's delivery direction."
   ],
   "visual_rules": [
     "Photoreal live action, shot like a premium Filipino teleserye on a cinema camera: real skin texture, motivated light, shallow depth of field, handheld-but-steady or slow dolly moves.",
@@ -29,7 +36,19 @@
     "Rich Filipino family secrets with a mother who must choose between her child and the truth"
   ],
   "avoid": [
-    "did you know", "stay tuned", "it was all a dream", "abangan", "you won't believe"
+    "did you know",
+    "stay tuned",
+    "it was all a dream",
+    "abangan",
+    "you won't believe"
   ],
-  "allow_repeats": ["alam", "ma", "ma'am", "anak", "liza", "miguel", "ana"]
+  "allow_repeats": [
+    "alam",
+    "ma",
+    "ma'am",
+    "anak",
+    "liza",
+    "miguel",
+    "ana"
+  ]
 }

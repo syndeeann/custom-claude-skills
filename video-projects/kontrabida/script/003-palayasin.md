@@ -40,6 +40,7 @@
 ### Clip 01 — HOOK (4s)
 - **Voiceover:** Lumayas ka!
 - **Speaker:** Celia, off-screen shout
+- **Tone:** Loud, harsh shout, theatrical villain fury.
 - **Refs:** the gate
 - **Visual:** Low wide shot at ground level on a wet stone driveway at night in pouring rain: a hard-shell suitcase flies out from the lit front door at the top of three steps, hits the stones and bursts open, clothes spilling into the puddles reflecting a sodium-yellow lamp; a tall black wrought-iron gate in the background; static. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Rain roar; the suitcase cracking open; her shout.
@@ -48,6 +49,7 @@
 ### Clip 02 — DOORWAY (5s)
 - **Voiceover:** Wala kang lugar sa bahay na 'to!
 - **Speaker:** Celia, on camera
+- **Tone:** Shouting, theatrical fury masking pain; voice slightly too high, close to breaking.
 - **Refs:** Celia (night), the gate
 - **Visual:** Low-angle shot up the three steps: Doña Celia, a Filipina woman of 58 with a sharp jawline and high arched brows, short coiffed black hair with a faint silver streak at the left temple, small pearl earrings, in a deep-maroon silk house robe, stands framed in the lit front doorway, pointing out into the rain and shouting; rain sheets across the warm light; static. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Rain; thunder under her line.
@@ -56,6 +58,7 @@
 ### Clip 03 — KNEELING (6s)
 - **Voiceover:** Ma, please! Saan po ako pupunta?
 - **Speaker:** Liza, on camera
+- **Tone:** Desperate, crying, pleading through the rain; breath ragged.
 - **Refs:** Liza (rain), the gate
 - **Visual:** Medium shot from above: Liza, a Filipina woman of 27 with an oval face, warm brown skin, soft brown eyes and a small mole just below the left corner of her lip, long straight black hair soaked and stuck to her face, rain-soaked pale-blue cotton blouse with a small gold flower brooch, kneels on the wet stone driveway gathering clothes into the broken suitcase, looking up toward the door and pleading; heavy rain, sodium-yellow lamp light; slow crane down to her eye level. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Rain; her voice breaking; strings.
@@ -64,6 +67,7 @@
 ### Clip 04 — THE ENVELOPE (7s)
 - **Voiceover:** Bus ticket at pera. Tumakbo ka. 'Wag kang lilingon.
 - **Speaker:** Celia, on camera, whispering; Liza lips closed
+- **Tone:** Fast, urgent whisper, fierce and loving; the mask drops for three seconds.
 - **Refs:** Celia (night), Liza (rain), the gate
 - **Visual:** Close two-shot in the rain: Doña Celia, short coiffed black hair with a faint silver streak getting wet, deep-maroon silk house robe, bends down as if to sneer at Liza and presses a small plastic-wrapped envelope into Liza's soaked hand, whispering fast into her ear; Liza, soaked long black hair, small mole just below the left corner of her lip, freezes with lips closed; sodium-yellow lamp; handheld close. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Rain drops to a hush under the whisper.
@@ -81,6 +85,7 @@
 ### Clip 06 — BEHIND THE DOOR (6s)
 - **Voiceover:** Ma'am, 'yan na ang pinakamagandang kontrabida scene na napanood ko.
 - **Speaker:** Pining, on camera; Celia lips closed, crying
+- **Tone:** Teary and admiring, half-joking through tears, soft.
 - **Refs:** Celia (night), Manang Pining, the foyer
 - **Visual:** Medium shot inside a dim foyer with a terrazzo floor and a single warm wall lamp: Doña Celia, deep-maroon silk house robe, damp hair with a faint silver streak, slides down the inside of a heavy carved wooden front door until she sits on the floor, crying silently with lips closed; Manang Pining, a short plump Filipina housekeeper of 65, grey hair in a tight bun, round wire glasses, floral duster dress under a white apron, kneels and holds her, speaking softly with teary eyes; static. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Muffled rain through the door; soft piano.
@@ -98,6 +103,7 @@
 ### Clip 08 — THE LAUGH (7s)
 - **Voiceover:** Hindi siya kasabwat. Siya pa ang nagtatanggol sa'kin.
 - **Speaker:** Liza, on camera, cool and steady
+- **Tone:** Low, cool and steady with a small amused laugh first; a completely different woman from clip 03.
 - **Refs:** Liza (rain), the gate
 - **Visual:** Close-up from the front of Liza, a Filipina woman of 27 with an oval face, warm brown skin, soft brown eyes and a small mole just below the left corner of her lip, soaked long black hair: her bowed head lifts and she is not crying but laughing softly; she touches the small gold flower brooch at her collar and speaks low and calm into it, eyes sharp; rain streaking past; cool desaturated grade; slow push-in. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Rain muffles away; a low synth pulse.
@@ -106,6 +112,7 @@
 ### Clip 09 — FLASHBACK (6s)
 - **Voiceover:** Hindi ko iinumin. Gusto ko lang makita niya akong uminom.
 - **Speaker:** Liza, inner voice (lips closed)
+- **Tone:** Inner voice, calm, cold, precise.
 - **Refs:** Liza (wedding), the gold-rim glass
 - **Visual:** Flashback close-up at the wedding: Liza, long black hair pinned up under a short tulle veil, ivory satin wedding gown with long lace sleeves and a small gold flower brooch at the collar, holds the crystal wine glass with a thin gold band around its rim against her closed lips without drinking, her eyes sharp and fixed off-frame; warm capiz-shell lanterns blurred behind; soft dreamy grade; static. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Muffled wedding music; a tape-rewind flutter.
@@ -114,6 +121,7 @@
 ### Clip 10 — THE WALLPAPER (5s)
 - **Voiceover:** Pinakasalan ko siya para sa ate ko.
 - **Speaker:** Liza, inner voice (no one on screen speaks)
+- **Tone:** Inner voice, quiet grief held under determination.
 - **Refs:** Liza (rain), Ana (child photo)
 - **Visual:** Extreme close-up of a phone in Liza's wet hand under the rain, its lock screen showing a faded childhood photograph of two smiling Filipina sisters in school uniforms, the older one with a chin-length bob; Liza's thumb wipes raindrops off the older girl's face; no readable text on screen; static. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** One music-box note.
@@ -122,6 +130,7 @@
 ### Clip 11 — THE BUZZER (7s)
 - **Voiceover:** Ma, hindi n'yo ako kailangang iligtas. Kailangan ko kayong kakampi.
 - **Speaker:** Liza, on camera; Celia lips closed
+- **Tone:** Calm, respectful, firm and warm; an offer, not a plea.
 - **Refs:** Liza (rain), Celia (night), the gate
 - **Visual:** Medium two-shot through the bars of the tall black wrought-iron gate in the rain: Doña Celia, deep-maroon silk house robe, damp hair with a faint silver streak, has opened the gate halfway and stares in shock; Liza, soaked long black hair, rain-soaked pale-blue blouse with a small gold flower brooch, stands straight and calm and speaks to her; sodium-yellow lamp; slow push between the bars. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Rain; the gate creaking.
@@ -130,6 +139,7 @@
 ### Clip 12 — WHO ARE YOU (6s)
 - **Voiceover:** Sino ka ba talaga? Kapatid ni Ana.
 - **Speaker:** Celia asks first, then Liza answers; each listener's lips closed while the other speaks
+- **Tone:** Celia: shaken, demanding, almost a whisper. Liza: soft, steady, heavy with meaning on 'Ana'.
 - **Refs:** Celia (night), Liza (rain), the gate
 - **Visual:** Close over-the-shoulder exchange in the rain at the half-open gate: Doña Celia, a Filipina woman of 58 with short coiffed black hair with a faint silver streak, pearl earrings, deep-maroon silk house robe, asks her question; Liza, a Filipina woman of 27 with a small mole just below the left corner of her lip, soaked long black hair, answers steadily; Celia's hand rises slowly to her mouth; sodium-yellow lamp; static. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Rain stops for a beat of silence on "Ana".
@@ -138,6 +148,7 @@
 ### Clip 13 — POPCORN (4s)
 - **Voiceover:** Twist 'to. Kailangan ko ng popcorn.
 - **Speaker:** Pining, on camera
+- **Tone:** Muttered to herself, awed, comic.
 - **Refs:** Manang Pining, the gate
 - **Visual:** Medium shot of Manang Pining, a short plump Filipina housekeeper of 65, grey hair in a tight bun, round wire glasses, floral duster dress under a white apron, peeking out of the lit front doorway holding an umbrella, eyes wide behind her glasses, muttering to herself; rain in the foreground; static. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Comic pluck, cut short by thunder.
@@ -146,6 +157,7 @@
 ### Clip 14 — THE WATCHER (7s)
 - **Voiceover:** Alam na nilang dalawa. Si Mama, at ang kapatid mo.
 - **Speaker:** Miguel, on camera, on a phone call
+- **Tone:** Flat, cold, businesslike; the warm smile is gone from his voice.
 - **Refs:** Miguel (hotel), the hotel room
 - **Visual:** Medium shot in a dark high-floor hotel room in Manila: Miguel, a tall broad-shouldered moreno Filipino man of 32 with a strong square jaw, thick black hair swept back and light stubble, in a charcoal shirt with the top button open, sits on the end of the bed, a phone to his ear, a second phone lying face-up on the bed glowing with a blurred, unreadable security-camera view; he speaks calmly, without his smile; floor-to-ceiling window streaked with rain, city lights blurred; slow push-in. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** City hum; the rain on glass.
@@ -154,6 +166,7 @@
 ### Clip 15 — THE WOMAN (7s)
 - **Voiceover:** Edi gaya ng dati. Malalim pa naman ang dagat sa Batangas.
 - **Speaker:** the woman, on camera from behind (face not visible)
+- **Tone:** Low, unhurried, amused; talks about murder like a dinner plan.
 - **Refs:** Ana, the gold-rim glass, the hotel room
 - **Visual:** Over-the-shoulder shot from behind a woman standing at the rain-streaked floor-to-ceiling window, a sharp chin-length wavy bob and a black turtleneck, her face not visible, holding a crystal wine glass with a thin gold band around its rim, Manila's city lights blurred beyond; Miguel soft-focus on the bed behind; very slow push toward her. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** A low cello; the glass touching her ring.
