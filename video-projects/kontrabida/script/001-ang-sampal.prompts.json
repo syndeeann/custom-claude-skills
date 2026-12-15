@@ -1,0 +1,160 @@
+{
+  "title": "KONTRABIDA Ep 1 — Ang Sampal",
+  "project": "kontrabida",
+  "language": "Taglish",
+  "clips": [
+    {
+      "n": 1,
+      "seconds": 5.0,
+      "label": "HOOK",
+      "beat": "Frame 1 is the most iconic teleserye image there is; the viewer is hooked before a word is spoken.",
+      "voiceover": "",
+      "visual": "Slow-motion medium shot at the head table: Doña Celia, a Filipina woman of 58 with a sharp jawline and high arched brows, short coiffed black hair with one silver streak at the left temple, small pearl earrings and a single-strand pearl necklace, in an emerald-green silk terno dress with stiff butterfly sleeves, flings a glass of red wine across the chest of Liza, a Filipina woman of 27 with an oval face, warm brown skin, soft brown eyes and a small mole above the right corner of her lip, long black hair pinned up under a short tulle veil, in an ivory satin wedding gown with long lace sleeves and a small gold flower brooch at the collar; the red wine arcs and spreads across the ivory satin; Liza flinches with eyes shut; an evening wedding reception in a garden of a Filipino mansion, white tents, warm capiz-shell lanterns and string lights, golden late-dusk light; camera locked at chest height, shallow depth of field. No subtitles, no on-screen text, no watermark, no logos.",
+      "hero": true
+    },
+    {
+      "n": 2,
+      "seconds": 3.0,
+      "label": "SLAP",
+      "beat": "Escalation: wine was not enough. The silence makes the guests (and viewer) hold their breath.",
+      "voiceover": "",
+      "visual": "Over-the-shoulder shot from behind Doña Celia's left shoulder, her short coiffed black hair with one silver streak and pearl earring in the foreground, as her open hand swings in one fast motion and Liza's head turns sharply to the side with the slap, the tulle veil swinging, wine stains on the ivory satin gown; warm capiz-shell lanterns blurred behind; handheld, steady. No subtitles, no on-screen text, no watermark, no logos.",
+      "hero": true
+    },
+    {
+      "n": 3,
+      "seconds": 4.0,
+      "label": "VERDICT",
+      "beat": "The classic kontrabida line, delivered perfectly, so the audience hates her (exactly what the REWIND will overturn).",
+      "voiceover": "Hindi ka bagay sa pamilyang 'to.",
+      "visual": "Low-angle close-up of Doña Celia, a Filipina woman of 58 with a sharp jawline and high arched brows, short coiffed black hair with one silver streak at the left temple, small pearl earrings and a single-strand pearl necklace, emerald-green silk terno with stiff butterfly sleeves, chin raised, speaking coldly and slowly down at the bride off-frame; warm lantern light rims her face; very slow push-in. No subtitles, no on-screen text, no watermark, no logos.",
+      "hero": false
+    },
+    {
+      "n": 4,
+      "seconds": 4.0,
+      "label": "DEFENCE",
+      "beat": "Miguel plays the perfect husband. Plant: this is the image the series will reverse.",
+      "voiceover": "Ma! Tama na!",
+      "visual": "Medium shot: Miguel, a tall Filipino man of 32 with clean-cut short black hair, light stubble and a warm easy smile, in a white piña barong tagalog, rushes into frame and wraps an arm around Liza's shoulders, pulling her against his chest while shouting toward his mother off-frame; Liza's wine-stained ivory satin gown and tulle veil, her face hidden in his chest; warm capiz-shell lanterns and string lights behind; handheld push. No subtitles, no on-screen text, no watermark, no logos.",
+      "hero": false
+    },
+    {
+      "n": 5,
+      "seconds": 4.0,
+      "label": "VICTIM",
+      "beat": "Sympathy for the api bride. Plant: the gold flower brooch (a hidden microphone, paid off in Ep 3).",
+      "voiceover": "Ano pong ginawa ko?",
+      "visual": "Tight close-up of Liza, a Filipina woman of 27 with an oval face, warm brown skin, soft brown eyes and a small mole above the right corner of her lip, short tulle veil, a red slap mark on her cheek and tears running, the small gold flower brooch on her lace collar catching the light, whispering her question; golden late-dusk light; static, shallow focus. No subtitles, no on-screen text, no watermark, no logos.",
+      "hero": false
+    },
+    {
+      "n": 6,
+      "seconds": 5.0,
+      "label": "TITAS",
+      "beat": "Comic relief and a wink at the audience: we are watching the viral clip too.",
+      "voiceover": "I-post mo na, mare. Trending 'to.",
+      "visual": "Medium two-shot at a round guest table with white linen and white flowers: two Filipina women in their sixties in bright sequined Filipiniana gowns lean together, one holding up a phone horizontally to film, the other whispering to her with wide delighted eyes; the phone screen faces away from camera; warm capiz-shell lanterns behind; slight handheld. No subtitles, no on-screen text, no watermark, no logos.",
+      "hero": false
+    },
+    {
+      "n": 7,
+      "seconds": 3.0,
+      "label": "FREEZE",
+      "beat": "The scene ends as every teleserye would. Edit: freeze frame, glitch, \"⏪ REWIND — 2 MINUTES EARLIER\".",
+      "voiceover": "",
+      "visual": "Wide shot from behind as Doña Celia, short coiffed black hair with one silver streak, emerald-green silk terno with stiff butterfly sleeves, walks away from the head table down the aisle between white-linen tables, back straight, guests turning to stare; warm capiz-shell lanterns and string lights; slow dolly back. No subtitles, no on-screen text, no watermark, no logos.",
+      "hero": true
+    },
+    {
+      "n": 8,
+      "seconds": 7.0,
+      "label": "REWIND",
+      "beat": "The rewind begins inside the villain's head. \"Like the two before\" opens the biggest question: what happened to the other brides?",
+      "voiceover": "Ang ganda ng kasal. Gaya ng dalawang nauna.",
+      "visual": "Medium close-up of Doña Celia, a Filipina woman of 58 with a sharp jawline and high arched brows, short coiffed black hair with one silver streak at the left temple, small pearl earrings and a single-strand pearl necklace, emerald-green silk terno with stiff butterfly sleeves, holding a glass of red wine, smiling politely at passing guests with her lips closed, then her smile fades as her eyes fix on something off-frame; the image is slightly cooler and desaturated; warm capiz-shell lanterns blurred behind; slow push-in. No subtitles, no on-screen text, no watermark, no logos.",
+      "hero": false
+    },
+    {
+      "n": 9,
+      "seconds": 6.0,
+      "label": "THE PACKET",
+      "beat": "The first reveal: the groom is poisoning his bride. The viewer now knows more than everyone at the wedding.",
+      "voiceover": "",
+      "visual": "Point-of-view shot through a gap between two guests' shoulders, soft focus foreground: at a side table, Miguel, a tall Filipino man of 32 with clean-cut short black hair and light stubble, in a white piña barong tagalog, stands with his back half turned, tears open a tiny white paper packet and tips fine white powder into a crystal wine glass with a thin red satin ribbon tied in a bow around its stem, filled with red wine, then swirls the glass once; warm capiz-shell lanterns; cool desaturated grade; slow rack focus onto his hands. No subtitles, no on-screen text, no watermark, no logos.",
+      "hero": true
+    },
+    {
+      "n": 10,
+      "seconds": 6.0,
+      "label": "THE TOAST",
+      "beat": "Suspense: will she drink? Plant: Liza's half-second glance at the ribbon (she already knows, paid off in Ep 3).",
+      "voiceover": "Kung sisigaw ako, anak ko ang makukulong.",
+      "visual": "Medium two-shot at the head table: Miguel, in a white piña barong tagalog, smiling warmly, hands Liza the crystal wine glass with a thin red satin ribbon tied in a bow around its stem and kisses her forehead; Liza, long black hair pinned up under a short tulle veil, ivory satin wedding gown with long lace sleeves and a small gold flower brooch at the collar, glances down at the red ribbon for half a second, then smiles and raises the glass toward her lips; both keep their lips closed; warm capiz-shell lanterns; cool desaturated grade; slow push-in. No subtitles, no on-screen text, no watermark, no logos.",
+      "hero": false
+    },
+    {
+      "n": 11,
+      "seconds": 7.0,
+      "label": "CHOICE",
+      "beat": "The turn: she chooses to become the villain. The self-aware teleserye line is the series' thesis.",
+      "voiceover": "Kung tatahimik ako, siya ang mamamatay. Kung teleserye 'to, ako ang kontrabida. Sige.",
+      "visual": "Extreme close-up of Doña Celia's face, a Filipina woman of 58 with a sharp jawline and high arched brows, short coiffed black hair with one silver streak at the left temple, small pearl earrings, her eyes wet and unblinking, jaw tightening, lips pressed shut; she sets down her own wine glass, then picks it straight back up with resolve; warm lantern light on one side of her face, shadow on the other; locked camera. No subtitles, no on-screen text, no watermark, no logos.",
+      "hero": false
+    },
+    {
+      "n": 12,
+      "seconds": 5.0,
+      "label": "THE REAL SPLASH",
+      "beat": "Callback to clip 01 (deliberate): same moment, new meaning. The thing that mattered was the glass on the floor.",
+      "voiceover": "",
+      "visual": "Slow-motion side angle, low to the ground: Doña Celia, emerald-green silk terno with stiff butterfly sleeves, sweeps her arm across, flinging her wine onto Liza's ivory satin gown and knocking the crystal wine glass with the thin red satin ribbon out of Liza's hand; the red-ribbon glass falls and shatters on the stone floor in the foreground, red wine spreading; warm capiz-shell lanterns; cool desaturated grade. No subtitles, no on-screen text, no watermark, no logos.",
+      "hero": true
+    },
+    {
+      "n": 13,
+      "seconds": 6.0,
+      "label": "WHISPER",
+      "beat": "What the guests never heard. The slap was a warning.",
+      "voiceover": "Umalis ka habang buhay ka pa.",
+      "visual": "Tight close-up profile shot of the two women's faces inches apart: Doña Celia, short coiffed black hair with one silver streak, pearl earring, leans to Liza's ear and whispers fiercely, her slapping hand visibly trembling at the bottom of frame; Liza, a Filipina woman of 27 with a small mole above the right corner of her lip, a red mark on her cheek, short tulle veil, eyes wide, lips closed; warm lantern light between them; static. No subtitles, no on-screen text, no watermark, no logos.",
+      "hero": false
+    },
+    {
+      "n": 14,
+      "seconds": 7.0,
+      "label": "BACKSTAGE",
+      "beat": "The comic beat, then the floor drops: she is not acting. Pining is the only one who knows.",
+      "voiceover": "Ma'am, ang galing! Pero kulang sa irap. Hindi ako umaarte, Pining.",
+      "visual": "Medium two-shot in a narrow back service kitchen of the mansion, white tiles, stainless counters and catering trays, warm overhead bulb: Manang Pining, a short plump Filipina housekeeper of 65, grey hair in a tight bun, round wire glasses, faded floral duster dress under a white apron, hands a glass of water to Doña Celia, emerald-green silk terno with stiff butterfly sleeves, who leans against the counter, her hand shaking so hard the water trembles; Pining grins and speaks first, then Celia answers flatly without looking at her; handheld, steady. No subtitles, no on-screen text, no watermark, no logos.",
+      "hero": false
+    },
+    {
+      "n": 15,
+      "seconds": 7.0,
+      "label": "THE WALL",
+      "beat": "The open loop widens: two dead wives. Plant: Ana's bob (her face returns in Ep 3).",
+      "voiceover": "Una si Ana. Tapos si Rica. Isang taon lang silang tumagal.",
+      "visual": "Over-the-shoulder shot from behind Doña Celia, short coiffed black hair with one silver streak, emerald-green silk terno, standing in a dim mansion hallway lit by one warm sconce, facing two framed wedding photographs on a dark wood wall: in one, Miguel in a white barong beside a bride with a sharp chin-length wavy bob; in the other, Miguel beside a bride with curly shoulder-length hair; slow push-in toward the photos past her shoulder. No subtitles, no on-screen text, no watermark, no logos.",
+      "hero": false
+    },
+    {
+      "n": 16,
+      "seconds": 5.0,
+      "label": "VOW",
+      "beat": "Cliffhanger line: a third funeral is coming unless she stops it.",
+      "voiceover": "Hindi na ako papayag na may ikatlong libing.",
+      "visual": "Close-up of Doña Celia, a Filipina woman of 58 with a sharp jawline and high arched brows, short coiffed black hair with one silver streak at the left temple, small pearl earrings and a single-strand pearl necklace, turning from the dark hallway toward camera, her face half in warm sconce light, eyes hard and wet, speaking quietly with total resolve; very slow push-in to her eyes. No subtitles, no on-screen text, no watermark, no logos.",
+      "hero": false
+    },
+    {
+      "n": 17,
+      "seconds": 3.0,
+      "label": "END",
+      "beat": "End on an image, not a line: the ribbon survives the glass. Viewers will hunt for it in Ep 2.",
+      "voiceover": "",
+      "visual": "Overhead shot of the shattered crystal wine glass on the stone floor of the empty reception, the thin red satin ribbon still tied around the broken stem, red wine pooled and glinting under warm capiz-shell lanterns; very slow pull-up. No subtitles, no on-screen text, no watermark, no logos.",
+      "hero": true
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "shopee-drama",
+  "description": "Shopee Drama vertical microdrama episodes (KONTRABIDA): photoreal Filipino family thriller, Taglish on-camera dialogue plus off-screen inner voice, 60-90 s per episode, cliffhanger endings.",
+  "language": "Taglish — natural Filipino/English code-switching between characters, the way a Manila family actually talks",
+  "clip_seconds": 6,
+  "seconds_per_word": 0.42,
+  "fill": [0.3, 0.9],
+  "total_seconds": {"min": 60, "max": 90},
+  "hook_first_sentence_max_words": 10,
+  "voice": "No narrator. Characters speak short on-camera lines (one speaker per clip where possible) or an off-screen inner voice. Every line is something a real Filipino would say out loud, never an explanation for the audience.",
+  "style_rules": [
+    "Each episode opens on its most iconic teleserye moment in frame 1 (no establishing shot) and ends on a cliffhanger image or line.",
+    "The signature REWIND: the classic scene plays straight, freezes, and replays from another character's point of view. The rewind reveals new information; it never repeats a shot unchanged.",
+    "Something new every 5-8 seconds: a line, a look, an object, a reveal. No clip only restates the previous one.",
+    "One comic beat per episode (usually Manang Pining) placed before the darkest turn, so the drop lands harder.",
+    "Plant clues in plain sight that pay off in a later episode, and note them in the Beat.",
+    "The Voiceover field holds only the spoken words; who speaks, and whether on camera or off, goes in the Speaker field."
+  ],
+  "visual_rules": [
+    "Photoreal live action, shot like a premium Filipino teleserye on a cinema camera: real skin texture, motivated light, shallow depth of field, handheld-but-steady or slow dolly moves.",
+    "Characters, outfits and places use the locked Look anchors pasted verbatim, and every clip lists the reference images it needs.",
+    "Lip-sync: only the named speaker's mouth moves; every listener keeps lips closed. Inner-voice lines are shot with the speaker's lips closed, from behind, or in silhouette.",
+    "One main action per clip. Fast contact actions (a slap, a throw) are shot from an angle that sells them in one motion, with a clear reaction.",
+    "No readable text, numbers, screens or documents in frame; titles, the REWIND stamp, money figures and captions are added in the edit.",
+    "End every visual prompt with: no subtitles, no on-screen text, no watermark, no logos."
+  ],
+  "idea_wells": [
+    "Classic teleserye scenes (wedding slap, money offer, thrown out in the rain) replayed from the villain's side",
+    "Rich Filipino family secrets with a mother who must choose between her child and the truth"
+  ],
+  "avoid": [
+    "did you know", "stay tuned", "it was all a dream", "abangan", "you won't believe"
+  ],
+  "allow_repeats": ["alam", "ma", "ma'am", "anak", "liza", "miguel", "ana"]
+}
