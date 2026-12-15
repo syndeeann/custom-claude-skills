@@ -65,7 +65,7 @@
 - **Voiceover:** Bus ticket at pera. Tumakbo ka. 'Wag kang lilingon.
 - **Speaker:** Celia, on camera, whispering; Liza lips closed
 - **Refs:** Celia (night), Liza (rain), the gate
-- **Visual:** Close two-shot in the rain: Doña Celia, short coiffed black hair with a faint silver streak getting wet, deep-maroon silk house robe, bends down as if to sneer at Liza and presses a small plastic-wrapped envelope into Liza's soaked hand, whispering fast into her ear; Liza, soaked long black hair, small mole above the right corner of her lip, freezes with lips closed; sodium-yellow lamp; handheld close. No subtitles, no on-screen text, no watermark, no logos.
+- **Visual:** Close two-shot in the rain: Doña Celia, short coiffed black hair with a faint silver streak getting wet, deep-maroon silk house robe, bends down as if to sneer at Liza and presses a small plastic-wrapped envelope into Liza's soaked hand, whispering fast into her ear; Liza, soaked long black hair, small mole just below the left corner of her lip, freezes with lips closed; sodium-yellow lamp; handheld close. No subtitles, no on-screen text, no watermark, no logos.
 - **Sound:** Rain drops to a hush under the whisper.
 - **Beat:** The viewer learns first: the eviction is an escape plan.
 
