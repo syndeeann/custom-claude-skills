@@ -15,13 +15,13 @@ def put(bn,x,t,g_db=0,fi=0.02,fo=0.05):
     if a: x[:a]*=np.linspace(0,1,a)[:,None]
     if b: x[-b:]*=np.linspace(1,0,b)[:,None]
     s=int(t*SR); e=min(N,s+n); bus[bn][s:e]+=x[:e-s]*10**(g_db/20)
-DIA="highpass=f=85,afftdn=nf=-30,acompressor=threshold=-24dB:ratio=3:attack=5:release=90:makeup=2,equalizer=f=220:t=q:w=1:g=1.5,equalizer=f=3200:t=q:w=1.2:g=2.5"
+DIA="highpass=f=90,afftdn=nf=-30,equalizer=f=180:t=q:w=1:g=2,equalizer=f=3500:t=q:w=1.2:g=3.5,aexciter=amount=2:drive=6:freq=2500,acompressor=threshold=-26dB:ratio=4:attack=3:release=80:makeup=3,aecho=0.8:0.4:22|38:0.12|0.07"
 VO=DIA+",aecho=0.8:0.6:40|70:0.18|0.10"
 def st(k): return T[k][0]
-def dia(clip,a,b,t,db=-19):
-    x=load(f'{SEP}/{clip}/vocals.wav',DIA,a,b); put('dia',norm(x,db),t)
+def dia(clip,a,b,t,db=-19,af=None):
+    x=load(f'{SEP}/{clip}/vocals.wav',af or DIA,a,b); put('dia',norm(x,db+3.5),t)
 def vo(f,a,b,t,db=-20):
-    x=load(f'{SEP}/{f}/vocals.wav',VO,a,b); put('vo',norm(x,db),t,fi=0.03,fo=0.15)
+    x=load(f'{SEP}/{f}/vocals.wav',VO,a,b); put('vo',norm(x,db+2.5),t,fi=0.03,fo=0.15)
 def sfx(n,t,db=-14,a=0,b=None,fo=0.05): put('sfx',norm(load(f'sfx/{n}.wav',None,a,b),db),t,fo=fo)
 def bed(n,t0,t1,db,bn='amb',fade=0.8):
     x=load(f'sfx/{n}.wav',None,0,t1-t0); x=norm(x,db); put(bn,x,t0,fi=fade,fo=fade)
@@ -35,7 +35,7 @@ bed('amb_garden',st('s17'),L-0.2,-40)
 # --- dialogue (isolated from Flow audio; its music removed) ---
 dia('ep1-01-take1',3.4,5.0,st('s01b'),-26)          # gasp/whimper under the aftermath
 dia('ep1-03-take1',0.8,4.0,st('s03')+0.8,-18)        # "Hindi ka bagay sa pamilyang 'to."
-dia('ep1-04-take1',0.95,4.0,st('s04')-0.45,-17)      # J-cut: "Ma! Tama na!" starts over end of s03
+dia('ep1-04-take1',0.95,3.3,st('s04')-1.65,-17,af=DIA+',aecho=0.8:0.55:180|320:0.25|0.15')  # off-screen over Celia, echo into the slow-mo embrace
 dia('ep1-05-take1',0.0,4.0,st('s05'),-20)            # "Ano pong ginawa ko?"
 dia('ep1-06-take1',0.8,5.0,st('s06')+0.8,-21)        # titas
 dia('ep1-13-take2',0.6,6.0,st('s13')+0.6,-21)        # whisper
@@ -70,7 +70,7 @@ from scipy.ndimage import maximum_filter1d, uniform_filter1d
 mask=(voice>0.01).astype(np.float32)
 env=maximum_filter1d(mask,size=int(0.7*SR),origin=-int(0.25*SR))
 env=uniform_filter1d(env,size=int(0.12*SR))
-duck=(1-0.62*np.clip(env,0,1))[:,None]
+duck=(1-0.7*np.clip(env,0,1))[:,None]
 mix=bus['dia']*1.12+bus['vo']*1.12+bus['sfx']+bus['amb']*duck+bus['mus']*duck*0.78
 mix.astype(np.float32).tofile('a/ep1_mix.f32')
 for k2 in bus: print(k2, round(rms_db(bus[k2][np.abs(bus[k2]).max(1)>1e-4]),1) if np.abs(bus[k2]).max()>0 else '-')

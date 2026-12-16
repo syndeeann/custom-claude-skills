@@ -13,7 +13,8 @@ segs=[]
 def clip(name,src,a,b,grade,extra='',zoom=0):
     out=f'v/{len(segs):02d}_{name}.mp4'
     zp=f",zoompan=z='1+{zoom}*on/{int((b-a)*FPS)}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps={FPS}" if zoom else ''
-    vf=f"trim={a}:{b},setpts=PTS-STARTPTS,{grade}{','+extra if extra else ''},{FIN}{zp}"
+    lut=f"lut3d=file=luts/{src}.cube," if os.path.exists(f'luts/{src}.cube') else ''
+    vf=f"trim={a}:{b},setpts=PTS-STARTPTS,{lut}{grade}{','+extra if extra else ''},{FIN}{zp}"
     run(['ffmpeg','-y','-i',f'{R}/{src}.mp4','-vf',vf]+enc(out)); segs.append((name,out))
 def still(name,src,t,d,grade,text=None,sub=None,dark=0.0):
     out=f'v/{len(segs):02d}_{name}.mp4'
@@ -30,7 +31,7 @@ white(0.083)
 shake="crop=w=iw/1.10:h=ih/1.10:x='(iw-ow)/2+if(gt(t,1.25),55*sin((t-1.25)*70)*exp(-(t-1.25)*9),0)':y=(ih-oh)/2"
 clip('s01b','ep1-01-take1',3.4,5.0,WARM,shake)
 clip('s03','ep1-03-take1',0.0,4.0,WARM,zoom=0.10)
-clip('s04','ep1-04-take1',1.4,4.0,WARM)
+clip('s04','ep1-04-take1',2.95,4.0,WARM,extra='setpts=PTS/0.55,minterpolate=fps=24:mi_mode=mci:mc_mode=aobmc:vsbmc=1')
 clip('s05','ep1-05-take1',0.0,4.0,WARM,zoom=0.08)
 clip('s06','ep1-06-take1',0.0,5.0,WARM)
 clip('s07','ep1-07-take1',0.0,3.0,WARM)
@@ -57,7 +58,7 @@ fc=fc.rstrip(';')
 run(['ffmpeg','-y','-i',f'{R}/ep1-11-take1.mp4','-filter_complex',fc,'-map',f'[{prev}]']+enc(out)); segs.append(('s11',out))
 clip('s12','ep1-12-take2',0.5,5.0,COOL)
 clip('s13','ep1-13-take2',0.0,6.0,COOL,zoom=0.06)
-clip('s14','ep1-14-take1',0.0,7.0,NIGHT)
+clip('s14','ep1-14-take1',0.0,7.0,WARM)
 out=f'v/{len(segs):02d}_s15photo.mp4'
 run(['ffmpeg','-y','-loop','1','-i','f15.png','-vf',f"crop=290:516:70:250,scale={W}:{H}:flags=lanczos,format=gbrp,eq=saturation=0.65:brightness=-0.02,colorbalance=rs=0.06:gs=0.02:bs=-0.06,split[a][b];[b]gblur=sigma=18[bb];[a][bb]blend=all_mode=screen:all_opacity=0.22,vignette=PI/4,zoompan=z='1+0.12*on/{int(1.6*FPS)}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps={FPS},noise=alls=3:allf=t,format=yuv420p",'-frames:v',str(int(1.6*FPS))]+enc(out)); segs.append(('s15photo',out))
 clip('s15','ep1-15-take1',2.25,7.0,NIGHT)
