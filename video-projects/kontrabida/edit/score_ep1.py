@@ -86,8 +86,8 @@ S.note('vc','E4',tv+0.2,3.5,-12,att=0.3,rel=0.2,cresc=(-10,0)); S.note('vlntrem'
 S.hit(ROLL,tv+1.2,-8,cut=2.55)
 HIT(libing,big=True,chord=('E1','E2','B3'))
 # ---- 10. ending: the shattered glass, last hit on the card
-S.note('vln','E5',st('s17'),du('s17')+1.6,-21,att=0.8,rel=1.5); S.note('pno','A1',st('s17')+0.1,3,-13,att=0.005,rel=2.5)
-HIT(st('end')+0.1,big=True)
+S.note('vln','E5',st('end')+0.2,2.2,-20,att=0.6,rel=1.6); S.note('pno','A1',st('end')+0.75,3,-13,att=0.005,rel=2.5)
+S.hit(GONG,st('end')+0.7,-12)
 S.reverb(2.8,0.33)
 S.bus*=0.89/np.abs(S.bus).max()
 sf.write('a/score.wav',S.bus,SR,subtype='FLOAT'); print('score',round(len(S.bus)/SR,1),'s')

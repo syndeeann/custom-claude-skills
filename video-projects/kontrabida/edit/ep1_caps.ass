@@ -1,0 +1,32 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Dia,Inter,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,5,2,2,80,80,700,1
+Style: Inner,Inter,60,&H00D6EEFF,&H00FFFFFF,&H00000000,&H96000000,-1,-1,0,0,100,100,0,0,1,5,2,2,80,80,700,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:05.52,0:00:07.90,Dia,,0,0,0,,{\fad(80,120)}Hindi ka bagay sa pamilyang 'to.
+Dialogue: 0,0:00:08.66,0:00:10.10,Dia,,0,0,0,,{\fad(80,120)}Ma! Tama na!
+Dialogue: 0,0:00:11.16,0:00:12.60,Dia,,0,0,0,,{\fad(80,120)}Ano pong ginawa ko?
+Dialogue: 0,0:00:13.98,0:00:15.35,Dia,,0,0,0,,{\fad(80,120)}I-post mo na, mare.
+Dialogue: 0,0:00:15.46,0:00:16.60,Dia,,0,0,0,,{\fad(80,120)}Trending 'to.
+Dialogue: 0,0:00:23.98,0:00:26.20,Inner,,0,0,0,,{\fad(80,120)}Ang ganda ng kasal.
+Dialogue: 0,0:00:26.54,0:00:28.30,Inner,,0,0,0,,{\fad(80,120)}Gaya ng dalawang nauna.
+Dialogue: 0,0:00:32.22,0:00:35.40,Inner,,0,0,0,,{\fad(80,120)}Kung sisigaw ako,\Nanak ko ang makukulong.
+Dialogue: 0,0:00:35.92,0:00:38.50,Inner,,0,0,0,,{\fad(80,120)}Kung tatahimik ako,\Nsiya ang mamamatay.
+Dialogue: 0,0:00:38.76,0:00:41.30,Inner,,0,0,0,,{\fad(80,120)}Kung teleserye 'to,\Nako ang kontrabida.
+Dialogue: 0,0:00:41.56,0:00:42.60,Inner,,0,0,0,,{\fad(80,120)}Sige.
+Dialogue: 0,0:00:47.34,0:00:50.30,Dia,,0,0,0,,{\fad(80,120)}Umalis ka habang buhay ka pa.
+Dialogue: 0,0:00:52.14,0:00:53.40,Dia,,0,0,0,,{\fad(80,120)}Ma'am, ang galing!
+Dialogue: 0,0:00:53.48,0:00:55.20,Dia,,0,0,0,,{\fad(80,120)}Pero kulang sa irap.
+Dialogue: 0,0:00:55.50,0:00:57.70,Dia,,0,0,0,,{\fad(80,120)}Hindi ako umaarte, Pining.
+Dialogue: 0,0:00:58.04,0:01:00.40,Dia,,0,0,0,,{\fad(80,120)}Una si Ana.
+Dialogue: 0,0:01:00.80,0:01:02.30,Dia,,0,0,0,,{\fad(80,120)}Tapos si Rica.
+Dialogue: 0,0:01:02.54,0:01:04.60,Dia,,0,0,0,,{\fad(80,120)}Isang taon lang silang tumagal.
+Dialogue: 0,0:01:05.88,0:01:08.70,Dia,,0,0,0,,{\fad(80,120)}Hindi na ako papayag\Nna may ikatlong libing.
