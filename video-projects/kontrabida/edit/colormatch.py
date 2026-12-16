@@ -4,7 +4,7 @@ R='/mnt/user-data/uploads/Downloads/KONTRABIDA/ep1-raw'
 C={'ep1-01-take1':('garden',0,5),'ep1-03-take1':('garden',0,4),'ep1-04-take1':('garden',2.9,4),'ep1-05-take1':('garden',0,4),
    'ep1-06-take1':('garden',0,5),'ep1-07-take1':('garden',0,3),'ep1-08-take1':('garden',0,7),'ep1-09-take1':('garden',1.9,4.3),
    'ep1-10-take1':('garden',0,6),'ep1-11-take1':('garden',0,7),'ep1-12-take2':('garden',0.5,5),'ep1-13-take2':('garden',0,6),
-   'ep1-14-take1':('interior',0,7),'ep1-15-take1':('interior',2.25,7),'ep1-16-take1':('interior',0,5),'ep1-17-take1':('night',0,3)}
+   'ep1-14-take1':('interior',0,7),'ep1-15-take1':('interior',2.25,7),'ep1-16-take1':('interior',0,5),'ep1-17-take1':('night',0,3),'ep1-02-take3':('garden',1.0,2.9)}
 def frames(c,a,b,n=8):
     out=[]
     for t in np.linspace(a+0.1,b-0.1,n):

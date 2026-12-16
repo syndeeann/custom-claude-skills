@@ -26,6 +26,10 @@ INST={
  'cbtrem':index('Strings/Solo Contrabass/Trem/*.wav',r'_([A-G]#?\d)_v(\d)','2'),
  'hn':index('Brass/F Horn/sus/*.wav',r'_([A-G]#?\d)_v(\d)','3'),
  'tuba':index('Brass/Tuba/sus/*.wav',r'_([A-G]#?\d)_v(\d)','3'),
+ 'vcspic':index('Strings/Cello Section/spic/*.wav',r'_([A-G]#?\d)_v(\d)','2'),
+ 'vlnspic':index('Strings/Violin Section/Spic/*.wav',r'_([A-G]#?\d)_v(\d)','2'),
+ 'cbspic':index('Strings/Solo Contrabass/Spic/*.wav',r'_([A-G]#?\d)_v(\d)','3'),
+ 'vlnpizz':index('Strings/Violin Section/Pizz/*.wav',r'_([A-G]#?\d)_v(\d)','2'),
  'tbn':index('Brass/Tenor Trombone/sus/*.wav',r'_([A-G]#?\d)_v(\d)','2'),
 }
 pn={}

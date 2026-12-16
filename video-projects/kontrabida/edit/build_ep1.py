@@ -25,46 +25,43 @@ def still(name,src,t,d,grade,text=None,sub=None,dark=0.0):
 def white(d):
     out=f'v/{len(segs):02d}_flash.mp4'
     run(['ffmpeg','-y','-f','lavfi','-i',f'color=white:s={W}x{H}:r={FPS}:d={d}']+enc(out)); segs.append(('flash',out))
-# --- picture ---
+# --- picture (v4: real slap, tighter pacing, shattered-glass ending) ---
 clip('s01a','ep1-01-take1',0.0,1.0,WARM)
 white(0.083)
-shake="crop=w=iw/1.10:h=ih/1.10:x='(iw-ow)/2+if(gt(t,1.25),55*sin((t-1.25)*70)*exp(-(t-1.25)*9),0)':y=(ih-oh)/2"
-clip('s01b','ep1-01-take1',3.4,5.0,WARM,shake)
+clip('s01b','ep1-01-take1',3.4,4.5,WARM)
+clip('s02','ep1-02-take3',1.0,2.9,WARM,extra='setpts=PTS/0.8,minterpolate=fps=24:mi_mode=mci:mc_mode=aobmc:vsbmc=1')
 clip('s03','ep1-03-take1',0.0,4.0,WARM,zoom=0.10)
 clip('s04','ep1-04-take1',2.95,4.0,WARM,extra='setpts=PTS/0.55,minterpolate=fps=24:mi_mode=mci:mc_mode=aobmc:vsbmc=1')
-clip('s05','ep1-05-take1',0.0,4.0,WARM,zoom=0.08)
-clip('s06','ep1-06-take1',0.0,5.0,WARM)
-clip('s07','ep1-07-take1',0.0,3.0,WARM)
-still('s07freeze','ep1-07-take1',2.95,0.6,WARM+",hue=s=0.3")
-# rewind: 07 reversed fast with glitch
+clip('s05','ep1-05-take1',0.0,3.2,WARM,zoom=0.08)
+clip('s06','ep1-06-take1',0.8,4.4,WARM)
+clip('s07','ep1-07-take1',0.0,2.5,WARM)
+still('s07freeze','ep1-07-take1',2.45,0.5,WARM+",hue=s=0.3")
 out=f'v/{len(segs):02d}_rewind.mp4'
 run(['ffmpeg','-y','-i',f'{R}/ep1-07-take1.mp4','-i',f'{R}/ep1-06-take1.mp4','-filter_complex',
  f"[1:v]trim=0:5,setpts=PTS-STARTPTS[b];[0:v]trim=0:3,setpts=PTS-STARTPTS[a];[b][a]concat=n=2:v=1,reverse,setpts=PTS/6,{WARM},hue=s=0.4,rgbashift=rh=-8:bh=8,noise=alls=25:allf=t,{FIN}"]+enc(out)); segs.append(('rewind',out))
-still('title','ep1-08-take1',0.0,1.4,COOL,text='◀◀ REWIND',sub='2 MINUTO BAGO ANG SAMPAL',dark=0.35)
-clip('s08','ep1-08-take1',0.0,7.0,COOL)
+still('title','ep1-08-take1',0.3,1.2,COOL,text='◀◀ REWIND',sub='2 MINUTO BAGO ANG SAMPAL',dark=0.35)
+clip('s08','ep1-08-take1',0.3,5.6,COOL)
 clip('s09','ep1-09-take1',1.9,4.3,COOL)
-clip('s10','ep1-10-take1',0.0,6.0,COOL)
-# s11 from closed-mouth moments, slowed, joined with short dissolves
+clip('s10','ep1-10-take1',0.0,5.4,COOL)
 out=f'v/{len(segs):02d}_s11.mp4'
 parts=[(0.0,0.5,0.4),(2.0,2.75,0.4),(4.25,5.25,0.4),(6.3,6.95,1.0)]
-fc=''; 
-for i,(a,b,s) in enumerate(parts):
-    sl=f",minterpolate=fps=24:mi_mode=mci:mc_mode=aobmc:vsbmc=1" if s<1 else ''
-    fc+=f"[0:v]trim={a}:{b},setpts=(PTS-STARTPTS)/{s}{sl},{COOL},{FIN},settb=1/24[p{i}];"
-L=[(b-a)/s for a,b,s in parts]; xd=0.25; off=0; prev='p0'
+fc=''
+for i,(a,b,sp_) in enumerate(parts):
+    sl=f",minterpolate=fps=24:mi_mode=mci:mc_mode=aobmc:vsbmc=1" if sp_<1 else ''
+    fc+=f"[0:v]trim={a}:{b},setpts=(PTS-STARTPTS)/{sp_}{sl},lut3d=file=luts/ep1-11-take1.cube,{COOL},{FIN},settb=1/24[p{i}];"
+L=[(b-a)/sp_ for a,b,sp_ in parts]; xd=0.25; off=0; prev='p0'
 for i in range(1,len(parts)):
-    off+=L[i-1]-xd; fc+=f"[{prev}][p{i}]xfade=transition=fade:duration={xd}:offset={off:.3f}[x{i}];"; prev=f'x{i}'; off=off  # cumulative
-fc=fc.rstrip(';')
-run(['ffmpeg','-y','-i',f'{R}/ep1-11-take1.mp4','-filter_complex',fc,'-map',f'[{prev}]']+enc(out)); segs.append(('s11',out))
-clip('s12','ep1-12-take2',0.5,5.0,COOL)
-clip('s13','ep1-13-take2',0.0,6.0,COOL,zoom=0.06)
-clip('s14','ep1-14-take1',0.0,7.0,WARM)
+    off+=L[i-1]-xd; fc+=f"[{prev}][p{i}]xfade=transition=fade:duration={xd}:offset={off:.3f}[x{i}];"; prev=f'x{i}'
+run(['ffmpeg','-y','-i',f'{R}/ep1-11-take1.mp4','-filter_complex',fc.rstrip(';'),'-map',f'[{prev}]']+enc(out)); segs.append(('s11',out))
+clip('s12','ep1-12-take2',0.5,4.7,COOL)
+clip('s13','ep1-13-take2',0.4,5.4,COOL,zoom=0.06)
+clip('s14','ep1-14-take1',0.2,7.0,WARM)
 out=f'v/{len(segs):02d}_s15photo.mp4'
 run(['ffmpeg','-y','-loop','1','-i','f15.png','-vf',f"crop=290:516:70:250,scale={W}:{H}:flags=lanczos,format=gbrp,eq=saturation=0.65:brightness=-0.02,colorbalance=rs=0.06:gs=0.02:bs=-0.06,split[a][b];[b]gblur=sigma=18[bb];[a][bb]blend=all_mode=screen:all_opacity=0.22,vignette=PI/4,zoompan=z='1+0.12*on/{int(1.6*FPS)}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps={FPS},noise=alls=3:allf=t,format=yuv420p",'-frames:v',str(int(1.6*FPS))]+enc(out)); segs.append(('s15photo',out))
 clip('s15','ep1-15-take1',2.25,7.0,NIGHT)
 clip('s16','ep1-16-take1',0.0,5.0,NIGHT,zoom=0.14)
-clip('s17','ep1-17-take1',0.0,3.0,WARM)
-still('end','ep1-17-take1',2.95,1.8,WARM,text='Itutuloy...',dark=0.18)
+clip('s17','ep1-12-take2',4.0,5.0,WARM,extra='setpts=PTS/0.5,minterpolate=fps=24:mi_mode=mci:mc_mode=aobmc:vsbmc=1',zoom=0.08)
+still('end','ep1-12-take2',4.95,1.8,WARM,text='Itutuloy...',dark=0.2)
 with open('v/list.txt','w') as f:
     for _,o in segs: f.write(f"file '{os.path.abspath(o)}'\n")
 starts={}; t=0

@@ -29,33 +29,35 @@ def bed(n,t0,t1,db,bn='amb',fade=0.8):
 bed('amb_garden',0,st('s07freeze'),-36)
 bed('muffled',st('s08'),st('s14'),-34)
 bed('amb_garden',st('s08'),st('s14'),-42)
-bed('amb_kitchen',st('s14'),st('s15'),-38)
+bed('amb_kitchen',st('s14'),st('s15photo'),-38)
 bed('amb_room',st('s15photo'),st('s17'),-40)
 bed('amb_garden',st('s17'),L-0.2,-40)
 # --- dialogue (isolated from Flow audio; its music removed) ---
-dia('ep1-01-take1',3.4,5.0,st('s01b'),-26)          # gasp/whimper under the aftermath
-dia('ep1-03-take1',0.8,4.0,st('s03')+0.8,-18)        # "Hindi ka bagay sa pamilyang 'to."
-dia('ep1-04-take1',0.95,3.3,st('s04')-1.65,-17,af=DIA+',aecho=0.8:0.55:180|320:0.25|0.15')  # off-screen over Celia, echo into the slow-mo embrace
-dia('ep1-05-take1',0.0,4.0,st('s05'),-20)            # "Ano pong ginawa ko?"
-dia('ep1-06-take1',0.8,5.0,st('s06')+0.8,-21)        # titas
-dia('ep1-13-take2',0.6,6.0,st('s13')+0.6,-21)        # whisper
-dia('ep1-14-take1',0.4,7.0,st('s14')+0.4,-18)        # Pining + Celia
-dia('ep1-15-take1',0.5,7.0,st('s15')-1.75,-20)        # "Una si Ana..."
-dia('ep1-16-take1',0.6,5.0,st('s16')+0.6,-19)        # the vow
-x=load(f'{SEP}/ep1-12-take2/no_vocals.wav',None,0.5,5); put('sfx',norm(x,-19),st('s12')); sfx('whoosh',st('s12')+0.8,-18); sfx('splash',st('s12')+2.0,-20)  # real shatter + gasp
+dia('ep1-01-take1',3.4,4.5,st('s01b'),-26)
+x=load(f'{SEP}/ep1-02-take3/no_vocals.wav',None,1.0,2.9); 
+dia('ep1-03-take1',0.8,4.0,st('s03')+0.8,-18)
+dia('ep1-04-take1',0.95,3.3,st('s04')-0.35,-17,af=DIA+',aecho=0.8:0.55:180|320:0.25|0.15')
+dia('ep1-05-take1',0.0,3.2,st('s05'),-20)
+dia('ep1-06-take1',0.8,4.4,st('s06'),-21)
+dia('ep1-13-take2',0.6,5.4,st('s13')+0.2,-21)
+dia('ep1-14-take1',0.4,7.0,st('s14')+0.2,-18)
+dia('ep1-15-take1',0.5,7.0,st('s15')-1.75,-20)
+dia('ep1-16-take1',0.6,5.0,st('s16')+0.6,-19)
+x=load(f'{SEP}/ep1-12-take2/no_vocals.wav',None,0.5,4.7); put('sfx',norm(x,-19),st('s12')); sfx('whoosh',st('s12')+0.8,-18); sfx('splash',st('s12')+2.0,-20)
+x=load(f'{SEP}/ep1-12-take2/no_vocals.wav',None,4.0,5.0); put('sfx',norm(x,-26),st('s17'))
 # --- inner voice (voice passes, Celia B voice) ---
-vo('vp1b',0.7,4.7,st('s08')+0.9)                     # "Ang ganda ng kasal. Gaya ng dalawang nauna."
-vo('vp1b',5.55,8.0,st('s10')+2.0)                    # "Kung sisigaw ako, anak ko ang makukulong."
-vo('vp1a',0.0,3.15,st('s10')+4.9)                    # "Kung tatahimik ako, siya ang mamamatay."
-vo('vp1a',3.9,6.65,st('s11')+2.2)                    # "Kung teleserye 'to, ako ang kontrabida."
-vo('vp1a',7.05,7.7,st('s11')+4.85,-18)               # "Sige."
+vo('vp1b',0.7,4.7,st('s08')+0.6)
+vo('vp1b',5.55,8.0,st('s10')+1.4)
+vo('vp1a',0.0,3.15,st('s10')+3.9)
+vo('vp1a',3.9,6.65,st('s11')+2.1)
+vo('vp1a',7.05,7.7,st('s11')+4.85,-18)
 # --- sfx ---
 sfx('whoosh',st('flash')-0.35,-20); sfx('splash',st('flash')-0.05,-14)
-sfx('slap',st('s01b')+1.25,-10); sfx('rewind',st('rewind')-0.1,-16); sfx('whoosh',st('title')-0.2,-22)
+sfx('whoosh',st('s02')+1.25,-16); sfx('slap',st('s02')+1.5,-8)
+sfx('rewind',st('rewind')-0.1,-16); sfx('whoosh',st('title')-0.2,-22)
 sfx('clock',st('s10'),-30,b=T['s10'][1]); sfx('clock_fast',st('s11'),-28,b=T['s11'][1])
-sfx('heartbeat',st('s13'),-28,b=T['s13'][1],fo=1.0)
+sfx('heartbeat',st('s13'),-27,b=T['s13'][1],fo=1.0)
 sfx('clock',st('s15photo'),-32,b=T['s15photo'][1]+T['s15'][1])
-
 # --- orchestral score (VSCO 2 CE, CC0) ---
 x=load('a/score.wav')[:N].copy()
 g=np.ones(len(x),np.float32)
