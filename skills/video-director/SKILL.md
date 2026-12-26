@@ -14,7 +14,7 @@ metadata:
     - "Holds every video to the quality bar for its style"
     - "Never posts anything until the owner has watched and approved the final"
   category: production
-  version: "1.2.0"
+  version: "1.3.0"
   media: video
   projects: []
 ---
@@ -141,7 +141,11 @@ the source date in the brief.
   before any batch, generate only the clips in the prompt file, and download with names that sort in clip
   order (`NN-take-T.mp4`).
 - Keep a **take log** (`video-projects/<project>/takes/NNN.md`): clip, take, model, prompt version,
-  keep/reject and why. It stops the same failure being paid for twice.
+  keep/reject and why. For every retake also log the expected result, the actual result, the one main
+  failure, and the one change made to the prompt. Change one thing per retake so the log shows what fixed
+  it; rewriting the whole prompt teaches nothing. It stops the same failure being paid for twice.
+- Generate the hardest clip first (an action that must land, a tricky prop, a filter-sensitive shot) as a
+  1-clip test before the batch.
 - If a project profile sets `"fix_policy": "edit_only"`, failed clips are fixed in the edit (Jaiman,
   finishing) and never regenerated.
 
@@ -180,6 +184,12 @@ and let the narration carry the detail.
   provenance data or hide watermarks.
 - Never depict a real, identifiable person, a real brand other than the owner's, or a made-up testimonial
   presented as real.
+
+## 5b. Before publishing
+The opening hook is clear in the first two seconds; burned-in text is readable on a phone; the audio mix is
+complete with dialogue clear over music; the aspect ratio and export spec match the platform; the visual QA
+has passed. After posting, look at opening retention and completion: weak opening retention points at the
+hook; a drop in the middle points at pacing; low completion points at length or a weak payoff.
 
 ## 6. Gates
 - Stop after the script, after the look bible (so the owner sees the style and characters before any credits

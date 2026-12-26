@@ -65,6 +65,13 @@ def ramp(a,b,db,f=0.6):
     i,j=int(a*SR),int(b*SR); k=int(f*SR); v=10**(db/20); seg=np.full(j-i,v,np.float32)
     seg[:k]=np.linspace(1,v,k); seg[-k:]=np.linspace(v,1,k); g[i:j]*=seg
 ramp(st('s08'),st('s12'),5); ramp(st('s13'),st('s14'),7)
+def dip(t_hit, pre=0.5, db=-24, fall=0.08):
+    # silence before the hit: pull the score down just before an impact, back to full at the impact
+    i0,i1=int((t_hit-pre)*SR),int(t_hit*SR); k=int(fall*SR); v=10**(db/20)
+    seg=np.full(i1-i0,v,np.float32); seg[:k]=np.linspace(1,v,k); g[i0:i1]*=seg
+dip(st('s02')+1.5)           # the slap
+dip(st('s12')+1.1, pre=0.4)  # the glass strike
+dip(st('s16')+3.75, pre=0.6) # 'libing'
 put('mus',x*g[:,None],0,0,fi=0,fo=0.5)
 # duck music/amb under dialogue + vo
 voice=np.abs(bus['dia']).max(1)+np.abs(bus['vo']).max(1)

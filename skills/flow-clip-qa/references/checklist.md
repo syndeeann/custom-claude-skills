@@ -70,6 +70,27 @@ items, for every project:
 9. **Project rules** from the profile — e.g. for product ads, the product must match the listing photo
    in every clip it appears; a wrong-looking product is a fail.
 
+10. **Actions land.** A slap, throw, strike or hand-off visibly makes contact at its peak: the hand meets
+    the face, the object leaves the hand from the vessel the prompt named. A gesture that stops short or
+    passes by = FAIL for a clip whose point is that action.
+11. **Prop continuity.** Every prop the clip uses is in place from the first frame, there is one of it, and
+    its contents come from it (liquid from the glass, not from a hand). After a cut, it is in the same hand
+    and state.
+12. **Blocking.** Within a scene, characters keep their screen sides, eyelines meet across reverse shots,
+    and exits continue in the same direction. A background that shifts mid-shot (trees, walls moving)
+    counts as continuity, not style.
+13. **Performance.** The visible behaviour matches the beat (held-in anger, shock, grief); a flat neutral
+    face on a key line is a warning, and the edit or a voice pass may fix it.
+
+**Review at three speeds.** Watch each clip at normal speed for story and natural motion, at half speed for
+motion and continuity, and frame by frame through the key moments (contact, the cut points, any prop
+hand-off). Frame sheets alone miss a slap that never lands.
+
+**Severity decides the action.** Critical (wrong subject, broken key action, a second copy of a character,
+major face drift) → fix in the edit if the bad part can be cut out, otherwise regenerate. Moderate
+(distracting motion, wardrobe mismatch, a background shift) → fix in the edit. Minor (a small imperfection
+that doesn't hurt the shot's job) → pass and note it.
+
 Be honest about what frames can't show: motion between samples (a one-frame glitch, unnatural walking).
 If something looks borderline, call it out as "check by watching" rather than passing it silently.
 

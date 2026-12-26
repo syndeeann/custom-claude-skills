@@ -14,7 +14,7 @@ metadata:
     - "Writes for the chosen style, from real-life footage to anime, cartoon and 3D animation"
     - "Saves the script to the project folder on GitHub"
   category: content
-  version: "1.2.0"
+  version: "1.3.0"
   media: text
   projects: [kwento-kilabot, tiktok-shop-ads]
 ---

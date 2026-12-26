@@ -14,7 +14,7 @@ metadata:
     - "Keeps looks consistent with reusable character and place descriptions"
     - "Locks one visual style per video, from real-life footage to anime, cartoon and 3D animation"
   category: content
-  version: "1.2.0"
+  version: "1.3.0"
   media: video
   projects: [kwento-kilabot, tiktok-shop-ads]
 ---
@@ -36,7 +36,8 @@ It writes prompts. It doesn't generate, check or post the clips; `flow-clip-qa` 
 prompt can guarantee a flawless clip, since generators are probabilistic. What this skill does is remove the
 known causes of bad clips and give a short fix ladder for the rest (`references/realism.md`).
 
-Read `references/realism.md` before writing the first prompt in a conversation. Platform details are in
+Read `references/realism.md` before writing the first prompt in a conversation, and
+`references/performance-and-timing.md` for any clip where a person acts, speaks with feeling or handles a prop. Platform details are in
 `references/platforms.md`, the file layout in `references/prompt-format.md`, and a finished example in
 `references/example-prompts.md`.
 
@@ -133,14 +134,27 @@ For every clip, decide three things and write them down:
   wobble, the door swings and stops). In photoreal clips that is real physics; in animated clips use the
   style's version (anticipation, squash and stretch, follow-through). Actions written with no force come out
   floaty in every style.
+- **Performance** (anyone who acts or speaks with feeling). Turn the feeling into visible behaviour, timed:
+  jaw, breath, gaze, hands, a pause before the line, and the voice described physically (pitch, volume,
+  pace, a crack or tremble). One dominant performance action per clip. A bare tone label ("angry",
+  "emotional") gives a flat read. See `references/performance-and-timing.md`.
+- **Beat map** (clips whose point is a physical action: a slap, a throw, a strike, a hand-off). Write a
+  timed map inside the prompt: start pose with every prop already in place, build, the peak contact named
+  plainly with its visible effect, and the settle. Frame it so the contact is seen.
+- **Props and blocking.** A prop that gets used is in the right hand from the first frame. Fix each
+  scene's blocking once (who is screen-left, who is screen-right, where each looks, which way they exit)
+  and keep it in every clip of the scene.
+- **Camera.** One move, written as type, direction, speed and where it stops; or a static frame.
 - **Takes.** Mark hard clips (hands, characters moving, products in motion) as `takes: 2-3`, so the owner
   generates options instead of re-prompting after one try.
 
 ## 4. Write the prompt
 
 One paragraph per clip, in this order (the five-part structure Google recommends for Veo, plus audio and a
-clean-frame line): **shot and lens → subject (locked Look anchor, pasted verbatim) → one action → setting →
-light and look → audio → the profile's closing line.**
+clean-frame line): **shot and lens → subject (locked Look anchor, pasted verbatim) and blocking → one action
+(with its beat map when the action is the point) → performance → setting → light and look → audio → the
+profile's closing line.** When a clip has several reference images, give each its role in the Reference
+images list (face only, outfit only, room only, prop only).
 
 Rules that the lint enforces:
 
@@ -166,6 +180,13 @@ Rules that the lint enforces:
 - **Photoreal only, real imperfection, not low quality**: ask for real-world texture (scuffs, creases, uneven
   light), never for blur, low resolution or heavy grain. Grain and softness are added in finishing, the same
   for every clip.
+- **Precise words, not mood words** (warning): cinematic, dramatic, emotional, intense, epic, powerful,
+  beautiful, naturally. Replace each with what makes it so (light, framing, behaviour, steps).
+- **Performance cue on speaking clips** (warning): an on-camera line needs at least one visible-behaviour
+  cue (gaze, jaw, breath, pause, hands, voice pitch or volume).
+- **One camera move** (warning): two different moves in one prompt fight each other.
+- **Props from the first frame** (warning): when a prop is thrown, handed over, poured, torn or struck, say
+  that it is already in place at the start of the clip.
 - **Text the generator must not draw**, in every style: if a sign, price, phone number or caption is needed,
   leave it out of the prompt and put it on the clip's `Edit text` line, so it is added as real text in the
   edit.

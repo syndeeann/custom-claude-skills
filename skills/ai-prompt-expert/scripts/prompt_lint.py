@@ -71,6 +71,15 @@ SIZE = re.compile(r"(extreme close-up|close-up|medium shot|wide shot|wide|overhe
                   r"macro|medium)", re.I)
 MOVE = re.compile(r"(push-in|pull-back|slow pan|\bpan\b|\btilt\b|dolly|tracking|handheld|locked-off|crane|zoom)", re.I)
 SPEAKER = re.compile(r"\b(says?|saying|speaks?|speaking|tells?|asks?)\b", re.I)
+VAGUE = re.compile(r"\b(cinematic|dramatic(?:ally)?|emotional(?:ly)?|intense(?:ly)?|epic|powerful|beautiful(?:ly)?|naturally|stunning)\b", re.I)
+BEHAVIOUR = re.compile(r"\b(gaze|eyes?|glance|jaw|breath|breathes|inhale|exhale|pause|beat of silence|holds?|lips|chin|"
+                       r"hands?|fingers?|grip|shoulders?|voice|whisper|low|quiet(?:ly)?|trembl\w*|crack\w*|clipped|measured|"
+                       r"steady|softly|sharp(?:ly)?|tears?|swallow\w*|nostrils?|brow)\b", re.I)
+PROP_ACT = re.compile(r"\b(flings?|throws?|tosses|pours?|slides?|hands? (?:it|her|him|over)|drops? (?:it|the|a|her|his|into)|tear(?:s|ing)? (?:it|the|a|up|in half)|strikes?|"
+                      r"knocks?|smash\w*|shatter\w*)\b", re.I)
+FIRST_FRAME = re.compile(r"(first frame|from the start|already (?:hold|in|on|rest|sit|grip|against|lying|outstretched)|at 0(?:\.0)?\s?s|0\s?[-–]\s?\d)", re.I)
+HIT = re.compile(r"\b(slaps?|strikes?|punch\w*|shoves?|pushes|hits?|grabs?)\b", re.I)
+TIMED = re.compile(r"\b\d(?:\.\d)?\s?(?:[-–]\s?\d(?:\.\d)?\s?)?s\b")
 AMBIENT = re.compile(r"\b(ambient|ambience|room tone|sound of|sounds of)\b", re.I)
 
 
@@ -275,6 +284,20 @@ def lint(md: str, prof: dict, script_md: str | None) -> tuple[list[dict], list[s
             warnings.append(f"clip {n}: no lens or camera-behaviour cue")
         if not LIGHT.search(p):
             warnings.append(f"clip {n}: no light source or lighting cue")
+        vague = VAGUE.search(body)
+        if vague:
+            warnings.append(f"clip {n}: mood word '{vague.group(0)}' — describe what makes it so (light, framing, behaviour)")
+        moves = {m.lower() for m in MOVE.findall(p)} - {"handheld", "locked-off"}
+        if len(moves) > 1:
+            warnings.append(f"clip {n}: more than one camera move ({', '.join(sorted(moves))}) — choose one, with where it stops")
+        if PROP_ACT.search(body) and not FIRST_FRAME.search(p):
+            warnings.append(f"clip {n}: a prop is acted on ('{PROP_ACT.search(body).group(0)}') — say it is already in "
+                            "place from the first frame (e.g. 'already holds it in her right hand from the first frame')")
+        if HIT.search(body) and not TIMED.search(p):
+            warnings.append(f"clip {n}: physical contact ('{HIT.search(body).group(0)}') with no timed beat map — "
+                            "write start, build, the contact and its visible effect, and the settle, with seconds")
+        if mode == "on-camera" and not BEHAVIOUR.search(re.sub(QUOTED, " ", strip_exempt(p, anchors, prof, quoted=False))):
+            warnings.append(f"clip {n}: speaking clip with no visible-behaviour cue — direct gaze, breath, a pause or the voice")
         text_hit = TEXTY.search(strip_exempt(p, [], {"closing": prof.get("closing", "")}, quoted=False))
         if text_hit:
             warnings.append(f"clip {n}: '{text_hit.group(0)}' — readable text and screens often come out garbled; "

@@ -17,6 +17,21 @@
 - On-screen people never move their lips to the narration. If a clip shows someone speaking, that clip fails the
   quality check; ask for a new clip.
 
+## B2. Drama edits (dialogue and action)
+- **Cut on meaning.** Cut where the action, the information or the emotion changes, not at random.
+- **Reaction shots.** After a key action or line, show who it lands on. If there's no reaction clip, hold
+  on the listener's face from another take, or ask for one.
+- **J- and L-cuts.** Let the next line start under the outgoing picture (J) or a line continue over the
+  listener's reaction (L); dialogue then flows instead of cutting at every speaker.
+- **Controlled pause.** Give the big moment room: a half-second hold or a freeze before the cut lets the
+  viewer feel it.
+- **Silence before the hit.** Pull the music down (or out) for a fraction of a second right before a slap, a
+  reveal or the final line, and let the impact sound land in near-silence, then bring the score back.
+- **Every sound has a job.** Dialogue first and always clear; ambience continuous under a scene; foley on
+  physical contact; designed effects only on accents; music shapes the emotion and ducks under speech.
+- **Shot matching.** Match colour, exposure and white balance between adjacent shots of the same scene
+  before any creative grade.
+
 ## C. Reading the check
 | Message | Meaning | Usual fix |
 |---|---|---|

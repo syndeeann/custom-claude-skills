@@ -73,6 +73,16 @@ thing, with no empty establishing shot.
   the hook is the one repeat that is allowed, and it is the strongest way to end.
 - **Show, don't label.** Never tell the viewer the feeling (scary, shocking, amazing); give the detail that
   produces it.
+- **Every beat changes something.** For each clip, name what changes: new information, a new emotion, or
+  a consequence. If nothing changes, cut the clip or merge it.
+- **Drama spine** (hook, conflict, escalation, reveal, payoff). Escalation must raise the stakes or change
+  the tactic; the same humiliation twice is padding. The reveal must be planted earlier (an object, a
+  line, a look) so it feels earned; a twist with no setup reads as random. The payoff shows the consequence
+  of the reveal: who has power now.
+- **Curiosity gap.** At every point the viewer should know less than they want to know. The hook opens a
+  question, each clip adds a clue, and the payoff answers it, while the final beat opens the next question.
+- **Coverage per scene.** A scene that matters usually needs an establishing view, the action, and the
+  reaction. Write the reaction clip; an action with no reaction leaves its meaning unfelt.
 - **Vary the rhythm**: a long clip of build-up, then a very short line. Silence is a beat: a clip with one
   sentence and a long hold can be the best clip.
 
@@ -123,6 +133,10 @@ Each clip is one prompt for one continuous shot of a few seconds.
 - Obey the profile's visual rules, including what must end each prompt.
 
 ## G. Review before the lint
+
+Before scoring, check the beat table: for every clip, one line saying what it changes. Then check that the
+reveal has its setup, the escalation doesn't repeat itself, and the ending opens the next question.
+
 
 Score the draft honestly on five points, from 1 to 5: **hook**, **uncommonness**, **clarity**, **payoff** and
 **voice**. Rewrite anything below 4. If the uncommonness score is low, go back to step A.3 rather than polish.
