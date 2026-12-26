@@ -60,7 +60,7 @@ clip('s09','ep3-09-take1',0.2,4.9,DREAM,zoom=0.05)
 clip('clipping','ep2-09-take1',4.4,5.9,COOL,pre='crop=540:960:90:320',zoom=0.08)   # Ana's clipping, Ep 2
 white(0.083)
 # ---- Part 2: magkakampi, and the last twist (present) ----
-clip('s11','ep3-11-take1',1.35,5.2,RAIN,zoom=0.05)
+clip('s11','ep3-11-take2',0.0,5.5,RAIN)
 clip('s12','ep3-12-take1',0.2,6.0,RAIN)
 clip('s14','ep3-14-take2',1.6,6.04,HOTEL,extra=name_title('MIGUEL','anak ni Celia, asawa ni Liza',0.3,3.0),zoom=0.05)
 clip('s15','ep3-15-take1',0.8,5.9,HOTEL)

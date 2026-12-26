@@ -20,8 +20,8 @@ OUT=DIA          # shouted out into the night
 INNER=DIA+",lowpass=f=9000"
 def st(k): return T[k][0]
 def du(k): return T[k][1]
-def dia(clip,a,b,t,db=-19,af=None,fo=0.05):
-    put('dia',norm(load(f'{SEP}/{clip}/vocals.wav',af or DIA,a,b),db+3.5),t,fo=fo)
+def dia(clip,a,b,t,db=-19,af=None,fo=0.05,fi=0.02):
+    put('dia',norm(load(f'{SEP}/{clip}/vocals.wav',af or DIA,a,b),db+3.5),t,fi=fi,fo=fo)
 def vo(f,a,b,t,db=-20,af=None):
     put('vo',norm(load(f'{SEP}/{f}/vocals.wav',af or INNER,a,b),db+2.5),t,fi=0.03,fo=0.15)
 def foley(clip,a,b,t,db): put('sfx',norm(load(f'{SEP}/{clip}/no_vocals.wav',None,a,b),db),t,fi=0.05,fo=0.15)
@@ -52,7 +52,7 @@ dia('ep3-08-take2',1.5,2.35,st('s08a')+1.5,-24)                            # the
 dia('ep3-08-take2',3.35,5.75,st('s08b'),-21)
 vo('vp3b-take1',0.85,4.5,st('s09')+0.25,-20)                               # inner voice, line 1
 vo('vp3b-take1',5.2,7.6,st('s09')+3.9,-20)                                 # line 2, over the clipping
-dia('ep3-11-take1',1.35,5.2,st('s11'),-20)
+dia('ep3-11-take2',0.0,5.5,st('s11'),-20,fi=0.005)
 dia('ep3-12-take1',0.2,4.2,st('s12'),-21)
 dia('ep3-14-take2',1.6,6.04,st('s14'),-21,fo=0.02)
 dia('ep3-15-take1',0.8,5.9,st('s15'),-21)
