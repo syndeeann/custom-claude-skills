@@ -22,7 +22,6 @@ p0=st('s01'); p1=st('s06')+0.6
 motif=['D4','F4','A4','G#4','A4','F4','D4','C#4']
 pulse('vlnpizz',motif,p0+0.3,p1,E,-17,-13,accent=8)
 pulse('cbspic',['D2','D2','A1','A1'],p0+0.3,p1,BEAT,-15,-12,accent=2)
-S.note('vctrem','D3',p0,st('s03')-p0,-24,att=1.0,rel=0.5)
 S.hit(TSOFT,st('s01')+1.8,-10)                          # under "Dalawang milyon"
 S.note('vla','A3',st('s02')+1.6,3.6,-20,att=0.6,rel=0.8)  # Liza's refusal: one held note of dignity
 for t,n in [(st('s03')+1.0,'D5'),(st('s03')+1.15,'A5')]: S.note('vlnspic',n,t,0.15,-12,att=0.003,rel=0.1)   # the eye-roll
@@ -34,7 +33,7 @@ for n,dt in [('D3',0.0),('A3',0.0),('C#3',2.4)]: S.note('pno',n,c0+dt,2.0,-19,at
 # ---- 3. into the REWIND: reversed gong, hit on the card
 S.hit(GONG,st('rewind')+0.1,-8,rev=True); S.hit(BD,st('title')+0.05,-5); S.hit(TIMP2,st('title')+0.05,-8)
 # ---- 4. REWIND: heartbeat pulse, tremolo rising, horn when the powder goes in
-r0=st('s07'); r1=st('s08hold')+du('s08hold')
+r0=st('keyflash'); r1=st('s08hold')+du('s08hold')
 for i in range(int((r1-r0)/BEAT)):
     t=r0+0.2+i*BEAT; S.note('cbspic','D2',t,0.2,-11,att=0.003,rel=0.15); S.note('cbspic','D2',t+0.22,0.2,-16,att=0.003,rel=0.15)
 S.note('vctrem','D3',r0,r1-r0,-21,att=2.0,rel=0.4,cresc=(-8,0)); S.note('vla','D#4',r0+1.5,r1-r0-1.5,-25,att=2.5,rel=0.4,cresc=(-10,0))

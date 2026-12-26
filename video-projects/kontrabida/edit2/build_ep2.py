@@ -29,7 +29,7 @@ def white(d):
 clip('s01','ep2-01-take1',0.8,6.0,WARM)
 clip('s02','ep2-02-take1',0.2,6.0,WARM,zoom=0.05)
 clip('s03','ep2-03-take1',0.2,4.0,WARM)
-clip('s04','ep2-04-take1',0.3,5.0,WARM)
+clip('s04','ep2-04-take1',0.3,3.3,WARM)
 clip('s05','ep2-05-take1',0.4,5.0,WARM)
 clip('s06','ep2-06-take1',0.0,4.6,WARM)
 # freeze on the lonely bride, then glitch into the REWIND card
@@ -42,8 +42,12 @@ hold('title','ep2-07-take1',0.5,1.3,COOL,
      f"drawtext=fontfile={FONT}:text='◀◀ REWIND':fontsize=128:fontcolor=0xFF4B4B:borderw=4:bordercolor=black@0.6:x=(w-tw)/2:y=h*0.40+28,"
      f"drawtext=fontfile={FONT}:text='ANG HINDI NIYO NAKITA':fontsize=54:fontcolor=white:x=(w-tw)/2:y=h*0.40+172")
 # ---- REWIND: each trick was a rescue ----
-clip('s07','ep2-07-take1',0.0,6.0,COOL,zoom=0.08)
-clip('s08','ep2-08-take1',0.0,6.0,COOL)
+GLITCH="rgbashift=rh=-6:bh=6,noise=alls=18:allf=t"
+clip('keyflash','ep2-04-take1',2.75,3.3,COOL,extra=GLITCH,zoom=0.10)
+clip('s07a','ep2-07-take1',0.0,2.4,COOL,extra="drawbox=x=0:y=ih*0.12:w=iw:h=120:color=black@0.5:t=fill:enable='lt(t,2.4)',drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf:text='ANG KOTSE NI LIZA':fontsize=46:fontcolor=0xE8C46A:borderw=3:bordercolor=black@0.6:x=(w-tw)/2:y=h*0.12+30:enable='lt(t,2.4)'")
+clip('s07b','ep2-07-take1',3.0,6.0,COOL,extra='crop=432:768:250:40',zoom=0.05)
+clip('potflash','ep2-05-take1',2.6,3.2,COOL,extra=GLITCH,zoom=0.10)
+clip('s08','ep2-08-take1',0.0,6.0,COOL,extra="drawbox=x=0:y=ih*0.12:w=iw:h=120:color=black@0.5:t=fill:enable='lt(t,2.6)',drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf:text='ANG ULAM PARA KAY LIZA':fontsize=46:fontcolor=0xE8C46A:borderw=3:bordercolor=black@0.6:x=(w-tw)/2:y=h*0.12+30:enable='lt(t,2.6)'")
 hold('s08hold','ep2-08-take1',5.95,1.3,COOL,"eq=brightness='-0.08*min(t/0.6,1)':eval=frame")
 white(0.083)
 # ---- Part 2: the trap (present, into the night) ----
