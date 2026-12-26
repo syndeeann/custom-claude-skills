@@ -11,22 +11,22 @@ Style: Inner,Inter,60,&H00D6EEFF,&H00FFFFFF,&H00000000,&H96000000,-1,-1,0,0,100,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:01.35,0:00:02.40,Dia,,0,0,0,,{\fad(80,120)}Lumayas ka!
-Dialogue: 0,0:00:03.76,0:00:06.28,Dia,,0,0,0,,{\fad(80,120)}Wala kang lugar\Nsa bahay na 'to!
-Dialogue: 0,0:00:07.86,0:00:09.78,Dia,,0,0,0,,{\fad(80,120)}Saan po ako pupunta?
-Dialogue: 0,0:00:10.33,0:00:12.83,Dia,,0,0,0,,{\fad(80,120)}Bus ticket at pera.
-Dialogue: 0,0:00:12.99,0:00:13.75,Dia,,0,0,0,,{\fad(80,120)}Tumakbo ka.
-Dialogue: 0,0:00:16.03,0:00:18.04,Dia,,0,0,0,,{\fad(80,120)}Ma'am, 'yan na\Nang pinakamagandang
-Dialogue: 0,0:00:18.11,0:00:19.83,Dia,,0,0,0,,{\fad(80,120)}kontrabida scene\Nna napanood ko.
-Dialogue: 0,0:00:25.32,0:00:27.47,Dia,,0,0,0,,{\fad(80,120)}Siya pa ang\Nnagtatanggol sa'kin.
-Dialogue: 0,0:00:28.40,0:00:29.85,Inner,,0,0,0,,{\fad(80,120)}Hindi ko iinumin.
-Dialogue: 0,0:00:29.98,0:00:31.70,Inner,,0,0,0,,{\fad(80,120)}Gusto ko lang makita\Nniya akong uminom.
-Dialogue: 0,0:00:32.06,0:00:34.10,Inner,,0,0,0,,{\fad(80,120)}Pinakasalan ko siya\Npara sa ate ko.
-Dialogue: 0,0:00:34.69,0:00:37.21,Dia,,0,0,0,,{\fad(80,120)}Ma, hindi n'yo ako\Nkailangang iligtas.
-Dialogue: 0,0:00:37.25,0:00:38.39,Dia,,0,0,0,,{\fad(80,120)}Kailangan ko\Nkayong kakampi.
-Dialogue: 0,0:00:38.80,0:00:40.70,Dia,,0,0,0,,{\fad(80,120)}Sino ka ba talaga?
-Dialogue: 0,0:00:41.08,0:00:42.70,Dia,,0,0,0,,{\fad(80,120)}Kapatid ni Ana.
-Dialogue: 0,0:00:44.59,0:00:46.69,Dia,,0,0,0,,{\fad(80,120)}Alam na nilang dalawa.
-Dialogue: 0,0:00:46.89,0:00:49.24,Dia,,0,0,0,,{\fad(80,120)}Si Mama,\Nat ang kapatid mo.
-Dialogue: 0,0:00:49.77,0:00:51.79,Dia,,0,0,0,,{\fad(80,120)}Edi gaya ng dati.
-Dialogue: 0,0:00:51.93,0:00:54.34,Dia,,0,0,0,,{\fad(80,120)}Malalim pa naman\Nang dagat sa Batangas.
+Dialogue: 0,0:00:00.08,0:00:01.30,Dia,,0,0,0,,{\fad(80,120)}Lumayas ka!
+Dialogue: 0,0:00:02.94,0:00:05.54,Dia,,0,0,0,,{\fad(80,120)}Wala kang lugar\Nsa bahay na 'to!
+Dialogue: 0,0:00:06.90,0:00:08.82,Dia,,0,0,0,,{\fad(80,120)}Saan po ako pupunta?
+Dialogue: 0,0:00:09.38,0:00:11.88,Dia,,0,0,0,,{\fad(80,120)}Bus ticket at pera.
+Dialogue: 0,0:00:12.04,0:00:12.80,Dia,,0,0,0,,{\fad(80,120)}Tumakbo ka.
+Dialogue: 0,0:00:14.77,0:00:16.98,Dia,,0,0,0,,{\fad(80,120)}Ma'am, 'yan na\Nang pinakamagandang
+Dialogue: 0,0:00:17.03,0:00:18.87,Dia,,0,0,0,,{\fad(80,120)}kontrabida scene\Nna napanood ko.
+Dialogue: 0,0:00:24.37,0:00:26.52,Dia,,0,0,0,,{\fad(80,120)}Siya pa ang\Nnagtatanggol sa'kin.
+Dialogue: 0,0:00:27.44,0:00:28.89,Inner,,0,0,0,,{\fad(80,120)}Hindi ko iinumin.
+Dialogue: 0,0:00:29.02,0:00:30.74,Inner,,0,0,0,,{\fad(80,120)}Gusto ko lang makita\Nniya akong uminom.
+Dialogue: 0,0:00:31.10,0:00:33.14,Inner,,0,0,0,,{\fad(80,120)}Pinakasalan ko siya\Npara sa ate ko.
+Dialogue: 0,0:00:33.43,0:00:35.90,Dia,,0,0,0,,{\fad(80,120)}Ma, hindi n'yo ako\Nkailangang iligtas.
+Dialogue: 0,0:00:35.94,0:00:37.08,Dia,,0,0,0,,{\fad(80,120)}Kailangan ko\Nkayong kakampi.
+Dialogue: 0,0:00:37.47,0:00:39.37,Dia,,0,0,0,,{\fad(80,120)}Sino ka ba talaga?
+Dialogue: 0,0:00:39.75,0:00:41.37,Dia,,0,0,0,,{\fad(80,120)}Kapatid ni Ana.
+Dialogue: 0,0:00:44.46,0:00:45.61,Dia,,0,0,0,,{\fad(80,120)}Alam na nilang dalawa.
+Dialogue: 0,0:00:45.66,0:00:47.40,Dia,,0,0,0,,{\fad(80,120)}Si Mama,\Nat ang kapatid mo.
+Dialogue: 0,0:00:47.81,0:00:49.83,Dia,,0,0,0,,{\fad(80,120)}Edi gaya ng dati.
+Dialogue: 0,0:00:49.97,0:00:52.38,Dia,,0,0,0,,{\fad(80,120)}Malalim pa naman\Nang dagat sa Batangas.

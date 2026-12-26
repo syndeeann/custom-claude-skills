@@ -1,10 +1,10 @@
 import cv2, numpy as np, subprocess as sp, json
 R='/home/claude/kb3/raw'
 # clip -> (group, trim in, trim out)
-C={'ep3-01-take1':('rain',0,4),'ep3-02-take1':('rain',0.4,3.8),'ep3-03-take1':('rain',1.8,5),'ep3-04-take1':('rain',1.6,5.6),
-   'ep3-11-take1':('rain',1,5.2),'ep3-12-take1':('rain',0,6),'ep3-08-take2':('rain',0,5.6),
-   'ep3-06-take1':('foyer',0,6),
-   'ep3-14-take1':('hotel',0.6,5.6),'ep3-15-take1':('hotel',0.8,6),'ep3-16-take1':('hotel',0,4)}
+C={'ep3-01-take1':('rain',1.45,4),'ep3-02-take2':('rain',0.5,3.6),'ep3-03-take1':('rain',1.8,5),'ep3-04-take1':('rain',1.6,5.6),
+   'ep3-11-take1':('rain',1.35,5.2),'ep3-12-take1':('rain',0,6),'ep3-08-take2':('rain',0,5.6),
+   'ep3-06-take2':('foyer',0,6),
+   'ep3-14-take2':('hotel',1.6,6),'ep3-15-take1':('hotel',0.8,6),'ep3-16-take1':('hotel',0,4)}
 def frames(c,a,b,n=8):
     out=[]
     for t in np.linspace(a+0.1,b-0.1,n):

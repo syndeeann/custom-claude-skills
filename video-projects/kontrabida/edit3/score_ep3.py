@@ -18,8 +18,8 @@ def pulse(inst,notes,t0,t1,step,g0,g1,accent=4):
         g=g0+(g1-g0)*i/max(1,n-1)+(3 if i%accent==0 else 0)
         S.note(inst,notes[i%len(notes)],t0+i*step,step*0.9,g,att=0.003,rel=0.12)
 # ---- 1. thrown out: the suitcase lands on a hit, a driving string pulse under the shouting
-HIT(st('s01')+1.45,big=True,chord=('D2','D3','F3'))
-p0=st('s01')+1.6; p1=st('s04')
+HIT(st('s01')+0.12,big=True,chord=('D2','D3','F3'))
+p0=st('s01')+0.3; p1=st('s04')
 pulse('vcspic',['D3','D3','C#3','D3'],p0,p1,E,-17,-10,accent=4)
 pulse('cbspic',['D2','A1'],p0,p1,BEAT,-14,-10,accent=2)
 S.note('vlntrem','A5',st('s02'),p1-st('s02'),-26,att=1.0,rel=0.3,cresc=(-8,0))

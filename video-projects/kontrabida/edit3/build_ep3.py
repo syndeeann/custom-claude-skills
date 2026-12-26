@@ -40,11 +40,11 @@ def white(d):
     run(['ffmpeg','-y','-f','lavfi','-i',f'color=white:s={W}x{H}:r={FPS}:d={d}']+enc(out)); segs.append(('flash',out))
 
 # ---- Part 1: palayasin (present, rain) ----
-clip('s01','ep3-01-take1',0.0,3.3,RAIN)                                   # VP3a lands as the suitcase hits
-clip('s02','ep3-02-take1',0.45,3.75,RAIN,extra=name_title('DOÑA CELIA','ang biyenan',0.3,3.1))
+clip('s01','ep3-01-take1',1.45,4.0,RAIN)                                   # VP3a lands as the suitcase hits
+clip('s02','ep3-02-take2',0.5,3.6,RAIN,extra=name_title('DOÑA CELIA','ang biyenan',0.3,3.0),zoom=0.10)
 clip('s03','ep3-03-take1',1.75,4.95,RAIN,extra=name_title('LIZA','ang bagong asawa ni Miguel',0.2,3.0),zoom=0.04)
 clip('s04','ep3-04-take1',1.7,5.65,RAIN,zoom=0.05)
-clip('s06','ep3-06-take1',0.0,6.04,FOYER,extra=name_title('MANANG PINING','ang kasambahay',2.6,5.6))
+clip('s06','ep3-06-take2',0.0,6.04,FOYER,extra=name_title('MANANG PINING','ang kasambahay',2.2,5.4))
 # back to Liza in the rain: freeze, glitch, REWIND — LIZA
 hold('s04freeze','ep3-04-take1',5.6,0.7,RAIN,"hue=s='1-0.7*min(t/0.4,1)',eq=brightness='-0.1*min(t/0.5,1)':eval=frame,"+GLITCH)
 hold('title','ep3-08-take2',0.2,1.3,COOL,
@@ -60,9 +60,9 @@ clip('s09','ep3-09-take1',0.2,4.9,DREAM,zoom=0.05)
 clip('clipping','ep2-09-take1',4.4,5.9,COOL,pre='crop=540:960:90:320',zoom=0.08)   # Ana's clipping, Ep 2
 white(0.083)
 # ---- Part 2: magkakampi, and the last twist (present) ----
-clip('s11','ep3-11-take1',1.0,5.2,RAIN,zoom=0.05)
+clip('s11','ep3-11-take1',1.35,5.2,RAIN,zoom=0.05)
 clip('s12','ep3-12-take1',0.2,6.0,RAIN)
-clip('s14','ep3-14-take1',0.6,5.6,HOTEL,extra=name_title('MIGUEL','anak ni Celia, asawa ni Liza',0.6,3.6))
+clip('s14','ep3-14-take2',1.6,6.04,HOTEL,extra=name_title('MIGUEL','anak ni Celia, asawa ni Liza',0.3,3.0),zoom=0.05)
 clip('s15','ep3-15-take1',0.8,5.9,HOTEL)
 clip('s16','ep3-16-take1',0.0,4.0,HOTEL,extra=name_title('ANA','unang asawa ni Miguel, \"nalunod\" 2023',2.3,5.0).replace("enable='between(t,2.3,5.0)'","enable='gte(t,2.3)'").replace("min(max((5.0-t)/0.3,0),1)","1"))
 run(['ffmpeg','-y','-ss','3.95','-i',f'{R}/ep3-16-take1.mp4','-frames:v','1','-vf',f"{lut('ep3-16-take1')}{HOTEL},{FIN.replace(',fps=24','')}",'v/lastframe.png'])
