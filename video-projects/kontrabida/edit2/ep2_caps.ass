@@ -1,0 +1,32 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Dia,Inter,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,5,2,2,80,80,700,1
+Style: Inner,Inter,60,&H00D6EEFF,&H00FFFFFF,&H00000000,&H96000000,-1,-1,0,0,100,100,0,0,1,5,2,2,80,80,700,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.42,0:00:05.20,Dia,,0,0,0,,{\fad(80,120)}Dalawang milyon.\NMagkano ka ba talaga?
+Dialogue: 0,0:00:07.20,0:00:09.00,Dia,,0,0,0,,{\fad(80,120)}Hindi po ako binebenta, Ma.
+Dialogue: 0,0:00:09.44,0:00:11.00,Dia,,0,0,0,,{\fad(80,120)}Mahal ko po si Miguel.
+Dialogue: 0,0:00:17.36,0:00:19.00,Dia,,0,0,0,,{\fad(80,120)}Ma'am, mas mataray pa!
+Dialogue: 0,0:00:21.64,0:00:23.00,Dia,,0,0,0,,{\fad(80,120)}Ma'am, 'yung kilay!
+Dialogue: 0,0:00:33.06,0:00:35.40,Inner,,0,0,0,,{\fad(80,120)}Pinagawa raw niya\Nang preno kahapon.
+Dialogue: 0,0:00:35.90,0:00:37.80,Inner,,0,0,0,,{\fad(80,120)}Tatlong beses na ngayong linggo.
+Dialogue: 0,0:00:39.96,0:00:41.50,Dia,,0,0,0,,{\fad(80,120)}Huwag kang mag-alala.
+Dialogue: 0,0:00:42.04,0:00:43.60,Dia,,0,0,0,,{\fad(80,120)}Malapit na itong matapos.
+Dialogue: 0,0:00:44.34,0:00:45.60,Inner,,0,0,0,,{\fad(80,120)}Hindi niya alam.
+Dialogue: 0,0:00:52.24,0:00:53.55,Dia,,0,0,0,,{\fad(80,120)}Anak ko siya.
+Dialogue: 0,0:00:53.66,0:00:55.60,Dia,,0,0,0,,{\fad(80,120)}Ako ang nagpalaki sa kanya.
+Dialogue: 0,0:00:56.80,0:00:58.00,Dia,,0,0,0,,{\fad(80,120)}Ma.
+Dialogue: 0,0:00:59.08,0:01:00.50,Dia,,0,0,0,,{\fad(80,120)}Alam kong alam mo.
+Dialogue: 0,0:01:01.68,0:01:04.00,Dia,,0,0,0,,{\fad(80,120)}Kanino napunta\Nang insurance ni Ana?
+Dialogue: 0,0:01:04.12,0:01:05.00,Dia,,0,0,0,,{\fad(80,120)}Ni Rica?
+Dialogue: 0,0:01:05.22,0:01:06.40,Dia,,0,0,0,,{\fad(80,120)}Sa'yo, Ma.
+Dialogue: 0,0:01:07.78,0:01:11.40,Dia,,0,0,0,,{\fad(80,120)}Kung magsusumbong ka,\Nsabay tayong makukulong.
+Dialogue: 0,0:01:12.56,0:01:13.60,Dia,,0,0,0,,{\fad(80,120)}Goodnight.
