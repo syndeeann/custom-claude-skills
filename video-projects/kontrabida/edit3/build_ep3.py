@@ -63,7 +63,9 @@ white(0.083)
 clip('s11','ep3-11-take2',0.0,5.5,RAIN)
 clip('s12','ep3-12-take1',0.2,6.0,RAIN)
 clip('s14','ep3-14-take2',1.6,6.04,HOTEL,extra=name_title('MIGUEL','anak ni Celia, asawa ni Liza',0.3,3.0),zoom=0.05)
-clip('s15','ep3-15-take1',0.8,5.9,HOTEL)
+clip('s15','ep3-15-take1',0.8,4.2,HOTEL)
+clip('seaflash','ep2-09-take1',4.6,5.35,COOL,pre='crop=200:356:385:924,hflip,vflip',extra="hue=s=0.35,"+GLITCH,zoom=0.08)   # Ana's 'nalunod' clipping under "dagat sa Batangas"
+clip('s15b','ep3-15-take1',4.95,5.9,HOTEL)
 clip('s16','ep3-16-take1',0.0,4.0,HOTEL,extra=name_title('ANA','unang asawa ni Miguel, \"nalunod\" 2023',2.3,5.0).replace("enable='between(t,2.3,5.0)'","enable='gte(t,2.3)'").replace("min(max((5.0-t)/0.3,0),1)","1"))
 run(['ffmpeg','-y','-ss','3.95','-i',f'{R}/ep3-16-take1.mp4','-frames:v','1','-vf',f"{lut('ep3-16-take1')}{HOTEL},{FIN.replace(',fps=24','')}",'v/lastframe.png'])
 out=f'v/{len(segs):02d}_end.mp4'; d=2.6
