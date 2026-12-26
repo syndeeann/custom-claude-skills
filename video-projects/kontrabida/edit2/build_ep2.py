@@ -26,9 +26,9 @@ def white(d):
     run(['ffmpeg','-y','-f','lavfi','-i',f'color=white:s={W}x{H}:r={FPS}:d={d}']+enc(out)); segs.append(('flash',out))
 
 # ---- Part 1: the villain tricks (day, present) ----
-clip('s01','ep2-01-take1',0.8,6.0,WARM)
-clip('s02','ep2-02-take1',0.2,6.0,WARM,zoom=0.05)
-clip('s03','ep2-03-take1',0.2,4.0,WARM)
+clip('s01','ep2-01-take1',0.8,6.0,WARM,extra="drawbox=x=60:y=ih*0.735:w=8:h=150:color=0xE8C46A@0.9:t=fill:enable='between(t,0.6,3.6)',drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf:text='DOÑA CELIA':fontsize=56:fontcolor=0xE8C46A:borderw=3:bordercolor=black@0.7:x=90:y=h*0.735:alpha='min(max((t-0.6)/0.3,0),1)*min(max((3.6-t)/0.3,0),1)',drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf:text='ang biyenan':fontsize=42:fontcolor=white:borderw=3:bordercolor=black@0.7:x=92:y=h*0.735+86:alpha='min(max((t-0.6)/0.3,0),1)*min(max((3.6-t)/0.3,0),1)'")
+clip('s02','ep2-02-take1',0.2,6.0,WARM,extra="drawbox=x=60:y=ih*0.735:w=8:h=150:color=0xE8C46A@0.9:t=fill:enable='between(t,0.3,3.6)',drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf:text='LIZA':fontsize=56:fontcolor=0xE8C46A:borderw=3:bordercolor=black@0.7:x=90:y=h*0.735:alpha='min(max((t-0.3)/0.3,0),1)*min(max((3.6-t)/0.3,0),1)',drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf:text='ang bagong asawa ni Miguel':fontsize=42:fontcolor=white:borderw=3:bordercolor=black@0.7:x=92:y=h*0.735+86:alpha='min(max((t-0.3)/0.3,0),1)*min(max((3.6-t)/0.3,0),1)'",zoom=0.05)
+clip('s03','ep2-03-take1',0.2,4.0,WARM,extra="drawbox=x=60:y=ih*0.735:w=8:h=150:color=0xE8C46A@0.9:t=fill:enable='between(t,0.4,3.4)',drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf:text='MANANG PINING':fontsize=56:fontcolor=0xE8C46A:borderw=3:bordercolor=black@0.7:x=90:y=h*0.735:alpha='min(max((t-0.4)/0.3,0),1)*min(max((3.4-t)/0.3,0),1)',drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf:text='ang kasambahay':fontsize=42:fontcolor=white:borderw=3:bordercolor=black@0.7:x=92:y=h*0.735+86:alpha='min(max((t-0.4)/0.3,0),1)*min(max((3.4-t)/0.3,0),1)'")
 clip('s04','ep2-04-take1',0.3,3.3,WARM)
 clip('s05','ep2-05-take1',0.4,5.0,WARM)
 clip('s06','ep2-06-take1',0.0,4.6,WARM)
@@ -44,14 +44,14 @@ hold('title','ep2-07-take1',0.5,1.3,COOL,
 # ---- REWIND: each trick was a rescue ----
 GLITCH="rgbashift=rh=-6:bh=6,noise=alls=18:allf=t"
 clip('keyflash','ep2-04-take1',2.75,3.3,COOL,extra=GLITCH,zoom=0.10)
-clip('s07a','ep2-07-take1',0.0,2.4,COOL,extra="drawbox=x=0:y=ih*0.12:w=iw:h=120:color=black@0.5:t=fill:enable='lt(t,2.4)',drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf:text='ANG KOTSE NI LIZA':fontsize=46:fontcolor=0xE8C46A:borderw=3:bordercolor=black@0.6:x=(w-tw)/2:y=h*0.12+30:enable='lt(t,2.4)'")
+clip('s07a','ep2-07-take1',0.0,2.2,COOL,extra="crop=430:764:290:250,scale=1080:1920:flags=lanczos,drawbox=x=0:y=ih*0.12:w=iw:h=120:color=black@0.5:t=fill:enable='lt(t,2.4)',drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf:text='ANG KOTSE NI LIZA':fontsize=46:fontcolor=0xE8C46A:borderw=3:bordercolor=black@0.6:x=(w-tw)/2:y=h*0.12+30:enable='lt(t,2.4)'")
 clip('s07b','ep2-07-take1',3.0,6.0,COOL,extra='crop=432:768:250:40',zoom=0.05)
 clip('potflash','ep2-05-take1',2.6,3.2,COOL,extra=GLITCH,zoom=0.10)
-clip('s08','ep2-08-take1',0.0,6.0,COOL,extra="drawbox=x=0:y=ih*0.12:w=iw:h=120:color=black@0.5:t=fill:enable='lt(t,2.6)',drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf:text='ANG ULAM PARA KAY LIZA':fontsize=46:fontcolor=0xE8C46A:borderw=3:bordercolor=black@0.6:x=(w-tw)/2:y=h*0.12+30:enable='lt(t,2.6)'")
+clip('s08','ep2-08-take1',0.0,6.0,COOL,extra="drawbox=x=60:y=ih*0.735:w=8:h=150:color=0xE8C46A@0.9:t=fill:enable='between(t,2.8,5.6)',drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf:text='MIGUEL':fontsize=56:fontcolor=0xE8C46A:borderw=3:bordercolor=black@0.7:x=90:y=h*0.735:alpha='min(max((t-2.8)/0.3,0),1)*min(max((5.6-t)/0.3,0),1)',drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf:text='anak ni Celia, asawa ni Liza':fontsize=42:fontcolor=white:borderw=3:bordercolor=black@0.7:x=92:y=h*0.735+86:alpha='min(max((t-2.8)/0.3,0),1)*min(max((5.6-t)/0.3,0),1)',drawbox=x=0:y=ih*0.12:w=iw:h=120:color=black@0.5:t=fill:enable='lt(t,2.6)',drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf:text='ANG ULAM PARA KAY LIZA':fontsize=46:fontcolor=0xE8C46A:borderw=3:bordercolor=black@0.6:x=(w-tw)/2:y=h*0.12+30:enable='lt(t,2.6)'")
 hold('s08hold','ep2-08-take1',5.95,1.3,COOL,"eq=brightness='-0.08*min(t/0.6,1)':eval=frame")
 white(0.083)
 # ---- Part 2: the trap (present, into the night) ----
-clip('s09','ep2-09-take1',1.0,6.0,WARM,zoom=0.06)
+clip('s09','ep2-09-take1',1.0,6.0,WARM,extra="drawbox=x=60:y=ih*0.735:w=8:h=150:color=0xE8C46A@0.9:t=fill:enable='between(t,0.3,2.8)',drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf:text='LIZA':fontsize=56:fontcolor=0xE8C46A:borderw=3:bordercolor=black@0.7:x=90:y=h*0.735:alpha='min(max((t-0.3)/0.3,0),1)*min(max((2.8-t)/0.3,0),1)',drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf:text='ang bagong asawa ni Miguel':fontsize=42:fontcolor=white:borderw=3:bordercolor=black@0.7:x=92:y=h*0.735+86:alpha='min(max((t-0.3)/0.3,0),1)*min(max((2.8-t)/0.3,0),1)'",zoom=0.06)
 clip('s10','ep2-10-take1',0.8,6.0,NIGHT)
 clip('s11','ep2-11-take1',0.0,5.0,NIGHT)
 clip('s12','ep2-12-take2',0.6,6.4,NIGHT,zoom=0.06)
